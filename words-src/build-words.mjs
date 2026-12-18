@@ -1,5 +1,5 @@
 // Builds app/src/words/en.json for TikTalk 2 from TikTalk's word list plus avoid/*.txt
-// (lines like:  Word => a | b | c ). Islamic and Arab Heritage are left out on purpose.
+// (lines like:  Word => a | b | c ). Every category is included.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,7 +7,7 @@ const ROOT = 'C:/Users/YEHIA/dev/Ziago clone/projects';
 const SRC = `${ROOT}/ziago-co/app/src/words/en.json`;
 const OUT = fileURLToPath(new URL('../src/words/en.json', import.meta.url));
 const DIR = fileURLToPath(new URL('./avoid', import.meta.url));
-const SKIP = new Set(['islamic', 'arab-heritage']);
+const SKIP = new Set();
 const partial = process.argv.includes('--partial');
 const bank = JSON.parse(fs.readFileSync(SRC, 'utf8'));
 const entries = new Map(); const errors = [];

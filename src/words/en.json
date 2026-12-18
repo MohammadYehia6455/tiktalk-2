@@ -1316,6 +1316,262 @@
       ]
     },
     {
+      "id": "arab-heritage",
+      "name": "Arab Heritage",
+      "emoji": "🏺",
+      "words": [
+        "Saladin",
+        "Ibn Battuta",
+        "Ibn Sina",
+        "Ibn al-Haytham",
+        "Al-Khwarizmi",
+        "Calligraphy",
+        "Arabesque",
+        "Oud",
+        "Naguib Mahfouz",
+        "Arabian Nights",
+        "Scheherazade",
+        "Sinbad",
+        "Dabke",
+        "Keffiyeh",
+        "Thobe",
+        "Henna",
+        "Arabic coffee",
+        "Dates",
+        "Basus War (حرب البسوس)",
+        "Battle of Dhi Qar (ذي قار)",
+        "House of Wisdom (بيت الحكمة)",
+        "Translation Movement (حركة الترجمة)",
+        "Battle of Zallaqa (الزلاقة)",
+        "Fall of Granada (سقوط غرناطة)",
+        "Great Arab Revolt (الثورة العربية الكبرى)",
+        "Sykes-Picot (سايكس بيكو)",
+        "Balfour Declaration (وعد بلفور)",
+        "Battle of Maysalun (ميسلون)",
+        "Unifying Saudi Arabia (توحيد السعودية)",
+        "Arab League founded (تأسيس الجامعة العربية)",
+        "Nakba (النكبة)",
+        "Algerian Independence War (ثورة الجزائر)",
+        "Iraqi Revolution 1958 (ثورة 14 تموز)",
+        "Battle of Karameh (معركة الكرامة)",
+        "1973 Oil Embargo (حظر النفط)",
+        "UAE founded (قيام الإمارات)",
+        "Green March (المسيرة الخضراء)",
+        "Lebanese Civil War (حرب لبنان الأهلية)",
+        "Iran-Iraq War (الحرب العراقية الإيرانية)",
+        "Invasion of Kuwait (غزو الكويت)",
+        "Liberation of Kuwait (تحرير الكويت)",
+        "Oslo Accords (اتفاقية أوسلو)",
+        "2003 Iraq invasion (غزو العراق)",
+        "Tunisian Revolution (الثورة التونسية)",
+        "Arab Spring (الربيع العربي)",
+        "Qatar World Cup (كأس العالم قطر)",
+        "Morocco's semifinal (المغرب في نصف النهائي)"
+      ]
+    },
+    {
+      "id": "islamic",
+      "name": "Islamic",
+      "emoji": "🕋",
+      "words": [
+        "Kaaba (الكعبة)",
+        "Medina (المدينة المنورة)",
+        "Hajj (الحج)",
+        "Umrah (العمرة)",
+        "Tawaf (الطواف)",
+        "Zamzam (زمزم)",
+        "Safa and Marwa (الصفا والمروة)",
+        "Mount Arafat (جبل عرفة)",
+        "Ihram (الإحرام)",
+        "Al-Aqsa (المسجد الأقصى)",
+        "Dome of the Rock (قبة الصخرة)",
+        "Ramadan (رمضان)",
+        "Iftar (الإفطار)",
+        "Suhoor (السحور)",
+        "Eid (العيد)",
+        "Laylat al-Qadr (ليلة القدر)",
+        "Tarawih (التراويح)",
+        "Zakat (الزكاة)",
+        "Sadaqah (الصدقة)",
+        "Salah (الصلاة)",
+        "Wudu (الوضوء)",
+        "Qibla (القبلة)",
+        "Adhan (الأذان)",
+        "Muezzin (المؤذن)",
+        "Minaret (المئذنة)",
+        "Mihrab (المحراب)",
+        "Mosque (المسجد)",
+        "Prayer rug (سجادة الصلاة)",
+        "Tasbih (التسبيح)",
+        "Imam (الإمام)",
+        "Quran (القرآن)",
+        "Tajweed (التجويد)",
+        "Hadith (الحديث)",
+        "Sunnah (السنة)",
+        "Fatwa (الفتوى)",
+        "Halal (الحلال)",
+        "Jannah (الجنة)",
+        "Angel Jibril (جبريل)",
+        "Hijra (الهجرة)",
+        "Isra and Miraj (الإسراء والمعراج)",
+        "Badr (بدر)",
+        "Prophet Ibrahim (إبراهيم)",
+        "Prophet Yusuf (يوسف)",
+        "Prophet Musa (موسى)",
+        "Noah's Ark (سفينة نوح)",
+        "Sahaba (الصحابة)",
+        "Tawheed (التوحيد)",
+        "Shirk (الشرك)",
+        "Iman (الإيمان)",
+        "Qadar (القدر)",
+        "Nifaq (النفاق)",
+        "Taqwa (التقوى)",
+        "Ihsan (الإحسان)",
+        "Tawakkul (التوكل)",
+        "Fitra (الفطرة)",
+        "Tawba (التوبة)",
+        "Asma al-Husna (الأسماء الحسنى)",
+        "Sabr (الصبر)",
+        "Ikhlas (الإخلاص)",
+        "Dhikr (الذكر)",
+        "Barzakh (البرزخ)",
+        "Sirat (الصراط)",
+        "Mizan (الميزان)",
+        "Qiyamah (القيامة)",
+        "Al-Kawthar (الكوثر)",
+        "Sur, the Trumpet (الصور)",
+        "Jahannam (جهنم)",
+        "Shafa'ah (الشفاعة)",
+        "Dajjal (الدجال)",
+        "Ya'juj and Ma'juj (يأجوج ومأجوج)",
+        "Fiqh (الفقه)",
+        "Riba (الربا)",
+        "Ijtihad (الاجتهاد)",
+        "Ijma (الإجماع)",
+        "Qiyas (القياس)",
+        "Fard (الفرض)",
+        "Makruh (المكروه)",
+        "Istikhara (الاستخارة)",
+        "Madhhab (المذهب)",
+        "Waqf (الوقف)",
+        "Aqiqah (العقيقة)",
+        "Sujood al-Sahw (سجود السهو)",
+        "Tahajjud (التهجد)",
+        "Witr (الوتر)",
+        "Tayammum (التيمم)",
+        "Janazah (الجنازة)",
+        "Fidya (الفدية)",
+        "Zakat al-Fitr (زكاة الفطر)",
+        "I'tikaf (الاعتكاف)",
+        "Talbiyah (التلبية)",
+        "Khutbah (الخطبة)",
+        "Qunut (القنوت)",
+        "Hajar al-Aswad, the Black Stone (الحجر الأسود)",
+        "Maqam Ibrahim (مقام إبراهيم)",
+        "Asbab al-Nuzul (أسباب النزول)",
+        "Naskh (النسخ)",
+        "Tafsir (التفسير)",
+        "Makki and Madani (مكي ومدني)",
+        "Sajdat al-Tilawah (سجدة التلاوة)",
+        "Isnad (الإسناد)",
+        "Sahih al-Bukhari (صحيح البخاري)",
+        "Ayat al-Kursi (آية الكرسي)",
+        "Surah al-Kahf (سورة الكهف)",
+        "Prophet Adam (آدم)",
+        "Prophet Yunus (يونس)",
+        "Prophet Sulayman (سليمان)",
+        "Prophet Ayyub (أيوب)",
+        "Dhul-Qarnayn (ذو القرنين)",
+        "Ashab al-Kahf, the People of the Cave (أصحاب الكهف)",
+        "Maryam (مريم)",
+        "Year of the Elephant (عام الفيل)",
+        "Cave of Hira (غار حراء)",
+        "Boycott of Shi'b Abi Talib (حصار شعب أبي طالب)",
+        "Year of Sorrow (عام الحزن)",
+        "Migration to Abyssinia (الهجرة إلى الحبشة)",
+        "Pledge of Aqaba (بيعة العقبة)",
+        "Constitution of Medina (صحيفة المدينة)",
+        "Muhajirun (المهاجرون)",
+        "Ansar (الأنصار)",
+        "Uhud (أحد)",
+        "The Trench (الخندق)",
+        "Khaybar (خيبر)",
+        "Mu'tah (مؤتة)",
+        "Hunayn (حنين)",
+        "Tabuk (تبوك)",
+        "Hudaybiyyah (الحديبية)",
+        "Fath Makkah, the Conquest of Mecca (فتح مكة)",
+        "Farewell Sermon (خطبة الوداع)",
+        "Khulafa al-Rashidun (الخلفاء الراشدون)",
+        "Saqifah (سقيفة بني ساعدة)",
+        "Ridda Wars (حروب الردة)",
+        "Yamamah (اليمامة)",
+        "Yarmouk (اليرموك)",
+        "Qadisiyyah (القادسية)",
+        "Conquest of Jerusalem (فتح بيت المقدس)",
+        "Compilation of the Quran under Uthman (جمع القرآن)",
+        "Battle of the Camel (الجمل)",
+        "Siffin (صفين)",
+        "Karbala (كربلاء)",
+        "Ashura (عاشوراء)",
+        "Umayyad Caliphate (الدولة الأموية)",
+        "Abbasid Caliphate (الدولة العباسية)",
+        "Conquest of Andalusia (فتح الأندلس)",
+        "Hattin (حطين)",
+        "Ain Jalut (عين جالوت)",
+        "Fall of Baghdad (سقوط بغداد)",
+        "Conquest of Constantinople (فتح القسطنطينية)",
+        "Khadija bint Khuwaylid (خديجة بنت خويلد)",
+        "Aisha bint Abi Bakr (عائشة بنت أبي بكر)",
+        "Fatima al-Zahra (فاطمة الزهراء)",
+        "Abu Bakr al-Siddiq (أبو بكر الصديق)",
+        "Umar ibn al-Khattab (عمر بن الخطاب)",
+        "Uthman ibn Affan (عثمان بن عفان)",
+        "Ali ibn Abi Talib (علي بن أبي طالب)",
+        "Hamza ibn Abd al-Muttalib (حمزة بن عبد المطلب)",
+        "Ja'far ibn Abi Talib (جعفر بن أبي طالب)",
+        "Khalid ibn al-Walid (خالد بن الوليد)",
+        "Bilal ibn Rabah (بلال بن رباح)",
+        "Salman al-Farsi (سلمان الفارسي)",
+        "Sumayya bint Khayyat (سمية بنت خياط)",
+        "Abu Hurayra (أبو هريرة)",
+        "Abdullah ibn Abbas (عبد الله بن عباس)",
+        "Mus'ab ibn Umayr (مصعب بن عمير)",
+        "Abdul Rahman ibn Awf (عبد الرحمن بن عوف)",
+        "Zaid ibn Thabit (زيد بن ثابت)",
+        "Amr ibn al-As (عمرو بن العاص)",
+        "Mu'adh ibn Jabal (معاذ بن جبل)",
+        "Abu Ubayda ibn al-Jarrah (أبو عبيدة بن الجراح)",
+        "Sa'd ibn Abi Waqqas (سعد بن أبي وقاص)",
+        "Asma bint Abi Bakr (أسماء بنت أبي بكر)",
+        "Umm Salama (أم سلمة)",
+        "Nusayba bint Ka'b (نسيبة بنت كعب)",
+        "Al-Najashi, the king of Abyssinia (النجاشي)",
+        "Abu Hanifa (أبو حنيفة)",
+        "Malik ibn Anas (مالك بن أنس)",
+        "Al-Shafi'i (الشافعي)",
+        "Ahmad ibn Hanbal (أحمد بن حنبل)",
+        "Al-Bukhari (البخاري)",
+        "Muslim ibn al-Hajjaj (مسلم بن الحجاج)",
+        "Al-Tabari (الطبري)",
+        "Al-Ghazali (الغزالي)",
+        "Al-Nawawi (النووي)",
+        "Ibn Taymiyyah (ابن تيمية)",
+        "Ibn al-Qayyim (ابن القيم)",
+        "Ibn Kathir (ابن كثير)",
+        "Hasan al-Basri (الحسن البصري)",
+        "Rabia al-Adawiyya (رابعة العدوية)",
+        "Fatima al-Fihri (فاطمة الفهرية)",
+        "Umar ibn Abd al-Aziz (عمر بن عبد العزيز)",
+        "Harun al-Rashid (هارون الرشيد)",
+        "Tariq ibn Ziyad (طارق بن زياد)",
+        "Qutuz (قطز)",
+        "Baybars (بيبرس)",
+        "Muhammad al-Fatih (محمد الفاتح)",
+        "Suleiman the Magnificent (سليمان القانوني)"
+      ]
+    },
+    {
       "id": "instruments",
       "name": "Musical Instruments",
       "words": [
@@ -7272,6 +7528,1216 @@
       "Cart",
       "Winter",
       "Roasted"
+    ],
+    "Saladin": [
+      "Crusaders",
+      "Jerusalem",
+      "Kurdish"
+    ],
+    "Ibn Battuta": [
+      "Traveler",
+      "Morocco",
+      "Journeys"
+    ],
+    "Ibn Sina": [
+      "Avicenna",
+      "Medicine",
+      "Canon"
+    ],
+    "Ibn al-Haytham": [
+      "Optics",
+      "Light",
+      "Camera"
+    ],
+    "Al-Khwarizmi": [
+      "Algebra",
+      "Algorithm",
+      "Mathematician"
+    ],
+    "Calligraphy": [
+      "Writing",
+      "Arabic",
+      "Pen"
+    ],
+    "Arabesque": [
+      "Pattern",
+      "Geometric",
+      "Decoration"
+    ],
+    "Oud": [
+      "Strings",
+      "Instrument",
+      "Lute"
+    ],
+    "Naguib Mahfouz": [
+      "Nobel",
+      "Novelist",
+      "Cairo Trilogy"
+    ],
+    "Arabian Nights": [
+      "Scheherazade",
+      "Tales",
+      "Thousand"
+    ],
+    "Scheherazade": [
+      "Stories",
+      "Sultan",
+      "Nights"
+    ],
+    "Sinbad": [
+      "Sailor",
+      "Voyages",
+      "Sea"
+    ],
+    "Dabke": [
+      "Dance",
+      "Line",
+      "Levant"
+    ],
+    "Keffiyeh": [
+      "Scarf",
+      "Headdress",
+      "Checkered"
+    ],
+    "Thobe": [
+      "Robe",
+      "Gulf",
+      "White"
+    ],
+    "Henna": [
+      "Tattoo",
+      "Hands",
+      "Brown"
+    ],
+    "Arabic coffee": [
+      "Cardamom",
+      "Gahwa",
+      "Dallah"
+    ],
+    "Dates": [
+      "Fruit",
+      "Palm",
+      "Ramadan"
+    ],
+    "Basus War (حرب البسوس)": [
+      "Tribes",
+      "Camel",
+      "Forty years"
+    ],
+    "Battle of Dhi Qar (ذي قار)": [
+      "Persians",
+      "Bakr",
+      "Victory"
+    ],
+    "House of Wisdom (بيت الحكمة)": [
+      "Baghdad",
+      "Library",
+      "Abbasid"
+    ],
+    "Translation Movement (حركة الترجمة)": [
+      "Greek",
+      "Books",
+      "Baghdad"
+    ],
+    "Battle of Zallaqa (الزلاقة)": [
+      "Almoravids",
+      "Spain",
+      "Ibn Tashfin"
+    ],
+    "Fall of Granada (سقوط غرناطة)": [
+      "Spain",
+      "Andalusia",
+      "1492"
+    ],
+    "Great Arab Revolt (الثورة العربية الكبرى)": [
+      "Hussein",
+      "Lawrence",
+      "Ottomans"
+    ],
+    "Sykes-Picot (سايكس بيكو)": [
+      "Agreement",
+      "Borders",
+      "Britain"
+    ],
+    "Balfour Declaration (وعد بلفور)": [
+      "Britain",
+      "1917",
+      "Palestine"
+    ],
+    "Battle of Maysalun (ميسلون)": [
+      "Syria",
+      "French",
+      "Yusuf al-Azma"
+    ],
+    "Unifying Saudi Arabia (توحيد السعودية)": [
+      "Abdulaziz",
+      "Riyadh",
+      "Kingdom"
+    ],
+    "Arab League founded (تأسيس الجامعة العربية)": [
+      "Cairo",
+      "1945",
+      "Countries"
+    ],
+    "Nakba (النكبة)": [
+      "1948",
+      "Palestine",
+      "Catastrophe"
+    ],
+    "Algerian Independence War (ثورة الجزائر)": [
+      "France",
+      "FLN",
+      "Million martyrs"
+    ],
+    "Iraqi Revolution 1958 (ثورة 14 تموز)": [
+      "Monarchy",
+      "Qasim",
+      "Coup"
+    ],
+    "Battle of Karameh (معركة الكرامة)": [
+      "Jordan",
+      "Fatah",
+      "Israeli"
+    ],
+    "1973 Oil Embargo (حظر النفط)": [
+      "OPEC",
+      "Prices",
+      "Gas"
+    ],
+    "UAE founded (قيام الإمارات)": [
+      "Zayed",
+      "1971",
+      "Emirates"
+    ],
+    "Green March (المسيرة الخضراء)": [
+      "Morocco",
+      "Sahara",
+      "Hassan II"
+    ],
+    "Lebanese Civil War (حرب لبنان الأهلية)": [
+      "Beirut",
+      "1975",
+      "Militias"
+    ],
+    "Iran-Iraq War (الحرب العراقية الإيرانية)": [
+      "Saddam",
+      "Khomeini",
+      "Eight years"
+    ],
+    "Invasion of Kuwait (غزو الكويت)": [
+      "Saddam",
+      "1990",
+      "Iraq"
+    ],
+    "Liberation of Kuwait (تحرير الكويت)": [
+      "Gulf War",
+      "Coalition",
+      "1991"
+    ],
+    "Oslo Accords (اتفاقية أوسلو)": [
+      "Arafat",
+      "Rabin",
+      "Peace"
+    ],
+    "2003 Iraq invasion (غزو العراق)": [
+      "Saddam",
+      "Bush",
+      "Coalition"
+    ],
+    "Tunisian Revolution (الثورة التونسية)": [
+      "Bouazizi",
+      "Ben Ali",
+      "Jasmine"
+    ],
+    "Arab Spring (الربيع العربي)": [
+      "Protests",
+      "2011",
+      "Revolutions"
+    ],
+    "Qatar World Cup (كأس العالم قطر)": [
+      "Doha",
+      "2022",
+      "Messi"
+    ],
+    "Morocco's semifinal (المغرب في نصف النهائي)": [
+      "Atlas Lions",
+      "Qatar",
+      "France"
+    ],
+    "Kaaba (الكعبة)": [
+      "Mecca",
+      "Black",
+      "Pilgrimage"
+    ],
+    "Medina (المدينة المنورة)": [
+      "Prophet",
+      "Saudi",
+      "Green Dome"
+    ],
+    "Hajj (الحج)": [
+      "Mecca",
+      "Pilgrimage",
+      "Arafat"
+    ],
+    "Umrah (العمرة)": [
+      "Mecca",
+      "Pilgrimage",
+      "Small"
+    ],
+    "Tawaf (الطواف)": [
+      "Kaaba",
+      "Circle",
+      "Seven"
+    ],
+    "Zamzam (زمزم)": [
+      "Well",
+      "Water",
+      "Mecca"
+    ],
+    "Safa and Marwa (الصفا والمروة)": [
+      "Hills",
+      "Seven",
+      "Hajar"
+    ],
+    "Mount Arafat (جبل عرفة)": [
+      "Hajj",
+      "Standing",
+      "Day"
+    ],
+    "Ihram (الإحرام)": [
+      "White",
+      "Pilgrim",
+      "Clothes"
+    ],
+    "Al-Aqsa (المسجد الأقصى)": [
+      "Jerusalem",
+      "Mosque",
+      "Palestine"
+    ],
+    "Dome of the Rock (قبة الصخرة)": [
+      "Jerusalem",
+      "Golden",
+      "Shrine"
+    ],
+    "Ramadan (رمضان)": [
+      "Fasting",
+      "Month",
+      "Iftar"
+    ],
+    "Iftar (الإفطار)": [
+      "Sunset",
+      "Meal",
+      "Dates"
+    ],
+    "Suhoor (السحور)": [
+      "Pre-dawn",
+      "Meal",
+      "Fasting"
+    ],
+    "Eid (العيد)": [
+      "Celebration",
+      "Gifts",
+      "Fasting"
+    ],
+    "Laylat al-Qadr (ليلة القدر)": [
+      "Night",
+      "Ramadan",
+      "Last ten"
+    ],
+    "Tarawih (التراويح)": [
+      "Ramadan",
+      "Night",
+      "Prayer"
+    ],
+    "Zakat (الزكاة)": [
+      "Charity",
+      "Poor",
+      "Pillar"
+    ],
+    "Sadaqah (الصدقة)": [
+      "Charity",
+      "Giving",
+      "Voluntary"
+    ],
+    "Salah (الصلاة)": [
+      "Prayer",
+      "Five",
+      "Pillar"
+    ],
+    "Wudu (الوضوء)": [
+      "Washing",
+      "Ablution",
+      "Water"
+    ],
+    "Qibla (القبلة)": [
+      "Direction",
+      "Mecca",
+      "Prayer"
+    ],
+    "Adhan (الأذان)": [
+      "Call",
+      "Prayer",
+      "Muezzin"
+    ],
+    "Muezzin (المؤذن)": [
+      "Call",
+      "Prayer",
+      "Minaret"
+    ],
+    "Minaret (المئذنة)": [
+      "Tower",
+      "Mosque",
+      "Call"
+    ],
+    "Mihrab (المحراب)": [
+      "Niche",
+      "Mosque",
+      "Imam"
+    ],
+    "Mosque (المسجد)": [
+      "Prayer",
+      "Muslims",
+      "Minaret"
+    ],
+    "Prayer rug (سجادة الصلاة)": [
+      "Kneel",
+      "Mat",
+      "Carpet"
+    ],
+    "Tasbih (التسبيح)": [
+      "Beads",
+      "Dhikr",
+      "Counting"
+    ],
+    "Imam (الإمام)": [
+      "Leader",
+      "Prayer",
+      "Mosque"
+    ],
+    "Quran (القرآن)": [
+      "Book",
+      "Holy",
+      "Surah"
+    ],
+    "Tajweed (التجويد)": [
+      "Recitation",
+      "Rules",
+      "Quran"
+    ],
+    "Hadith (الحديث)": [
+      "Sayings",
+      "Prophet",
+      "Narration"
+    ],
+    "Sunnah (السنة)": [
+      "Prophet",
+      "Tradition",
+      "Way"
+    ],
+    "Fatwa (الفتوى)": [
+      "Ruling",
+      "Scholar",
+      "Opinion"
+    ],
+    "Halal (الحلال)": [
+      "Permissible",
+      "Food",
+      "Meat"
+    ],
+    "Jannah (الجنة)": [
+      "Paradise",
+      "Afterlife",
+      "Heaven"
+    ],
+    "Angel Jibril (جبريل)": [
+      "Gabriel",
+      "Revelation",
+      "Messenger"
+    ],
+    "Hijra (الهجرة)": [
+      "Migration",
+      "Mecca",
+      "Medina"
+    ],
+    "Isra and Miraj (الإسراء والمعراج)": [
+      "Night journey",
+      "Heavens",
+      "Buraq"
+    ],
+    "Badr (بدر)": [
+      "Battle",
+      "313",
+      "Wells"
+    ],
+    "Prophet Ibrahim (إبراهيم)": [
+      "Fire",
+      "Kaaba",
+      "Ismail"
+    ],
+    "Prophet Yusuf (يوسف)": [
+      "Brothers",
+      "Well",
+      "Egypt"
+    ],
+    "Prophet Musa (موسى)": [
+      "Pharaoh",
+      "Staff",
+      "Red Sea"
+    ],
+    "Noah's Ark (سفينة نوح)": [
+      "Flood",
+      "Animals",
+      "Boat"
+    ],
+    "Sahaba (الصحابة)": [
+      "Companions",
+      "Prophet",
+      "Followers"
+    ],
+    "Tawheed (التوحيد)": [
+      "Oneness",
+      "Allah",
+      "Monotheism"
+    ],
+    "Shirk (الشرك)": [
+      "Partners",
+      "Idols",
+      "Sin"
+    ],
+    "Iman (الإيمان)": [
+      "Faith",
+      "Belief",
+      "Heart"
+    ],
+    "Qadar (القدر)": [
+      "Destiny",
+      "Fate",
+      "Decree"
+    ],
+    "Nifaq (النفاق)": [
+      "Hypocrisy",
+      "Fake",
+      "Believers"
+    ],
+    "Taqwa (التقوى)": [
+      "God-consciousness",
+      "Fear",
+      "Piety"
+    ],
+    "Ihsan (الإحسان)": [
+      "Excellence",
+      "Seeing",
+      "Worship"
+    ],
+    "Tawakkul (التوكل)": [
+      "Trust",
+      "Reliance",
+      "God"
+    ],
+    "Fitra (الفطرة)": [
+      "Nature",
+      "Innate",
+      "Born"
+    ],
+    "Tawba (التوبة)": [
+      "Repentance",
+      "Forgiveness",
+      "Sin"
+    ],
+    "Asma al-Husna (الأسماء الحسنى)": [
+      "Names",
+      "Ninety-nine",
+      "Allah"
+    ],
+    "Sabr (الصبر)": [
+      "Patience",
+      "Endure",
+      "Trials"
+    ],
+    "Ikhlas (الإخلاص)": [
+      "Sincerity",
+      "Pure",
+      "Intention"
+    ],
+    "Dhikr (الذكر)": [
+      "Remembrance",
+      "Tasbih",
+      "Chanting"
+    ],
+    "Barzakh (البرزخ)": [
+      "Grave",
+      "Between",
+      "Afterlife"
+    ],
+    "Sirat (الصراط)": [
+      "Bridge",
+      "Hell",
+      "Judgment"
+    ],
+    "Mizan (الميزان)": [
+      "Scale",
+      "Deeds",
+      "Judgment"
+    ],
+    "Qiyamah (القيامة)": [
+      "Resurrection",
+      "Judgment Day",
+      "Hour"
+    ],
+    "Al-Kawthar (الكوثر)": [
+      "River",
+      "Paradise",
+      "Abundance"
+    ],
+    "Sur, the Trumpet (الصور)": [
+      "Blow",
+      "Angel",
+      "Israfil"
+    ],
+    "Jahannam (جهنم)": [
+      "Hell",
+      "Fire",
+      "Punishment"
+    ],
+    "Shafa'ah (الشفاعة)": [
+      "Intercession",
+      "Prophet",
+      "Judgment"
+    ],
+    "Dajjal (الدجال)": [
+      "Antichrist",
+      "One-eyed",
+      "False"
+    ],
+    "Ya'juj and Ma'juj (يأجوج ومأجوج)": [
+      "Gog",
+      "Magog",
+      "Wall"
+    ],
+    "Fiqh (الفقه)": [
+      "Jurisprudence",
+      "Law",
+      "Scholars"
+    ],
+    "Riba (الربا)": [
+      "Interest",
+      "Usury",
+      "Banks"
+    ],
+    "Ijtihad (الاجتهاد)": [
+      "Reasoning",
+      "Scholars",
+      "Effort"
+    ],
+    "Ijma (الإجماع)": [
+      "Consensus",
+      "Scholars",
+      "Agreement"
+    ],
+    "Qiyas (القياس)": [
+      "Analogy",
+      "Reasoning",
+      "Law"
+    ],
+    "Fard (الفرض)": [
+      "Obligatory",
+      "Duty",
+      "Required"
+    ],
+    "Makruh (المكروه)": [
+      "Disliked",
+      "Discouraged",
+      "Rule"
+    ],
+    "Istikhara (الاستخارة)": [
+      "Guidance",
+      "Decision",
+      "Prayer"
+    ],
+    "Madhhab (المذهب)": [
+      "School",
+      "Law",
+      "Hanafi"
+    ],
+    "Waqf (الوقف)": [
+      "Endowment",
+      "Charity",
+      "Property"
+    ],
+    "Aqiqah (العقيقة)": [
+      "Newborn",
+      "Sheep",
+      "Sacrifice"
+    ],
+    "Sujood al-Sahw (سجود السهو)": [
+      "Forgetfulness",
+      "Prostration",
+      "Mistake"
+    ],
+    "Tahajjud (التهجد)": [
+      "Night",
+      "Prayer",
+      "Voluntary"
+    ],
+    "Witr (الوتر)": [
+      "Odd",
+      "Prayer",
+      "Night"
+    ],
+    "Tayammum (التيمم)": [
+      "Dust",
+      "Ablution",
+      "Water"
+    ],
+    "Janazah (الجنازة)": [
+      "Funeral",
+      "Prayer",
+      "Death"
+    ],
+    "Fidya (الفدية)": [
+      "Compensation",
+      "Fasting",
+      "Feed"
+    ],
+    "Zakat al-Fitr (زكاة الفطر)": [
+      "Charity",
+      "Eid",
+      "Fasting"
+    ],
+    "I'tikaf (الاعتكاف)": [
+      "Seclusion",
+      "Mosque",
+      "Retreat"
+    ],
+    "Talbiyah (التلبية)": [
+      "Labbayk",
+      "Pilgrims",
+      "Chant"
+    ],
+    "Khutbah (الخطبة)": [
+      "Sermon",
+      "Friday",
+      "Imam"
+    ],
+    "Qunut (القنوت)": [
+      "Supplication",
+      "Prayer",
+      "Standing"
+    ],
+    "Hajar al-Aswad, the Black Stone (الحجر الأسود)": [
+      "Kaaba",
+      "Kiss",
+      "Corner"
+    ],
+    "Maqam Ibrahim (مقام إبراهيم)": [
+      "Kaaba",
+      "Footprint",
+      "Station"
+    ],
+    "Asbab al-Nuzul (أسباب النزول)": [
+      "Revelation",
+      "Reasons",
+      "Verses"
+    ],
+    "Naskh (النسخ)": [
+      "Abrogation",
+      "Verses",
+      "Replaced"
+    ],
+    "Tafsir (التفسير)": [
+      "Explanation",
+      "Quran",
+      "Interpretation"
+    ],
+    "Makki and Madani (مكي ومدني)": [
+      "Mecca",
+      "Medina",
+      "Surahs"
+    ],
+    "Sajdat al-Tilawah (سجدة التلاوة)": [
+      "Prostration",
+      "Recitation",
+      "Verse"
+    ],
+    "Isnad (الإسناد)": [
+      "Chain",
+      "Narrators",
+      "Hadith"
+    ],
+    "Sahih al-Bukhari (صحيح البخاري)": [
+      "Hadith",
+      "Collection",
+      "Authentic"
+    ],
+    "Ayat al-Kursi (آية الكرسي)": [
+      "Verse",
+      "Throne",
+      "Protection"
+    ],
+    "Surah al-Kahf (سورة الكهف)": [
+      "Friday",
+      "Cave",
+      "Chapter"
+    ],
+    "Prophet Adam (آدم)": [
+      "First",
+      "Hawa",
+      "Paradise"
+    ],
+    "Prophet Yunus (يونس)": [
+      "Whale",
+      "Belly",
+      "Fish"
+    ],
+    "Prophet Sulayman (سليمان)": [
+      "Solomon",
+      "Birds",
+      "Jinn"
+    ],
+    "Prophet Ayyub (أيوب)": [
+      "Patience",
+      "Illness",
+      "Job"
+    ],
+    "Dhul-Qarnayn (ذو القرنين)": [
+      "Wall",
+      "Two horns",
+      "King"
+    ],
+    "Ashab al-Kahf, the People of the Cave (أصحاب الكهف)": [
+      "Sleepers",
+      "Dog",
+      "Centuries"
+    ],
+    "Maryam (مريم)": [
+      "Jesus",
+      "Mother",
+      "Palm"
+    ],
+    "Year of the Elephant (عام الفيل)": [
+      "Abraha",
+      "Birds",
+      "Mecca"
+    ],
+    "Cave of Hira (غار حراء)": [
+      "Revelation",
+      "Mountain",
+      "First"
+    ],
+    "Boycott of Shi'b Abi Talib (حصار شعب أبي طالب)": [
+      "Quraysh",
+      "Valley",
+      "Starvation"
+    ],
+    "Year of Sorrow (عام الحزن)": [
+      "Khadija",
+      "Abu Talib",
+      "Deaths"
+    ],
+    "Migration to Abyssinia (الهجرة إلى الحبشة)": [
+      "Najashi",
+      "Ethiopia",
+      "Refuge"
+    ],
+    "Pledge of Aqaba (بيعة العقبة)": [
+      "Medina",
+      "Ansar",
+      "Oath"
+    ],
+    "Constitution of Medina (صحيفة المدينة)": [
+      "Treaty",
+      "Document",
+      "Jews"
+    ],
+    "Muhajirun (المهاجرون)": [
+      "Emigrants",
+      "Mecca",
+      "Migrants"
+    ],
+    "Ansar (الأنصار)": [
+      "Helpers",
+      "Medina",
+      "Hosts"
+    ],
+    "Uhud (أحد)": [
+      "Battle",
+      "Archers",
+      "Mountain"
+    ],
+    "The Trench (الخندق)": [
+      "Khandaq",
+      "Salman",
+      "Siege"
+    ],
+    "Khaybar (خيبر)": [
+      "Jews",
+      "Fortress",
+      "Ali"
+    ],
+    "Mu'tah (مؤتة)": [
+      "Battle",
+      "Byzantine",
+      "Zaid"
+    ],
+    "Hunayn (حنين)": [
+      "Battle",
+      "Hawazin",
+      "Valley"
+    ],
+    "Tabuk (تبوك)": [
+      "Expedition",
+      "Byzantine",
+      "Heat"
+    ],
+    "Hudaybiyyah (الحديبية)": [
+      "Treaty",
+      "Quraysh",
+      "Truce"
+    ],
+    "Fath Makkah, the Conquest of Mecca (فتح مكة)": [
+      "Idols",
+      "Kaaba",
+      "Victory"
+    ],
+    "Farewell Sermon (خطبة الوداع)": [
+      "Last",
+      "Arafat",
+      "Hajj"
+    ],
+    "Khulafa al-Rashidun (الخلفاء الراشدون)": [
+      "Four",
+      "Caliphs",
+      "Rightly guided"
+    ],
+    "Saqifah (سقيفة بني ساعدة)": [
+      "Succession",
+      "Abu Bakr",
+      "Meeting"
+    ],
+    "Ridda Wars (حروب الردة)": [
+      "Apostasy",
+      "Abu Bakr",
+      "Tribes"
+    ],
+    "Yamamah (اليمامة)": [
+      "Battle",
+      "Musaylima",
+      "Hafiz"
+    ],
+    "Yarmouk (اليرموك)": [
+      "Byzantine",
+      "Syria",
+      "Khalid"
+    ],
+    "Qadisiyyah (القادسية)": [
+      "Persians",
+      "Sa'd",
+      "Iraq"
+    ],
+    "Conquest of Jerusalem (فتح بيت المقدس)": [
+      "Umar",
+      "Keys",
+      "Patriarch"
+    ],
+    "Compilation of the Quran under Uthman (جمع القرآن)": [
+      "Mushaf",
+      "Copies",
+      "Caliph"
+    ],
+    "Battle of the Camel (الجمل)": [
+      "Aisha",
+      "Ali",
+      "Basra"
+    ],
+    "Siffin (صفين)": [
+      "Muawiya",
+      "Ali",
+      "Arbitration"
+    ],
+    "Karbala (كربلاء)": [
+      "Hussein",
+      "Ashura",
+      "Iraq"
+    ],
+    "Ashura (عاشوراء)": [
+      "Tenth",
+      "Muharram",
+      "Hussein"
+    ],
+    "Umayyad Caliphate (الدولة الأموية)": [
+      "Damascus",
+      "Muawiya",
+      "Dynasty"
+    ],
+    "Abbasid Caliphate (الدولة العباسية)": [
+      "Baghdad",
+      "Harun",
+      "Dynasty"
+    ],
+    "Conquest of Andalusia (فتح الأندلس)": [
+      "Tariq",
+      "Spain",
+      "Gibraltar"
+    ],
+    "Hattin (حطين)": [
+      "Saladin",
+      "Crusaders",
+      "Jerusalem"
+    ],
+    "Ain Jalut (عين جالوت)": [
+      "Mongols",
+      "Mamluks",
+      "Qutuz"
+    ],
+    "Fall of Baghdad (سقوط بغداد)": [
+      "Mongols",
+      "Hulagu",
+      "1258"
+    ],
+    "Conquest of Constantinople (فتح القسطنطينية)": [
+      "Fatih",
+      "1453",
+      "Ottomans"
+    ],
+    "Khadija bint Khuwaylid (خديجة بنت خويلد)": [
+      "Wife",
+      "Prophet",
+      "Merchant"
+    ],
+    "Aisha bint Abi Bakr (عائشة بنت أبي بكر)": [
+      "Wife",
+      "Prophet",
+      "Scholar"
+    ],
+    "Fatima al-Zahra (فاطمة الزهراء)": [
+      "Daughter",
+      "Prophet",
+      "Ali"
+    ],
+    "Abu Bakr al-Siddiq (أبو بكر الصديق)": [
+      "Caliph",
+      "First",
+      "Cave"
+    ],
+    "Umar ibn al-Khattab (عمر بن الخطاب)": [
+      "Caliph",
+      "Second",
+      "Farooq"
+    ],
+    "Uthman ibn Affan (عثمان بن عفان)": [
+      "Caliph",
+      "Third",
+      "Quran"
+    ],
+    "Ali ibn Abi Talib (علي بن أبي طالب)": [
+      "Caliph",
+      "Fourth",
+      "Cousin"
+    ],
+    "Hamza ibn Abd al-Muttalib (حمزة بن عبد المطلب)": [
+      "Uncle",
+      "Lion",
+      "Uhud"
+    ],
+    "Ja'far ibn Abi Talib (جعفر بن أبي طالب)": [
+      "Abyssinia",
+      "Cousin",
+      "Mu'tah"
+    ],
+    "Khalid ibn al-Walid (خالد بن الوليد)": [
+      "General",
+      "Sword",
+      "Yarmouk"
+    ],
+    "Bilal ibn Rabah (بلال بن رباح)": [
+      "Adhan",
+      "Muezzin",
+      "Abyssinian"
+    ],
+    "Salman al-Farsi (سلمان الفارسي)": [
+      "Persian",
+      "Trench",
+      "Companion"
+    ],
+    "Sumayya bint Khayyat (سمية بنت خياط)": [
+      "First",
+      "Martyr",
+      "Woman"
+    ],
+    "Abu Hurayra (أبو هريرة)": [
+      "Hadith",
+      "Narrator",
+      "Cat"
+    ],
+    "Abdullah ibn Abbas (عبد الله بن عباس)": [
+      "Cousin",
+      "Tafsir",
+      "Scholar"
+    ],
+    "Mus'ab ibn Umayr (مصعب بن عمير)": [
+      "Medina",
+      "Ambassador",
+      "Uhud"
+    ],
+    "Abdul Rahman ibn Awf (عبد الرحمن بن عوف)": [
+      "Wealthy",
+      "Merchant",
+      "Companion"
+    ],
+    "Zaid ibn Thabit (زيد بن ثابت)": [
+      "Scribe",
+      "Quran",
+      "Companion"
+    ],
+    "Amr ibn al-As (عمرو بن العاص)": [
+      "Egypt",
+      "Conqueror",
+      "General"
+    ],
+    "Mu'adh ibn Jabal (معاذ بن جبل)": [
+      "Yemen",
+      "Judge",
+      "Companion"
+    ],
+    "Abu Ubayda ibn al-Jarrah (أبو عبيدة بن الجراح)": [
+      "Trustworthy",
+      "Syria",
+      "General"
+    ],
+    "Sa'd ibn Abi Waqqas (سعد بن أبي وقاص)": [
+      "Qadisiyyah",
+      "Archer",
+      "Persia"
+    ],
+    "Asma bint Abi Bakr (أسماء بنت أبي بكر)": [
+      "Belt",
+      "Hijra",
+      "Daughter"
+    ],
+    "Umm Salama (أم سلمة)": [
+      "Wife",
+      "Prophet",
+      "Hudaybiyyah"
+    ],
+    "Nusayba bint Ka'b (نسيبة بنت كعب)": [
+      "Uhud",
+      "Defender",
+      "Warrior"
+    ],
+    "Al-Najashi, the king of Abyssinia (النجاشي)": [
+      "Ethiopia",
+      "Refuge",
+      "Christian"
+    ],
+    "Abu Hanifa (أبو حنيفة)": [
+      "Hanafi",
+      "School",
+      "Imam"
+    ],
+    "Malik ibn Anas (مالك بن أنس)": [
+      "Maliki",
+      "Medina",
+      "Muwatta"
+    ],
+    "Al-Shafi'i (الشافعي)": [
+      "Imam",
+      "School",
+      "Risala"
+    ],
+    "Ahmad ibn Hanbal (أحمد بن حنبل)": [
+      "Hanbali",
+      "School",
+      "Imam"
+    ],
+    "Al-Bukhari (البخاري)": [
+      "Sahih",
+      "Hadith",
+      "Collector"
+    ],
+    "Muslim ibn al-Hajjaj (مسلم بن الحجاج)": [
+      "Sahih",
+      "Hadith",
+      "Collector"
+    ],
+    "Al-Tabari (الطبري)": [
+      "Historian",
+      "Tafsir",
+      "Persian"
+    ],
+    "Al-Ghazali (الغزالي)": [
+      "Revival",
+      "Sufi",
+      "Philosopher"
+    ],
+    "Al-Nawawi (النووي)": [
+      "Forty",
+      "Hadith",
+      "Damascus"
+    ],
+    "Ibn Taymiyyah (ابن تيمية)": [
+      "Damascus",
+      "Scholar",
+      "Hanbali"
+    ],
+    "Ibn al-Qayyim (ابن القيم)": [
+      "Scholar",
+      "Student",
+      "Hanbali"
+    ],
+    "Ibn Kathir (ابن كثير)": [
+      "Tafsir",
+      "History",
+      "Scholar"
+    ],
+    "Hasan al-Basri (الحسن البصري)": [
+      "Basra",
+      "Ascetic",
+      "Scholar"
+    ],
+    "Rabia al-Adawiyya (رابعة العدوية)": [
+      "Sufi",
+      "Love",
+      "Woman"
+    ],
+    "Fatima al-Fihri (فاطمة الفهرية)": [
+      "University",
+      "Morocco",
+      "Founder"
+    ],
+    "Umar ibn Abd al-Aziz (عمر بن عبد العزيز)": [
+      "Caliph",
+      "Just",
+      "Umayyad"
+    ],
+    "Harun al-Rashid (هارون الرشيد)": [
+      "Caliph",
+      "Baghdad",
+      "Abbasid"
+    ],
+    "Tariq ibn Ziyad (طارق بن زياد)": [
+      "Gibraltar",
+      "Spain",
+      "General"
+    ],
+    "Qutuz (قطز)": [
+      "Ain Jalut",
+      "Mamluk",
+      "Sultan"
+    ],
+    "Baybars (بيبرس)": [
+      "Mamluk",
+      "Sultan",
+      "Mongols"
+    ],
+    "Muhammad al-Fatih (محمد الفاتح)": [
+      "Constantinople",
+      "Ottoman",
+      "Sultan"
+    ],
+    "Suleiman the Magnificent (سليمان القانوني)": [
+      "Ottoman",
+      "Sultan",
+      "Empire"
     ],
     "Piano": [
       "Keys",
