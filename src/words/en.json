@@ -3,6 +3,560 @@
   "dir": "ltr",
   "categories": [
     {
+      "id": "celebrities",
+      "name": "Celebrities",
+      "emoji": "⭐",
+      "words": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Tom Cruise",
+        "Morgan Freeman",
+        "Jim Carrey",
+        "Dwayne Johnson",
+        "Brad Pitt",
+        "Arnold Schwarzenegger",
+        "Jennifer Aniston",
+        "Angelina Jolie",
+        "Emma Watson",
+        "Oprah Winfrey",
+        "Will Smith",
+        "Johnny Depp",
+        "Keanu Reeves",
+        "Scarlett Johansson",
+        "Julia Roberts",
+        "Nicole Kidman",
+        "Jackie Chan",
+        "Charlie Chaplin",
+        "Marilyn Monroe",
+        "Kim Kardashian",
+        "Elon Musk",
+        "Bill Gates",
+        "Steve Jobs",
+        "Gordon Ramsay",
+        "Robin Williams",
+        "Denzel Washington",
+        "Hugh Jackman",
+        "Zendaya",
+        "Ryan Reynolds",
+        "Mark Zuckerberg"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Scientists & Inventors",
+      "emoji": "🔬",
+      "words": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Erwin Schrödinger",
+        "Stephen Hawking",
+        "James Clerk Maxwell",
+        "Michael Faraday",
+        "Nikola Tesla",
+        "Marie Curie",
+        "Edwin Hubble",
+        "Carl Sagan",
+        "Alessandro Volta",
+        "André-Marie Ampère",
+        "Georg Ohm",
+        "James Joule",
+        "Lord Kelvin",
+        "Heinrich Hertz",
+        "Robert Boyle",
+        "Alfred Nobel",
+        "Fritz Haber",
+        "Charles Darwin",
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Robert Koch",
+        "William Harvey",
+        "Archimedes",
+        "Pythagoras",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "The Wright Brothers",
+        "James Watt",
+        "Leonardo da Vinci",
+        "Ibn Rushd (ابن رشد)",
+        "Al-Razi (الرازي)",
+        "Al-Zahrawi (الزهراوي)",
+        "Jabir ibn Hayyan (جابر بن حيان)",
+        "Ibn al-Nafis (ابن النفيس)",
+        "Al-Biruni (البيروني)",
+        "Al-Kindi (الكندي)",
+        "Al-Farabi (الفارابي)",
+        "Al-Idrisi (الإدريسي)",
+        "Ibn Khaldun (ابن خلدون)",
+        "Al-Jazari (الجزري)",
+        "Al-Battani (البتاني)",
+        "Al-Tusi (الطوسي)",
+        "Ibn Firnas (ابن فرناس)",
+        "Maryam al-Astrulabi (مريم الأسطرلابي)",
+        "Ahmed Zewail (أحمد زويل)",
+        "Magdi Yacoub (مجدي يعقوب)",
+        "Farouk El-Baz (فاروق الباز)",
+        "Ali Mosharafa (علي مشرفة)",
+        "Sameera Moussa (سميرة موسى)"
+      ]
+    },
+    {
+      "id": "musicians",
+      "name": "Musicians",
+      "emoji": "🎤",
+      "words": [
+        "Lady Gaga",
+        "Justin Bieber",
+        "Rihanna",
+        "Adele",
+        "Ed Sheeran",
+        "Michael Jackson",
+        "Elton John",
+        "Freddie Mercury",
+        "The Beatles",
+        "Madonna",
+        "Taylor Swift",
+        "Elvis Presley",
+        "Beyonce",
+        "Bruno Mars",
+        "Shakira",
+        "Eminem",
+        "Drake",
+        "Billie Eilish",
+        "Coldplay",
+        "Queen",
+        "ABBA",
+        "BTS",
+        "Bob Marley",
+        "Whitney Houston",
+        "Celine Dion",
+        "Britney Spears",
+        "Katy Perry",
+        "Ariana Grande",
+        "Mozart",
+        "Beethoven",
+        "The Rolling Stones",
+        "Frank Sinatra",
+        "Dua Lipa"
+      ]
+    },
+    {
+      "id": "movies-tv",
+      "name": "Movies & TV",
+      "emoji": "🎬",
+      "words": [
+        "Forrest Gump",
+        "The Lord of the Rings",
+        "Rocky",
+        "Jaws",
+        "Toy Story",
+        "The Wizard of Oz",
+        "Home Alone",
+        "Avatar",
+        "Friends",
+        "Stranger Things",
+        "The Simpsons",
+        "The Lion King",
+        "Titanic",
+        "Star Wars",
+        "Finding Nemo",
+        "Jurassic Park",
+        "Frozen",
+        "Harry Potter",
+        "The Avengers",
+        "The Godfather",
+        "Back to the Future",
+        "E.T.",
+        "Pirates of the Caribbean",
+        "The Matrix",
+        "Indiana Jones",
+        "James Bond",
+        "Mission Impossible",
+        "Ghostbusters",
+        "Grease",
+        "Mamma Mia",
+        "Inception",
+        "Kung Fu Panda",
+        "Despicable Me",
+        "Game of Thrones",
+        "Breaking Bad",
+        "Squid Game",
+        "The Office",
+        "Up",
+        "Cars",
+        "Aladdin",
+        "Beauty and the Beast",
+        "The Hunger Games",
+        "Fast and Furious",
+        "Tom and Jerry",
+        "The Shawshank Redemption",
+        "The Dark Knight",
+        "Schindler's List",
+        "Pulp Fiction",
+        "Fight Club",
+        "Interstellar",
+        "Gladiator",
+        "Parasite",
+        "Spirited Away",
+        "Saving Private Ryan",
+        "The Terminator",
+        "Oppenheimer",
+        "WALL-E",
+        "Django Unchained",
+        "Coco",
+        "Chernobyl",
+        "Planet Earth",
+        "Band of Brothers",
+        "Rick and Morty",
+        "Peaky Blinders",
+        "Better Call Saul",
+        "Money Heist",
+        "Black Mirror",
+        "The Sopranos",
+        "The Big Bang Theory",
+        "How I Met Your Mother",
+        "Prison Break",
+        "Narcos",
+        "The Last of Us",
+        "South Park",
+        "Ice Age",
+        "Monsters, Inc.",
+        "The Incredibles",
+        "Ratatouille",
+        "Inside Out",
+        "Moana",
+        "Encanto",
+        "Zootopia",
+        "Madagascar",
+        "How to Train Your Dragon",
+        "Tangled",
+        "Mulan",
+        "The Little Mermaid",
+        "The Jungle Book",
+        "Alice in Wonderland",
+        "Lilo & Stitch",
+        "Big Hero 6",
+        "Hotel Transylvania",
+        "Puss in Boots",
+        "Super Mario Bros. Movie",
+        "Top Gun: Maverick",
+        "Braveheart",
+        "Troy",
+        "300",
+        "The Mummy",
+        "Jumanji",
+        "Men in Black",
+        "Black Panther",
+        "Guardians of the Galaxy",
+        "Transformers",
+        "The Karate Kid",
+        "John Wick",
+        "Gravity",
+        "The Martian",
+        "Alien",
+        "Mad Max",
+        "Blade Runner",
+        "Dune",
+        "Rush Hour",
+        "Night at the Museum",
+        "Cast Away",
+        "The Truman Show",
+        "Catch Me If You Can",
+        "The Prestige",
+        "Shutter Island",
+        "Life of Pi",
+        "The Pursuit of Happyness",
+        "Bohemian Rhapsody",
+        "The Greatest Showman",
+        "La La Land",
+        "The Mask",
+        "Ace Ventura",
+        "Dumb and Dumber",
+        "3 Idiots",
+        "Dangal",
+        "Baahubali",
+        "RRR",
+        "Kung Fu Hustle",
+        "Crouching Tiger",
+        "Train to Busan",
+        "Amélie",
+        "Life Is Beautiful",
+        "Cinema Paradiso",
+        "Pan's Labyrinth",
+        "The Intouchables",
+        "Lagaan",
+        "Slumdog Millionaire",
+        "The Message (الرسالة)",
+        "Lion of the Desert (أسد الصحراء)",
+        "My Neighbor Totoro",
+        "Princess Mononoke",
+        "Naruto",
+        "One Piece",
+        "Dragon Ball",
+        "Attack on Titan",
+        "Death Note",
+        "Doraemon",
+        "Detective Conan",
+        "Captain Tsubasa",
+        "Looney Tunes",
+        "The Pink Panther",
+        "Doctor Who",
+        "Lost",
+        "The Walking Dead",
+        "Suits",
+        "House M.D.",
+        "Grey's Anatomy",
+        "Vikings",
+        "The Witcher",
+        "The Crown",
+        "Dark",
+        "Lupin",
+        "Merlin",
+        "Wednesday",
+        "Modern Family",
+        "Seinfeld",
+        "Brooklyn Nine-Nine",
+        "Parks and Recreation",
+        "The Fresh Prince of Bel-Air",
+        "Power Rangers",
+        "Teenage Mutant Ninja Turtles",
+        "12 Angry Men",
+        "Goodfellas",
+        "Se7en",
+        "The Silence of the Lambs",
+        "Léon: The Professional",
+        "Heat",
+        "Scarface",
+        "Taxi Driver",
+        "Casino",
+        "The Departed",
+        "Reservoir Dogs",
+        "Memento",
+        "Snatch",
+        "Prisoners",
+        "Gone Girl",
+        "The Sixth Sense",
+        "No Country for Old Men",
+        "The Shining",
+        "One Flew Over the Cuckoo's Nest",
+        "American History X",
+        "The Green Mile",
+        "Good Will Hunting",
+        "Dead Poets Society",
+        "A Beautiful Mind",
+        "American Beauty",
+        "Whiplash",
+        "Gran Torino",
+        "The Pianist",
+        "Amadeus",
+        "Scent of a Woman",
+        "Requiem for a Dream",
+        "Eternal Sunshine",
+        "The Wolf of Wall Street",
+        "Ford v Ferrari",
+        "Raging Bull",
+        "Apocalypse Now",
+        "Full Metal Jacket",
+        "Das Boot",
+        "Downfall",
+        "Die Hard",
+        "Aliens",
+        "Inglourious Basterds",
+        "Hacksaw Ridge",
+        "1917",
+        "Casablanca",
+        "Citizen Kane",
+        "Psycho",
+        "Rear Window",
+        "Vertigo",
+        "North by Northwest",
+        "Sunset Boulevard",
+        "Some Like It Hot",
+        "Singin' in the Rain",
+        "Lawrence of Arabia",
+        "The Bridge on the River Kwai",
+        "Modern Times",
+        "City Lights",
+        "The Great Dictator",
+        "Dr. Strangelove",
+        "2001: A Space Odyssey",
+        "A Clockwork Orange",
+        "The Good, the Bad and the Ugly",
+        "Once Upon a Time in the West",
+        "Monty Python Holy Grail",
+        "Howl's Moving Castle",
+        "Grave of the Fireflies",
+        "Your Name",
+        "Into the Spider-Verse",
+        "Klaus",
+        "Taare Zameen Par",
+        "Seven Samurai",
+        "Rashomon",
+        "City of God",
+        "The Lives of Others",
+        "The Usual Suspects",
+        "Raiders of the Lost Ark",
+        "The Thing",
+        "Kill Bill: Vol. 1",
+        "Unforgiven",
+        "The Elephant Man",
+        "The Gold Rush",
+        "Westworld",
+        "Mr. Robot",
+        "The Boys",
+        "Arcane",
+        "Battlestar Galactica",
+        "Firefly",
+        "Star Trek: The Next Generation",
+        "House of the Dragon",
+        "Ted Lasso",
+        "The Bear",
+        "BoJack Horseman",
+        "Fullmetal Alchemist",
+        "Hunter x Hunter",
+        "Cowboy Bebop",
+        "Steins;Gate",
+        "Code Geass",
+        "Neon Genesis Evangelion",
+        "Gintama",
+        "Vinland Saga",
+        "Demon Slayer",
+        "Monster",
+        "Clannad"
+      ]
+    },
+    {
+      "id": "characters",
+      "name": "Characters",
+      "emoji": "🦸",
+      "words": [
+        "Shrek",
+        "Pinocchio",
+        "Cinderella",
+        "Mickey Mouse",
+        "Snow White",
+        "SpongeBob SquarePants",
+        "Darth Vader",
+        "Sherlock Holmes",
+        "Mario",
+        "Iron Man",
+        "Spider-Man",
+        "Batman",
+        "Wonder Woman",
+        "Superman",
+        "Mr Bean",
+        "Barbie",
+        "Santa Claus",
+        "Hulk",
+        "Captain America",
+        "Joker",
+        "Homer Simpson",
+        "Bugs Bunny",
+        "Winnie the Pooh",
+        "Peter Pan",
+        "Robin Hood",
+        "Dracula",
+        "Frankenstein",
+        "Tarzan",
+        "Pikachu",
+        "Sonic the Hedgehog",
+        "Yoda",
+        "Gandalf",
+        "Elsa",
+        "Buzz Lightyear",
+        "Scooby-Doo",
+        "Garfield",
+        "Popeye",
+        "Captain Jack Sparrow",
+        "Hello Kitty",
+        "Little Red Riding Hood"
+      ]
+    },
+    {
+      "id": "games",
+      "name": "Games & Toys",
+      "emoji": "🎮",
+      "words": [
+        "Tetris",
+        "Pokemon",
+        "Minecraft",
+        "Fortnite",
+        "Pac-Man",
+        "The Sims",
+        "Angry Birds",
+        "Candy Crush",
+        "FIFA",
+        "Call of Duty",
+        "Grand Theft Auto",
+        "Among Us",
+        "Roblox",
+        "Street Fighter",
+        "Zelda",
+        "Space Invaders",
+        "Chess",
+        "Monopoly",
+        "Scrabble",
+        "Uno",
+        "Jenga",
+        "Rubik's Cube",
+        "PUBG",
+        "Clash of Clans",
+        "Subway Surfers",
+        "Mortal Kombat",
+        "Rocket League",
+        "Temple Run",
+        "Fall Guys",
+        "Yo-yo",
+        "Marbles",
+        "Hopscotch",
+        "Kite",
+        "Ludo",
+        "Dominoes",
+        "Poker",
+        "Snakes and Ladders",
+        "Connect Four",
+        "Hangman",
+        "Twister"
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "emoji": "🦒",
+      "words": [
+        "Elephant",
+        "Penguin",
+        "Kangaroo",
+        "Octopus",
+        "Giraffe",
+        "Hedgehog",
+        "Dolphin",
+        "Flamingo",
+        "Lion",
+        "Tiger",
+        "Panda",
+        "Koala",
+        "Zebra",
+        "Crocodile",
+        "Shark",
+        "Owl",
+        "Camel",
+        "Snake",
+        "Butterfly",
+        "Monkey",
+        "Bat",
+        "Peacock",
+        "Polar Bear",
+        "Sloth",
+        "Chameleon",
+        "Parrot",
+        "Whale",
+        "Horse",
+        "Rabbit",
+        "Spider"
+      ]
+    },
+    {
       "id": "countries",
       "name": "Countries",
       "emoji": "🌍",
@@ -12,15 +566,124 @@
         "Brazil",
         "Italy",
         "France",
+        "Mexico",
         "India",
         "China",
         "Australia",
+        "Canada",
+        "United States",
+        "United Kingdom",
         "Germany",
+        "Spain",
+        "Russia",
         "Saudi Arabia",
+        "Greece",
         "Turkey",
-        "Switzerland",
+        "Argentina",
+        "South Africa",
+        "Morocco",
         "Jamaica",
-        "Morocco"
+        "Switzerland",
+        "Netherlands",
+        "Ireland",
+        "Sweden",
+        "Norway",
+        "Iceland",
+        "Thailand",
+        "South Korea",
+        "Portugal",
+        "New Zealand",
+        "Kenya",
+        "Peru",
+        "Cuba",
+        "Nigeria",
+        "Lebanon",
+        "Jordan",
+        "Indonesia",
+        "United Arab Emirates",
+        "Ethiopia",
+        "Ghana",
+        "Tanzania",
+        "Senegal",
+        "Poland",
+        "Ukraine",
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "Czech Republic",
+        "Hungary",
+        "Romania",
+        "Pakistan",
+        "Bangladesh",
+        "Iran",
+        "Afghanistan",
+        "Malaysia",
+        "Vietnam",
+        "Philippines",
+        "Sri Lanka",
+        "Nepal",
+        "North Korea",
+        "Colombia",
+        "Chile",
+        "Venezuela",
+        "Ecuador",
+        "Iraq",
+        "Syria",
+        "Palestine",
+        "Kuwait",
+        "Qatar",
+        "Libya",
+        "Tunisia",
+        "Algeria",
+        "Sudan",
+        "Yemen",
+        "Oman"
+      ]
+    },
+    {
+      "id": "hard-countries",
+      "name": "Hard Countries",
+      "emoji": "🗺️",
+      "words": [
+        "Uganda",
+        "Ivory Coast",
+        "Cameroon",
+        "Chad",
+        "Zimbabwe",
+        "Bulgaria",
+        "Serbia",
+        "Croatia",
+        "Bosnia and Herzegovina",
+        "Albania",
+        "Slovakia",
+        "Luxembourg",
+        "Malta",
+        "Cyprus",
+        "Monaco",
+        "Vatican City",
+        "Maldives",
+        "Kazakhstan",
+        "Uzbekistan",
+        "Turkmenistan",
+        "Mongolia",
+        "Myanmar",
+        "Cambodia",
+        "Laos",
+        "Azerbaijan",
+        "Georgia",
+        "Armenia",
+        "Bolivia",
+        "Uruguay",
+        "Paraguay",
+        "Panama",
+        "Costa Rica",
+        "Guatemala",
+        "Dominican Republic",
+        "Bahamas",
+        "Bahrain",
+        "Somalia",
+        "Mauritania"
       ]
     },
     {
@@ -31,17 +694,81 @@
         "Paris",
         "New York",
         "Venice",
+        "Cape Town",
         "London",
         "Tokyo",
         "Rome",
         "Dubai",
         "Cairo",
+        "Los Angeles",
         "Las Vegas",
+        "Rio de Janeiro",
         "Sydney",
         "Barcelona",
-        "Moscow",
+        "Amsterdam",
         "Istanbul",
-        "Hollywood"
+        "Moscow",
+        "Hollywood",
+        "Mecca",
+        "Beijing",
+        "Hong Kong",
+        "Singapore",
+        "Berlin",
+        "Athens",
+        "Bangkok",
+        "Mumbai",
+        "Toronto",
+        "San Francisco",
+        "Chicago",
+        "Miami",
+        "Marrakech",
+        "Riyadh",
+        "Madrid",
+        "Mexico City",
+        "Seoul",
+        "Lisbon",
+        "Havana",
+        "Vienna",
+        "Alexandria",
+        "Luxor",
+        "Aswan",
+        "Sharm El-Sheikh",
+        "Jerusalem",
+        "Jeddah",
+        "Baghdad",
+        "Damascus",
+        "Beirut",
+        "Amman",
+        "Doha",
+        "Abu Dhabi",
+        "Tehran",
+        "Prague",
+        "Budapest",
+        "Munich",
+        "Milan",
+        "Florence",
+        "Brussels",
+        "Dublin",
+        "Edinburgh",
+        "Stockholm",
+        "Copenhagen",
+        "Zurich",
+        "St. Petersburg",
+        "Manchester",
+        "Washington D.C.",
+        "Boston",
+        "New Orleans",
+        "Buenos Aires",
+        "Sao Paulo",
+        "Vancouver",
+        "Shanghai",
+        "New Delhi",
+        "Kyoto",
+        "Kuala Lumpur",
+        "Melbourne",
+        "Johannesburg",
+        "Nairobi",
+        "Lagos"
       ]
     },
     {
@@ -49,20 +776,45 @@
       "name": "Landmarks & Nature",
       "emoji": "🗼",
       "words": [
+        "Great Wall of China",
+        "Sahara Desert",
+        "Mount Everest",
+        "Amazon Rainforest",
         "Eiffel Tower",
         "Statue of Liberty",
         "Pyramids of Giza",
         "Taj Mahal",
         "Colosseum",
         "Big Ben",
-        "Great Wall of China",
-        "Mount Everest",
-        "Sphinx",
-        "Machu Picchu",
+        "Leaning Tower of Pisa",
+        "Sydney Opera House",
         "Burj Khalifa",
+        "Machu Picchu",
+        "Stonehenge",
+        "Christ the Redeemer",
+        "Golden Gate Bridge",
+        "Mount Rushmore",
         "Niagara Falls",
+        "Grand Canyon",
         "Petra",
-        "Christ the Redeemer"
+        "Sphinx",
+        "Buckingham Palace",
+        "White House",
+        "Times Square",
+        "Louvre",
+        "Tower Bridge",
+        "Mount Fuji",
+        "Dead Sea",
+        "Nile River",
+        "Great Barrier Reef",
+        "Victoria Falls",
+        "Disneyland",
+        "Empire State Building",
+        "Sagrada Familia",
+        "Red Square",
+        "North Pole",
+        "Mount Kilimanjaro",
+        "Easter Island"
       ]
     },
     {
@@ -70,528 +822,6981 @@
       "name": "Food & Drink",
       "emoji": "🍕",
       "words": [
-        "Pineapple",
-        "Watermelon",
-        "Avocado",
         "Pizza",
         "Sushi",
+        "Chocolate Cake",
         "Popcorn",
         "Pancakes",
         "Cappuccino",
+        "Burrito",
+        "Ice Cream",
         "Hamburger",
+        "French Fries",
         "Hot Dog",
         "Spaghetti",
         "Tacos",
         "Falafel",
-        "Chocolate Cake",
-        "Ice Cream"
+        "Hummus",
+        "Shawarma",
+        "Croissant",
+        "Donut",
+        "Cheesecake",
+        "Pineapple",
+        "Watermelon",
+        "Avocado",
+        "Orange Juice",
+        "Milkshake",
+        "Fried Chicken",
+        "Lasagna",
+        "Kebab",
+        "Ramen",
+        "Waffles",
+        "Cotton Candy",
+        "Lemonade"
       ]
     },
     {
-      "id": "celebrities",
-      "name": "Celebrities",
-      "emoji": "⭐",
+      "id": "sports",
+      "name": "Sports",
+      "emoji": "⚽",
       "words": [
-        "Tom Cruise",
-        "Tom Hanks",
-        "Leonardo DiCaprio",
-        "Morgan Freeman",
-        "Jim Carrey",
-        "Dwayne Johnson",
-        "Brad Pitt",
-        "Arnold Schwarzenegger",
-        "Johnny Depp",
-        "Keanu Reeves",
-        "Will Smith",
-        "Jackie Chan",
-        "Charlie Chaplin",
-        "Elon Musk",
-        "Gordon Ramsay",
-        "Jennifer Aniston",
-        "Robin Williams",
-        "Denzel Washington"
+        "Soccer",
+        "Yoga",
+        "Skateboarding",
+        "Marathon",
+        "Table Tennis",
+        "Surfing",
+        "Bowling",
+        "Karate",
+        "Tennis",
+        "Rugby",
+        "Golf",
+        "Formula 1",
+        "Basketball",
+        "Baseball",
+        "American Football",
+        "Ice Hockey",
+        "Volleyball",
+        "Cricket",
+        "Cycling",
+        "Athletics",
+        "Boxing",
+        "Swimming",
+        "Skiing",
+        "Snowboarding",
+        "Wrestling",
+        "Badminton",
+        "Handball",
+        "Water Polo",
+        "Gymnastics",
+        "Horse Racing",
+        "Archery",
+        "Fencing",
+        "Diving",
+        "Rowing",
+        "Sailing",
+        "Darts",
+        "Snooker",
+        "Judo",
+        "Rock Climbing",
+        "Weightlifting",
+        "Figure Skating",
+        "Taekwondo",
+        "Olympics",
+        "World Cup",
+        "Super Bowl",
+        "Wimbledon",
+        "Tour de France"
+      ]
+    },
+    {
+      "id": "sports-stars",
+      "name": "Sports Stars",
+      "emoji": "🏅",
+      "words": [
+        "Cristiano Ronaldo",
+        "Serena Williams",
+        "Michael Jordan",
+        "Tiger Woods",
+        "Roger Federer",
+        "Muhammad Ali",
+        "David Beckham",
+        "Lionel Messi",
+        "LeBron James",
+        "Usain Bolt",
+        "Mohamed Salah",
+        "Neymar",
+        "Kylian Mbappe",
+        "Zinedine Zidane",
+        "Pele",
+        "Diego Maradona",
+        "Ronaldinho",
+        "Rafael Nadal",
+        "Novak Djokovic",
+        "Michael Phelps",
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Mike Tyson",
+        "Kobe Bryant",
+        "Shaquille O'Neal",
+        "Stephen Curry",
+        "Tom Brady",
+        "Simone Biles",
+        "Conor McGregor",
+        "Wayne Rooney",
+        "Zlatan Ibrahimovic",
+        "Karim Benzema",
+        "Erling Haaland",
+        "Virat Kohli",
+        "Sachin Tendulkar",
+        "Khabib Nurmagomedov",
+        "Valentino Rossi",
+        "Ayrton Senna",
+        "Wayne Gretzky"
+      ]
+    },
+    {
+      "id": "brands",
+      "name": "Brands",
+      "emoji": "🏷️",
+      "words": [
+        "Lego",
+        "Nike",
+        "McDonald's",
+        "Netflix",
+        "IKEA",
+        "Coca-Cola",
+        "Google",
+        "Adidas",
+        "Apple",
+        "Samsung",
+        "Starbucks",
+        "Microsoft",
+        "Toyota",
+        "Amazon",
+        "Mercedes-Benz",
+        "BMW",
+        "Disney",
+        "Louis Vuitton",
+        "Pepsi",
+        "Gucci",
+        "Colgate",
+        "Sony",
+        "KFC",
+        "Tesla",
+        "Burger King",
+        "Pizza Hut",
+        "Subway",
+        "Rolex",
+        "Ferrari",
+        "Lamborghini",
+        "Red Bull",
+        "Nestle",
+        "Nintendo",
+        "PlayStation",
+        "Uber",
+        "Visa",
+        "Canon",
+        "Heinz",
+        "Kinder",
+        "Nutella",
+        "Pringles",
+        "Oreo",
+        "Zara",
+        "H&M",
+        "Puma",
+        "Ford",
+        "Volkswagen"
+      ]
+    },
+    {
+      "id": "apps",
+      "name": "Apps & Websites",
+      "emoji": "📱",
+      "words": [
+        "Spotify",
+        "Facebook",
+        "eBay",
+        "WhatsApp",
+        "YouTube",
+        "Instagram",
+        "Wikipedia",
+        "Snapchat",
+        "Zoom",
+        "TikTok",
+        "Twitter",
+        "Google Maps",
+        "Gmail",
+        "LinkedIn",
+        "Pinterest",
+        "Reddit",
+        "Telegram",
+        "Tinder",
+        "ChatGPT",
+        "Shazam",
+        "Duolingo",
+        "Discord",
+        "Twitch",
+        "Airbnb",
+        "PayPal"
+      ]
+    },
+    {
+      "id": "activities",
+      "name": "Activities",
+      "emoji": "🎯",
+      "words": [
+        "Karaoke",
+        "Camping",
+        "Fishing",
+        "Baking",
+        "Hide and Seek",
+        "Gardening",
+        "Selfie",
+        "Barbecue",
+        "Dancing",
+        "Painting",
+        "Knitting",
+        "Shopping",
+        "Picnic",
+        "Sleepwalking",
+        "Sunbathing",
+        "Snowball Fight",
+        "Treasure Hunt",
+        "Magic Trick",
+        "Juggling",
+        "Road Trip",
+        "Birthday Party",
+        "Wedding",
+        "Job Interview",
+        "Babysitting",
+        "Jogging",
+        "Bungee Jumping",
+        "Skydiving",
+        "Scuba Diving",
+        "Photography",
+        "Pillow Fight"
+      ]
+    },
+    {
+      "id": "arab-singers",
+      "name": "Arab Singers",
+      "emoji": "🎶",
+      "words": [
+        "Umm Kulthum",
+        "Abdel Halim Hafez",
+        "Fairuz",
+        "Mohamed Abdel Wahab",
+        "Farid al-Atrash",
+        "Asmahan",
+        "Warda",
+        "Sabah",
+        "Nagat El Saghira",
+        "Amr Diab",
+        "Mohamed Mounir",
+        "Hakim",
+        "Tamer Hosny",
+        "Sherine Abdel Wahab",
+        "Angham",
+        "Elissa",
+        "Nancy Ajram",
+        "Haifa Wehbe",
+        "Najwa Karam",
+        "Wael Kfoury",
+        "Kadim Al Sahir",
+        "Majida El Roumi",
+        "Assala Nasri",
+        "Hussain Al Jasmi",
+        "Mohammed Assaf",
+        "Ahlam",
+        "Rashed Al Majed",
+        "Mohamed Abdu",
+        "Latifa",
+        "Saber Rebai",
+        "Cheb Khaled",
+        "Ragheb Alama",
+        "Melhem Zein",
+        "Diana Haddad",
+        "Ruby",
+        "Hamada Helal",
+        "Ahmed Saad",
+        "Mostafa Kamel",
+        "Ali El Haggar"
+      ]
+    },
+    {
+      "id": "egyptian-celebrities",
+      "name": "Egyptian Celebrities",
+      "emoji": "🎭",
+      "words": [
+        "Adel Imam",
+        "Ahmed Zaki",
+        "Soad Hosny",
+        "Faten Hamama",
+        "Omar Sharif",
+        "Yehia El Fakharany",
+        "Ahmed Helmy",
+        "Mohamed Henedy",
+        "Karim Abdel Aziz",
+        "Ahmed El Sakka",
+        "Mohamed Ramadan",
+        "Mostafa Shaban",
+        "Yousra",
+        "Elham Shahin",
+        "Laila Elwi",
+        "Mona Zaki",
+        "Menna Shalabi",
+        "Hend Sabry",
+        "Donia Samir Ghanem",
+        "Ghada Adel",
+        "Ahmed Ezz",
+        "Amr Waked",
+        "Ahmed Mekky",
+        "Hany Ramzy",
+        "Mohamed Saad",
+        "Ali Rabee",
+        "Mahmoud Abdel Aziz",
+        "Nour El-Sherif",
+        "Hussein Fahmy",
+        "Samir Ghanem",
+        "Mohamed Sobhi",
+        "Laila Mourad",
+        "Taher Abu Layla",
+        "Bassem Youssef",
+        "Amr Adib",
+        "Ibrahim Eissa",
+        "Mohamed Aboutrika",
+        "Ahmed Hassan",
+        "Hossam Hassan",
+        "Ibrahim Hassan",
+        "Mido",
+        "Ahmed Hegazi",
+        "Hamo Bika",
+        "Rania Youssef",
+        "Sherine Reda",
+        "Ramez Galal"
+      ]
+    },
+    {
+      "id": "egyptian-culture",
+      "name": "Egyptian Culture",
+      "emoji": "🕌",
+      "words": [
+        "Microbus",
+        "Tuk-tuk",
+        "Tram",
+        "The metro",
+        "Ahwa",
+        "Shisha",
+        "Tea with mint",
+        "Sugarcane juice",
+        "Tamarind drink",
+        "Karkadeh",
+        "Balady bread",
+        "Felucca on the Nile",
+        "Khan el-Khalili",
+        "Al-Hussein",
+        "Al-Azhar",
+        "Tahrir Square",
+        "Downtown",
+        "The Corniche",
+        "Cairo Tower",
+        "Zamalek",
+        "Ramadan lanterns",
+        "Mesaharaty",
+        "Maidat Rahman",
+        "Mawlid",
+        "Sham El-Nessim",
+        "Eid cookies",
+        "Sibou",
+        "Zaffa",
+        "Mahraganat music",
+        "Inshallah",
+        "Ma'alesh",
+        "Galabeya",
+        "Tarboosh",
+        "Shebshebs",
+        "Balcony laundry lines",
+        "Doorman",
+        "Mosque loudspeakers",
+        "Church bells in Shubra",
+        "Thanaweya Amma",
+        "Private tutoring centers",
+        "Ahly vs. Zamalek",
+        "Tawla",
+        "Sebou'",
+        "Evil eye amulets",
+        "Unifying Egypt (توحيد القطرين)",
+        "Great Pyramid built (بناء الهرم الأكبر)",
+        "Battle of Kadesh (معركة قادش)",
+        "Hyksos expelled (طرد الهكسوس)",
+        "Tut's tomb found (اكتشاف مقبرة توت)",
+        "Rosetta Stone found (اكتشاف حجر رشيد)",
+        "Alexandria founded (تأسيس الإسكندرية)",
+        "Conquest of Egypt (فتح مصر)",
+        "Cairo founded (تأسيس القاهرة)",
+        "Battle of Mansoura (معركة المنصورة)",
+        "Rise of the Mamluks (قيام المماليك)",
+        "Ottoman conquest (الفتح العثماني)",
+        "French Campaign (الحملة الفرنسية)",
+        "Battle of the Pyramids (معركة الأهرام)",
+        "Citadel Massacre (مذبحة القلعة)",
+        "Suez Canal opening (افتتاح قناة السويس)",
+        "Urabi Revolt (الثورة العرابية)",
+        "Bombing of Alexandria (ضرب الإسكندرية)",
+        "Denshawai Incident (دنشواي)",
+        "1919 Revolution (ثورة 1919)",
+        "Banque Misr founded (تأسيس بنك مصر)",
+        "Cairo Fire (حريق القاهرة)",
+        "July 23 Revolution (ثورة 23 يوليو)",
+        "Suez Canal nationalized (تأميم قناة السويس)",
+        "Tripartite Aggression (العدوان الثلاثي)",
+        "Union with Syria (الوحدة مع سوريا)",
+        "Aswan High Dam (السد العالي)",
+        "Abu Simbel rescue (إنقاذ أبو سمبل)",
+        "1967 Naksa (نكسة 1967)",
+        "War of Attrition (حرب الاستنزاف)",
+        "October 1973 War (حرب أكتوبر)",
+        "Bar-Lev Line crossing (عبور بارليف)",
+        "Camp David Accords (كامب ديفيد)",
+        "Sadat's assassination (اغتيال السادات)",
+        "Return of Taba (استرداد طابا)",
+        "January 25 Revolution (ثورة 25 يناير)",
+        "June 30 (30 يونيو)",
+        "New Suez Canal (قناة السويس الجديدة)",
+        "Royal Mummies Parade (موكب المومياوات)",
+        "Ever Given stuck (جنوح إيفر جيفن)",
+        "Grand Egyptian Museum (المتحف المصري الكبير)"
+      ]
+    },
+    {
+      "id": "local-food",
+      "name": "Local Food",
+      "emoji": "🍲",
+      "words": [
+        "Koshary",
+        "Ful medames",
+        "Ta'ameya",
+        "Molokhia",
+        "Fattah",
+        "Mahshi",
+        "Warak enab",
+        "Kofta",
+        "Hawawshi",
+        "Sayadeya",
+        "Fiteer meshaltet",
+        "Feseekh",
+        "Sobia",
+        "Shakshouka",
+        "Bamya",
+        "Ruzz bel laban",
+        "Om Ali",
+        "Basbousa",
+        "Kunafa",
+        "Qatayef",
+        "Baklava",
+        "Aish el-saraya",
+        "Rozz mo'amar",
+        "Lahma ras asfour",
+        "Kebda eskandarani",
+        "Shawerma sandwich",
+        "Hamam mahshi",
+        "Roz bel sha'reya",
+        "Macarona bechamel",
+        "Bessara",
+        "Tahini",
+        "Baba ghanoush",
+        "Gebna rumi",
+        "Mish",
+        "Salata baladi",
+        "Gambari",
+        "Sahlab",
+        "Termis",
+        "Street sweet potato"
+      ]
+    },
+    {
+      "id": "instruments",
+      "name": "Musical Instruments",
+      "words": [
+        "Piano",
+        "Guitar",
+        "Violin",
+        "Cello",
+        "Harp",
+        "Drums",
+        "Trumpet",
+        "Saxophone",
+        "Clarinet",
+        "Flute",
+        "Harmonica",
+        "Accordion",
+        "Ukulele",
+        "Bagpipes",
+        "Xylophone",
+        "Tambourine",
+        "Maracas",
+        "Bongos",
+        "Cymbals",
+        "Kazoo",
+        "Qanun",
+        "Nay",
+        "Darbuka"
+      ],
+      "emoji": "🎸"
+    },
+    {
+      "id": "tools",
+      "name": "Tools & Gadgets",
+      "emoji": "🔧",
+      "words": [
+        "Hammer",
+        "Screwdriver",
+        "Pliers",
+        "Wrench",
+        "Drill",
+        "Handsaw",
+        "Tape measure",
+        "Scissors",
+        "Ruler",
+        "Shovel",
+        "Ladder",
+        "Axe",
+        "File",
+        "Clamp",
+        "Crowbar",
+        "Plunger",
+        "Soldering iron",
+        "Multimeter",
+        "Thermometer",
+        "Spatula",
+        "Whisk",
+        "Peeler",
+        "Can opener",
+        "Watering can"
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "emoji": "🚀",
+      "words": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Pluto",
+        "Asteroid belt",
+        "Meteor",
+        "Halley's Comet",
+        "Great Red Spot",
+        "Milky Way",
+        "Andromeda",
+        "Galaxy",
+        "North Star",
+        "Sirius",
+        "Nebula",
+        "Supernova",
+        "White dwarf",
+        "Red giant",
+        "Black hole",
+        "Dark matter",
+        "Dark energy",
+        "Wormhole",
+        "Event horizon",
+        "Solar eclipse",
+        "Lunar eclipse",
+        "Aurora",
+        "Solar flare",
+        "Solar wind",
+        "Equinox",
+        "Light-year",
+        "Big Bang",
+        "Redshift",
+        "Apollo 11",
+        "Hubble Telescope",
+        "James Webb Telescope",
+        "Space Station",
+        "NASA",
+        "Space Shuttle",
+        "Rocket",
+        "Satellite",
+        "Astronaut",
+        "Spacesuit",
+        "Spacewalk",
+        "Neil Armstrong",
+        "Moon landing",
+        "Space race",
+        "Universe",
+        "Solar system",
+        "Cosmic dust",
+        "Shooting star",
+        "Crescent moon",
+        "Full moon",
+        "New moon",
+        "Lunar phases"
       ]
     }
   ],
   "avoid": {
+    "300": [
+      "Sparta",
+      "Spartans",
+      "Persian"
+    ],
+    "1917": [
+      "WWI",
+      "One shot",
+      "Trenches"
+    ],
+    "Leonardo DiCaprio": [
+      "Titanic",
+      "Actor",
+      "Jack"
+    ],
+    "Tom Hanks": [
+      "Actor",
+      "Forrest Gump",
+      "Woody"
+    ],
+    "Tom Cruise": [
+      "Actor",
+      "Mission Impossible",
+      "Top Gun"
+    ],
+    "Morgan Freeman": [
+      "Actor",
+      "Voice",
+      "Shawshank"
+    ],
+    "Jim Carrey": [
+      "Actor",
+      "Comedian",
+      "Mask"
+    ],
+    "Dwayne Johnson": [
+      "Rock",
+      "Wrestler",
+      "WWE"
+    ],
+    "Brad Pitt": [
+      "Actor",
+      "Angelina",
+      "Fight Club"
+    ],
+    "Arnold Schwarzenegger": [
+      "Terminator",
+      "Governor",
+      "Bodybuilder"
+    ],
+    "Jennifer Aniston": [
+      "Friends",
+      "Rachel",
+      "Actress"
+    ],
+    "Angelina Jolie": [
+      "Brad Pitt",
+      "Actress",
+      "Tomb Raider"
+    ],
+    "Emma Watson": [
+      "Harry Potter",
+      "Hermione",
+      "Actress"
+    ],
+    "Oprah Winfrey": [
+      "Talk Show",
+      "TV",
+      "Host"
+    ],
+    "Will Smith": [
+      "Slap",
+      "Fresh Prince",
+      "Rapper"
+    ],
+    "Johnny Depp": [
+      "Pirates",
+      "Jack Sparrow",
+      "Actor"
+    ],
+    "Keanu Reeves": [
+      "Matrix",
+      "John Wick",
+      "Neo"
+    ],
+    "Scarlett Johansson": [
+      "Black Widow",
+      "Actress",
+      "Avengers"
+    ],
+    "Julia Roberts": [
+      "Pretty Woman",
+      "Actress",
+      "Smile"
+    ],
+    "Nicole Kidman": [
+      "Actress",
+      "Australian",
+      "Moulin Rouge"
+    ],
+    "Jackie Chan": [
+      "Kung Fu",
+      "Rush Hour",
+      "Martial Arts"
+    ],
+    "Charlie Chaplin": [
+      "Silent",
+      "Mustache",
+      "Tramp"
+    ],
+    "Marilyn Monroe": [
+      "Blonde",
+      "Actress",
+      "Dress"
+    ],
+    "Kim Kardashian": [
+      "Reality",
+      "Kanye",
+      "Instagram"
+    ],
+    "Elon Musk": [
+      "Tesla",
+      "SpaceX",
+      "Twitter"
+    ],
+    "Bill Gates": [
+      "Microsoft",
+      "Windows",
+      "Billionaire"
+    ],
+    "Steve Jobs": [
+      "Apple",
+      "iPhone",
+      "Founder"
+    ],
+    "Gordon Ramsay": [
+      "Chef",
+      "Cook",
+      "Angry"
+    ],
+    "Robin Williams": [
+      "Doubtfire",
+      "Genie",
+      "Comedian"
+    ],
+    "Denzel Washington": [
+      "Training Day",
+      "Oscar",
+      "Malcolm X"
+    ],
+    "Hugh Jackman": [
+      "Wolverine",
+      "Australian",
+      "Actor"
+    ],
+    "Zendaya": [
+      "Euphoria",
+      "Spider-Man",
+      "Singer"
+    ],
+    "Ryan Reynolds": [
+      "Deadpool",
+      "Actor",
+      "Canadian"
+    ],
+    "Mark Zuckerberg": [
+      "Facebook",
+      "Meta",
+      "Founder"
+    ],
+    "Albert Einstein": [
+      "Relativity",
+      "Physicist",
+      "Genius"
+    ],
+    "Isaac Newton": [
+      "Gravity",
+      "Apple",
+      "Physics"
+    ],
+    "Galileo Galilei": [
+      "Telescope",
+      "Italian",
+      "Astronomer"
+    ],
+    "Erwin Schrödinger": [
+      "Cat",
+      "Quantum",
+      "Physicist"
+    ],
+    "Stephen Hawking": [
+      "Wheelchair",
+      "Physicist",
+      "Black holes"
+    ],
+    "James Clerk Maxwell": [
+      "Electromagnetism",
+      "Equations",
+      "Scottish"
+    ],
+    "Michael Faraday": [
+      "Electricity",
+      "Magnet",
+      "Induction"
+    ],
+    "Nikola Tesla": [
+      "Electricity",
+      "Edison",
+      "Coil"
+    ],
+    "Marie Curie": [
+      "Radioactivity",
+      "Radium",
+      "Nobel"
+    ],
+    "Edwin Hubble": [
+      "Telescope",
+      "Galaxies",
+      "Space"
+    ],
+    "Carl Sagan": [
+      "Cosmos",
+      "Astronomer",
+      "Pale Blue Dot"
+    ],
+    "Alessandro Volta": [
+      "Battery",
+      "Volt",
+      "Italian"
+    ],
+    "André-Marie Ampère": [
+      "Amp",
+      "French",
+      "Current"
+    ],
+    "Georg Ohm": [
+      "Resistance",
+      "Law",
+      "German"
+    ],
+    "James Joule": [
+      "Energy",
+      "Heat",
+      "Unit"
+    ],
+    "Lord Kelvin": [
+      "Temperature",
+      "Absolute zero",
+      "Scottish"
+    ],
+    "Heinrich Hertz": [
+      "Frequency",
+      "Radio",
+      "Waves"
+    ],
+    "Robert Boyle": [
+      "Gas",
+      "Chemist",
+      "Law"
+    ],
+    "Alfred Nobel": [
+      "Prize",
+      "Dynamite",
+      "Swedish"
+    ],
+    "Fritz Haber": [
+      "Ammonia",
+      "Chemist",
+      "German"
+    ],
+    "Charles Darwin": [
+      "Evolution",
+      "Finches",
+      "Species"
+    ],
+    "Alexander Fleming": [
+      "Penicillin",
+      "Antibiotic",
+      "Mold"
+    ],
+    "Edward Jenner": [
+      "Vaccine",
+      "Smallpox",
+      "Cow"
+    ],
+    "Robert Koch": [
+      "Bacteria",
+      "Tuberculosis",
+      "Germs"
+    ],
+    "William Harvey": [
+      "Blood",
+      "Heart",
+      "Circulation"
+    ],
+    "Archimedes": [
+      "Eureka",
+      "Bath",
+      "Greek"
+    ],
+    "Pythagoras": [
+      "Triangle",
+      "Theorem",
+      "Greek"
+    ],
+    "Thomas Edison": [
+      "Bulb",
+      "Inventor",
+      "Phonograph"
+    ],
+    "Alexander Graham Bell": [
+      "Telephone",
+      "Phone",
+      "Call"
+    ],
+    "The Wright Brothers": [
+      "Airplane",
+      "Flight",
+      "Kitty Hawk"
+    ],
+    "James Watt": [
+      "Steam",
+      "Engine",
+      "Scottish"
+    ],
+    "Leonardo da Vinci": [
+      "Mona Lisa",
+      "Painter",
+      "Italian"
+    ],
+    "Ibn Rushd (ابن رشد)": [
+      "Averroes",
+      "Philosopher",
+      "Andalusia"
+    ],
+    "Al-Razi (الرازي)": [
+      "Doctor",
+      "Medicine",
+      "Persian"
+    ],
+    "Al-Zahrawi (الزهراوي)": [
+      "Surgeon",
+      "Surgery",
+      "Andalusia"
+    ],
+    "Jabir ibn Hayyan (جابر بن حيان)": [
+      "Chemistry",
+      "Alchemy",
+      "Father"
+    ],
+    "Ibn al-Nafis (ابن النفيس)": [
+      "Lungs",
+      "Blood",
+      "Doctor"
+    ],
+    "Al-Biruni (البيروني)": [
+      "India",
+      "Astronomer",
+      "Scholar"
+    ],
+    "Al-Kindi (الكندي)": [
+      "Philosopher",
+      "Cryptography",
+      "Baghdad"
+    ],
+    "Al-Farabi (الفارابي)": [
+      "Philosopher",
+      "Logic",
+      "Music"
+    ],
+    "Al-Idrisi (الإدريسي)": [
+      "Map",
+      "Geographer",
+      "Sicily"
+    ],
+    "Ibn Khaldun (ابن خلدون)": [
+      "Muqaddimah",
+      "History",
+      "Sociology"
+    ],
+    "Al-Jazari (الجزري)": [
+      "Robot",
+      "Engineer",
+      "Machines"
+    ],
+    "Al-Battani (البتاني)": [
+      "Astronomer",
+      "Stars",
+      "Year"
+    ],
+    "Al-Tusi (الطوسي)": [
+      "Astronomer",
+      "Maragha",
+      "Persian"
+    ],
+    "Ibn Firnas (ابن فرناس)": [
+      "Flight",
+      "Wings",
+      "Andalusia"
+    ],
+    "Maryam al-Astrulabi (مريم الأسطرلابي)": [
+      "Astrolabe",
+      "Engineer",
+      "Aleppo"
+    ],
+    "Ahmed Zewail (أحمد زويل)": [
+      "Nobel",
+      "Chemist",
+      "Egyptian"
+    ],
+    "Magdi Yacoub (مجدي يعقوب)": [
+      "Heart",
+      "Surgeon",
+      "Transplant"
+    ],
+    "Farouk El-Baz (فاروق الباز)": [
+      "NASA",
+      "Moon",
+      "Geologist"
+    ],
+    "Ali Mosharafa (علي مشرفة)": [
+      "Relativity",
+      "Physicist",
+      "Einstein"
+    ],
+    "Sameera Moussa (سميرة موسى)": [
+      "Atomic",
+      "Nuclear",
+      "Physicist"
+    ],
+    "Lady Gaga": [
+      "Pop",
+      "Singer",
+      "Bad Romance"
+    ],
+    "Justin Bieber": [
+      "Baby",
+      "Canadian",
+      "Pop"
+    ],
+    "Rihanna": [
+      "Barbados",
+      "Umbrella",
+      "Singer"
+    ],
+    "Adele": [
+      "Hello",
+      "British",
+      "Singer"
+    ],
+    "Ed Sheeran": [
+      "Guitar",
+      "Shape of You",
+      "Ginger"
+    ],
+    "Michael Jackson": [
+      "Thriller",
+      "Moonwalk",
+      "King of Pop"
+    ],
+    "Elton John": [
+      "Piano",
+      "Glasses",
+      "Rocket Man"
+    ],
+    "Freddie Mercury": [
+      "Queen",
+      "Bohemian Rhapsody",
+      "Mustache"
+    ],
+    "The Beatles": [
+      "Liverpool",
+      "John Lennon",
+      "Band"
+    ],
+    "Madonna": [
+      "Material Girl",
+      "Queen of Pop",
+      "Singer"
+    ],
+    "Taylor Swift": [
+      "Eras",
+      "Country",
+      "Singer"
+    ],
+    "Elvis Presley": [
+      "King",
+      "Rock",
+      "Hips"
+    ],
+    "Beyonce": [
+      "Queen Bey",
+      "Jay-Z",
+      "Destiny's Child"
+    ],
+    "Bruno Mars": [
+      "Hawaii",
+      "Uptown Funk",
+      "Singer"
+    ],
+    "Shakira": [
+      "Colombia",
+      "Hips",
+      "Waka Waka"
+    ],
+    "Eminem": [
+      "Rapper",
+      "Slim Shady",
+      "Detroit"
+    ],
+    "Drake": [
+      "Rapper",
+      "Canadian",
+      "Toronto"
+    ],
+    "Billie Eilish": [
+      "Green",
+      "Whisper",
+      "Bad Guy"
+    ],
+    "Coldplay": [
+      "Chris Martin",
+      "Yellow",
+      "Band"
+    ],
+    "Queen": [
+      "Freddie",
+      "Bohemian Rhapsody",
+      "Band"
+    ],
+    "ABBA": [
+      "Sweden",
+      "Dancing Queen",
+      "Band"
+    ],
+    "BTS": [
+      "Korean",
+      "K-pop",
+      "Boy band"
+    ],
+    "Bob Marley": [
+      "Jamaica",
+      "Reggae",
+      "Rastafari"
+    ],
+    "Whitney Houston": [
+      "Bodyguard",
+      "Voice",
+      "Singer"
+    ],
+    "Celine Dion": [
+      "Titanic",
+      "Canadian",
+      "Heart"
+    ],
+    "Britney Spears": [
+      "Baby One More Time",
+      "Pop",
+      "Princess"
+    ],
+    "Katy Perry": [
+      "Firework",
+      "Pop",
+      "Singer"
+    ],
+    "Ariana Grande": [
+      "Ponytail",
+      "Pop",
+      "Singer"
+    ],
+    "Mozart": [
+      "Composer",
+      "Austria",
+      "Symphony"
+    ],
+    "Beethoven": [
+      "Deaf",
+      "Composer",
+      "Symphony"
+    ],
+    "The Rolling Stones": [
+      "Mick Jagger",
+      "Rock",
+      "Band"
+    ],
+    "Frank Sinatra": [
+      "Crooner",
+      "My Way",
+      "Italian-American"
+    ],
+    "Dua Lipa": [
+      "Levitating",
+      "Pop",
+      "Albanian"
+    ],
+    "Forrest Gump": [
+      "Tom Hanks",
+      "Box of chocolates",
+      "Running"
+    ],
+    "The Lord of the Rings": [
+      "Frodo",
+      "Gandalf",
+      "Middle-earth"
+    ],
+    "Rocky": [
+      "Stallone",
+      "Boxing",
+      "Philadelphia"
+    ],
+    "Jaws": [
+      "Shark",
+      "Spielberg",
+      "Beach"
+    ],
+    "Toy Story": [
+      "Woody",
+      "Buzz",
+      "Pixar"
+    ],
+    "The Wizard of Oz": [
+      "Dorothy",
+      "Yellow brick road",
+      "Witch"
+    ],
+    "Home Alone": [
+      "Kevin",
+      "Christmas",
+      "Burglars"
+    ],
+    "Avatar": [
+      "Blue",
+      "Pandora",
+      "Cameron"
+    ],
+    "Friends": [
+      "Central Perk",
+      "Rachel",
+      "Sitcom"
+    ],
+    "Stranger Things": [
+      "Eleven",
+      "Upside Down",
+      "Netflix"
+    ],
+    "The Simpsons": [
+      "Homer",
+      "Springfield",
+      "Yellow"
+    ],
+    "The Lion King": [
+      "Simba",
+      "Hakuna Matata",
+      "Disney"
+    ],
+    "Titanic": [
+      "Ship",
+      "DiCaprio",
+      "Iceberg"
+    ],
+    "Star Wars": [
+      "Jedi",
+      "Luke",
+      "Lightsaber"
+    ],
+    "Finding Nemo": [
+      "Clownfish",
+      "Dory",
+      "Pixar"
+    ],
+    "Jurassic Park": [
+      "Dinosaurs",
+      "Island",
+      "Spielberg"
+    ],
+    "Frozen": [
+      "Elsa",
+      "Let It Go",
+      "Snow"
+    ],
+    "Harry Potter": [
+      "Wizard",
+      "Hogwarts",
+      "Magic"
+    ],
+    "The Avengers": [
+      "Marvel",
+      "Iron Man",
+      "Superheroes"
+    ],
+    "The Godfather": [
+      "Mafia",
+      "Marlon Brando",
+      "Corleone"
+    ],
+    "Back to the Future": [
+      "Time travel",
+      "DeLorean",
+      "Marty"
+    ],
+    "E.T.": [
+      "Alien",
+      "Bicycle",
+      "Phone home"
+    ],
+    "Pirates of the Caribbean": [
+      "Jack Sparrow",
+      "Ship",
+      "Depp"
+    ],
+    "The Matrix": [
+      "Neo",
+      "Red pill",
+      "Keanu Reeves"
+    ],
+    "Indiana Jones": [
+      "Whip",
+      "Harrison Ford",
+      "Archaeologist"
+    ],
+    "James Bond": [
+      "007",
+      "Spy",
+      "Martini"
+    ],
+    "Mission Impossible": [
+      "Tom Cruise",
+      "Spy",
+      "Ethan Hunt"
+    ],
+    "Ghostbusters": [
+      "Ghosts",
+      "Slimer",
+      "Proton pack"
+    ],
+    "Grease": [
+      "Travolta",
+      "Musical",
+      "Sandy"
+    ],
+    "Mamma Mia": [
+      "ABBA",
+      "Greece",
+      "Musical"
+    ],
+    "Inception": [
+      "Dreams",
+      "DiCaprio",
+      "Spinning top"
+    ],
+    "Kung Fu Panda": [
+      "Po",
+      "Dragon Warrior",
+      "Noodles"
+    ],
+    "Despicable Me": [
+      "Minions",
+      "Gru",
+      "Yellow"
+    ],
+    "Game of Thrones": [
+      "Dragons",
+      "Westeros",
+      "HBO"
+    ],
+    "Breaking Bad": [
+      "Walter White",
+      "Meth",
+      "Heisenberg"
+    ],
+    "Squid Game": [
+      "Korean",
+      "Netflix",
+      "Dalgona"
+    ],
+    "The Office": [
+      "Michael Scott",
+      "Sitcom",
+      "Dunder Mifflin"
+    ],
+    "Up": [
+      "Balloons",
+      "Old man",
+      "Pixar"
+    ],
+    "Cars": [
+      "Lightning McQueen",
+      "Race",
+      "Pixar"
+    ],
+    "Aladdin": [
+      "Genie",
+      "Lamp",
+      "Jasmine"
+    ],
+    "Beauty and the Beast": [
+      "Belle",
+      "Rose",
+      "Castle"
+    ],
+    "The Hunger Games": [
+      "Katniss",
+      "Arena",
+      "Mockingjay"
+    ],
+    "Fast and Furious": [
+      "Vin Diesel",
+      "Racing",
+      "Family"
+    ],
+    "Tom and Jerry": [
+      "Cat",
+      "Mouse",
+      "Cartoon"
+    ],
+    "The Shawshank Redemption": [
+      "Prison",
+      "Morgan Freeman",
+      "Escape"
+    ],
+    "The Dark Knight": [
+      "Batman",
+      "Joker",
+      "Heath Ledger"
+    ],
+    "Schindler's List": [
+      "Holocaust",
+      "Nazis",
+      "Spielberg"
+    ],
+    "Pulp Fiction": [
+      "Tarantino",
+      "Travolta",
+      "Briefcase"
+    ],
+    "Fight Club": [
+      "Brad Pitt",
+      "Soap",
+      "Tyler Durden"
+    ],
+    "Interstellar": [
+      "Space",
+      "Black hole",
+      "Nolan"
+    ],
+    "Gladiator": [
+      "Rome",
+      "Russell Crowe",
+      "Arena"
+    ],
+    "Parasite": [
+      "Korean",
+      "Bong Joon-ho",
+      "Basement"
+    ],
+    "Spirited Away": [
+      "Ghibli",
+      "Bathhouse",
+      "Anime"
+    ],
+    "Saving Private Ryan": [
+      "War",
+      "Normandy",
+      "Tom Hanks"
+    ],
+    "The Terminator": [
+      "Cyborg",
+      "Arnold",
+      "Robot"
+    ],
+    "Oppenheimer": [
+      "Atomic bomb",
+      "Nolan",
+      "Physicist"
+    ],
+    "WALL-E": [
+      "Robot",
+      "Trash",
+      "Pixar"
+    ],
+    "Django Unchained": [
+      "Tarantino",
+      "Western",
+      "Slavery"
+    ],
+    "Coco": [
+      "Mexico",
+      "Day of the Dead",
+      "Guitar"
+    ],
+    "Chernobyl": [
+      "Nuclear",
+      "Soviet",
+      "HBO"
+    ],
+    "Planet Earth": [
+      "Documentary",
+      "Attenborough",
+      "Nature"
+    ],
+    "Band of Brothers": [
+      "WWII",
+      "Soldiers",
+      "HBO"
+    ],
+    "Rick and Morty": [
+      "Scientist",
+      "Portal",
+      "Adult Swim"
+    ],
+    "Peaky Blinders": [
+      "Birmingham",
+      "Thomas Shelby",
+      "Gangsters"
+    ],
+    "Better Call Saul": [
+      "Lawyer",
+      "Breaking Bad",
+      "Albuquerque"
+    ],
+    "Money Heist": [
+      "Professor",
+      "Spanish",
+      "Masks"
+    ],
+    "Black Mirror": [
+      "Technology",
+      "Dystopia",
+      "Netflix"
+    ],
+    "The Sopranos": [
+      "Mafia",
+      "New Jersey",
+      "Tony"
+    ],
+    "The Big Bang Theory": [
+      "Sheldon",
+      "Sitcom",
+      "Nerds"
+    ],
+    "How I Met Your Mother": [
+      "Ted",
+      "Sitcom",
+      "Barney"
+    ],
+    "Prison Break": [
+      "Escape",
+      "Tattoo",
+      "Michael Scofield"
+    ],
+    "Narcos": [
+      "Escobar",
+      "Colombia",
+      "Drugs"
+    ],
+    "The Last of Us": [
+      "Zombies",
+      "Joel",
+      "Ellie"
+    ],
+    "South Park": [
+      "Cartoon",
+      "Cartman",
+      "Colorado"
+    ],
+    "Ice Age": [
+      "Mammoth",
+      "Sloth",
+      "Squirrel"
+    ],
+    "Monsters, Inc.": [
+      "Sulley",
+      "Mike",
+      "Pixar"
+    ],
+    "The Incredibles": [
+      "Superheroes",
+      "Family",
+      "Pixar"
+    ],
+    "Ratatouille": [
+      "Rat",
+      "Chef",
+      "Paris"
+    ],
+    "Inside Out": [
+      "Emotions",
+      "Joy",
+      "Pixar"
+    ],
+    "Moana": [
+      "Ocean",
+      "Maui",
+      "Island"
+    ],
+    "Encanto": [
+      "Colombia",
+      "Magic",
+      "Bruno"
+    ],
+    "Zootopia": [
+      "Rabbit",
+      "Fox",
+      "Police"
+    ],
+    "Madagascar": [
+      "Lemurs",
+      "Lion",
+      "Zoo"
+    ],
+    "How to Train Your Dragon": [
+      "Viking",
+      "Toothless",
+      "Hiccup"
+    ],
+    "Tangled": [
+      "Rapunzel",
+      "Hair",
+      "Tower"
+    ],
+    "Mulan": [
+      "China",
+      "Warrior",
+      "Disney"
+    ],
+    "The Little Mermaid": [
+      "Ariel",
+      "Sea",
+      "Ursula"
+    ],
+    "The Jungle Book": [
+      "Mowgli",
+      "Baloo",
+      "Bear"
+    ],
+    "Alice in Wonderland": [
+      "Rabbit hole",
+      "Mad Hatter",
+      "Queen of Hearts"
+    ],
+    "Lilo & Stitch": [
+      "Hawaii",
+      "Alien",
+      "Elvis"
+    ],
+    "Big Hero 6": [
+      "Baymax",
+      "Robot",
+      "Marvel"
+    ],
+    "Hotel Transylvania": [
+      "Dracula",
+      "Monsters",
+      "Sandler"
+    ],
+    "Puss in Boots": [
+      "Cat",
+      "Sword",
+      "Shrek"
+    ],
+    "Super Mario Bros. Movie": [
+      "Nintendo",
+      "Plumber",
+      "Bowser"
+    ],
+    "Top Gun: Maverick": [
+      "Tom Cruise",
+      "Fighter jets",
+      "Navy"
+    ],
+    "Braveheart": [
+      "Mel Gibson",
+      "Scotland",
+      "Freedom"
+    ],
+    "Troy": [
+      "Brad Pitt",
+      "Greek",
+      "Horse"
+    ],
+    "The Mummy": [
+      "Egypt",
+      "Brendan Fraser",
+      "Curse"
+    ],
+    "Jumanji": [
+      "Jungle",
+      "Dice",
+      "Game"
+    ],
+    "Men in Black": [
+      "Aliens",
+      "Will Smith",
+      "Suits"
+    ],
+    "Black Panther": [
+      "Wakanda",
+      "Marvel",
+      "Chadwick Boseman"
+    ],
+    "Guardians of the Galaxy": [
+      "Groot",
+      "Marvel",
+      "Star-Lord"
+    ],
+    "Transformers": [
+      "Robots",
+      "Optimus Prime",
+      "Cars"
+    ],
+    "The Karate Kid": [
+      "Mr. Miyagi",
+      "Tournament",
+      "Wax on"
+    ],
+    "John Wick": [
+      "Keanu Reeves",
+      "Assassin",
+      "Dog"
+    ],
+    "Gravity": [
+      "Space",
+      "Sandra Bullock",
+      "Astronaut"
+    ],
+    "The Martian": [
+      "Mars",
+      "Matt Damon",
+      "Potatoes"
+    ],
+    "Alien": [
+      "Xenomorph",
+      "Spaceship",
+      "Ripley"
+    ],
+    "Mad Max": [
+      "Desert",
+      "Post-apocalyptic",
+      "Cars"
+    ],
+    "Blade Runner": [
+      "Replicants",
+      "Ridley Scott",
+      "Future"
+    ],
+    "Dune": [
+      "Spice",
+      "Sandworms",
+      "Arrakis"
+    ],
+    "Rush Hour": [
+      "Jackie Chan",
+      "Chris Tucker",
+      "Cop"
+    ],
+    "Night at the Museum": [
+      "Ben Stiller",
+      "Dinosaur",
+      "Comes alive"
+    ],
+    "Cast Away": [
+      "Tom Hanks",
+      "Island",
+      "Volleyball"
+    ],
+    "The Truman Show": [
+      "Jim Carrey",
+      "TV",
+      "Reality"
+    ],
+    "Catch Me If You Can": [
+      "Pilot",
+      "Con man",
+      "DiCaprio"
+    ],
+    "The Prestige": [
+      "Magicians",
+      "Nolan",
+      "Rivals"
+    ],
+    "Shutter Island": [
+      "DiCaprio",
+      "Asylum",
+      "Scorsese"
+    ],
+    "Life of Pi": [
+      "Tiger",
+      "Boat",
+      "Ang Lee"
+    ],
+    "The Pursuit of Happyness": [
+      "Will Smith",
+      "Homeless",
+      "Stockbroker"
+    ],
+    "Bohemian Rhapsody": [
+      "Freddie Mercury",
+      "Queen",
+      "Rami Malek"
+    ],
+    "The Greatest Showman": [
+      "Hugh Jackman",
+      "Circus",
+      "Musical"
+    ],
+    "La La Land": [
+      "Ryan Gosling",
+      "Jazz",
+      "Los Angeles"
+    ],
+    "The Mask": [
+      "Jim Carrey",
+      "Green",
+      "Comedy"
+    ],
+    "Ace Ventura": [
+      "Pet Detective",
+      "Jim Carrey",
+      "Animals"
+    ],
+    "Dumb and Dumber": [
+      "Jim Carrey",
+      "Comedy",
+      "Road trip"
+    ],
+    "3 Idiots": [
+      "Bollywood",
+      "Aamir Khan",
+      "College"
+    ],
+    "Dangal": [
+      "Wrestling",
+      "Aamir Khan",
+      "Daughters"
+    ],
+    "Baahubali": [
+      "Indian",
+      "Epic",
+      "Prabhas"
+    ],
+    "RRR": [
+      "Indian",
+      "Epic",
+      "Telugu"
+    ],
+    "Kung Fu Hustle": [
+      "Stephen Chow",
+      "Comedy",
+      "Martial arts"
+    ],
+    "Crouching Tiger": [
+      "Martial arts",
+      "Ang Lee",
+      "China"
+    ],
+    "Train to Busan": [
+      "Zombies",
+      "Korean",
+      "Railway"
+    ],
+    "Amélie": [
+      "French",
+      "Paris",
+      "Romance"
+    ],
+    "Life Is Beautiful": [
+      "Italian",
+      "Holocaust",
+      "Father"
+    ],
+    "Cinema Paradiso": [
+      "Italian",
+      "Projectionist",
+      "Boy"
+    ],
+    "Pan's Labyrinth": [
+      "Spanish",
+      "Fantasy",
+      "Del Toro"
+    ],
+    "The Intouchables": [
+      "French",
+      "Wheelchair",
+      "Friendship"
+    ],
+    "Lagaan": [
+      "Cricket",
+      "Bollywood",
+      "Village"
+    ],
+    "Slumdog Millionaire": [
+      "India",
+      "Quiz",
+      "Mumbai"
+    ],
+    "The Message (الرسالة)": [
+      "Prophet",
+      "Islam",
+      "Mecca"
+    ],
+    "Lion of the Desert (أسد الصحراء)": [
+      "Omar Mukhtar",
+      "Libya",
+      "Anthony Quinn"
+    ],
+    "My Neighbor Totoro": [
+      "Ghibli",
+      "Forest spirit",
+      "Miyazaki"
+    ],
+    "Princess Mononoke": [
+      "Ghibli",
+      "Wolf",
+      "Miyazaki"
+    ],
+    "Naruto": [
+      "Ninja",
+      "Hokage",
+      "Anime"
+    ],
+    "One Piece": [
+      "Pirates",
+      "Luffy",
+      "Anime"
+    ],
+    "Dragon Ball": [
+      "Goku",
+      "Anime",
+      "Saiyan"
+    ],
+    "Attack on Titan": [
+      "Giants",
+      "Walls",
+      "Anime"
+    ],
+    "Death Note": [
+      "Notebook",
+      "Kira",
+      "Anime"
+    ],
+    "Doraemon": [
+      "Robot cat",
+      "Nobita",
+      "Pocket"
+    ],
+    "Detective Conan": [
+      "Kid",
+      "Anime",
+      "Mystery"
+    ],
+    "Captain Tsubasa": [
+      "Football",
+      "Anime",
+      "Japan"
+    ],
+    "Looney Tunes": [
+      "Bugs Bunny",
+      "Cartoon",
+      "Daffy Duck"
+    ],
+    "The Pink Panther": [
+      "Inspector Clouseau",
+      "Detective",
+      "Cartoon"
+    ],
+    "Doctor Who": [
+      "Time travel",
+      "Tardis",
+      "British"
+    ],
+    "Lost": [
+      "Island",
+      "Plane crash",
+      "Mystery"
+    ],
+    "The Walking Dead": [
+      "Zombies",
+      "Rick",
+      "Apocalypse"
+    ],
+    "Suits": [
+      "Lawyers",
+      "Harvey Specter",
+      "Law"
+    ],
+    "House M.D.": [
+      "Doctor",
+      "Hospital",
+      "Limp"
+    ],
+    "Grey's Anatomy": [
+      "Hospital",
+      "Doctors",
+      "Meredith"
+    ],
+    "Vikings": [
+      "Ragnar",
+      "Norse",
+      "History channel"
+    ],
+    "The Witcher": [
+      "Geralt",
+      "Henry Cavill",
+      "Monsters"
+    ],
+    "The Crown": [
+      "Queen Elizabeth",
+      "Royal family",
+      "Netflix"
+    ],
+    "Dark": [
+      "German",
+      "Time travel",
+      "Netflix"
+    ],
+    "Lupin": [
+      "Thief",
+      "French",
+      "Netflix"
+    ],
+    "Merlin": [
+      "Wizard",
+      "Arthur",
+      "Camelot"
+    ],
+    "Wednesday": [
+      "Addams",
+      "Netflix",
+      "Jenna Ortega"
+    ],
+    "Modern Family": [
+      "Sitcom",
+      "Mockumentary",
+      "Families"
+    ],
+    "Seinfeld": [
+      "Jerry",
+      "Sitcom",
+      "Nothing"
+    ],
+    "Brooklyn Nine-Nine": [
+      "Police",
+      "Sitcom",
+      "Jake Peralta"
+    ],
+    "Parks and Recreation": [
+      "Leslie Knope",
+      "Sitcom",
+      "Mockumentary"
+    ],
+    "The Fresh Prince of Bel-Air": [
+      "Will Smith",
+      "Sitcom",
+      "Philadelphia"
+    ],
+    "Power Rangers": [
+      "Colors",
+      "Morphin",
+      "Superheroes"
+    ],
+    "Teenage Mutant Ninja Turtles": [
+      "Pizza",
+      "Sewer",
+      "Splinter"
+    ],
+    "12 Angry Men": [
+      "Jury",
+      "Courtroom",
+      "Henry Fonda"
+    ],
+    "Goodfellas": [
+      "Mafia",
+      "Scorsese",
+      "De Niro"
+    ],
+    "Se7en": [
+      "Brad Pitt",
+      "Detectives",
+      "Sins"
+    ],
+    "The Silence of the Lambs": [
+      "Hannibal Lecter",
+      "Serial killer",
+      "FBI"
+    ],
+    "Léon: The Professional": [
+      "Natalie Portman",
+      "Hitman",
+      "Jean Reno"
+    ],
+    "Heat": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Heist"
+    ],
+    "Scarface": [
+      "Al Pacino",
+      "Miami",
+      "Gangster"
+    ],
+    "Taxi Driver": [
+      "Robert De Niro",
+      "Mohawk",
+      "Cab"
+    ],
+    "Casino": [
+      "Las Vegas",
+      "Scorsese",
+      "Mafia"
+    ],
+    "The Departed": [
+      "Boston",
+      "Undercover",
+      "Scorsese"
+    ],
+    "Reservoir Dogs": [
+      "Tarantino",
+      "Heist",
+      "Colors"
+    ],
+    "Memento": [
+      "Memory",
+      "Nolan",
+      "Tattoos"
+    ],
+    "Snatch": [
+      "Guy Ritchie",
+      "Boxing",
+      "Diamond"
+    ],
+    "Prisoners": [
+      "Hugh Jackman",
+      "Kidnapping",
+      "Detective"
+    ],
+    "Gone Girl": [
+      "Missing",
+      "Wife",
+      "Ben Affleck"
+    ],
+    "The Sixth Sense": [
+      "Ghosts",
+      "Bruce Willis",
+      "Twist"
+    ],
+    "No Country for Old Men": [
+      "Coen",
+      "Coin",
+      "Hitman"
+    ],
+    "The Shining": [
+      "Stephen King",
+      "Hotel",
+      "Jack Nicholson"
+    ],
+    "One Flew Over the Cuckoo's Nest": [
+      "Jack Nicholson",
+      "Asylum",
+      "Nurse"
+    ],
+    "American History X": [
+      "Neo-Nazi",
+      "Brothers",
+      "Edward Norton"
+    ],
+    "The Green Mile": [
+      "Tom Hanks",
+      "Death row",
+      "Prison"
+    ],
+    "Good Will Hunting": [
+      "Matt Damon",
+      "Genius",
+      "Robin Williams"
+    ],
+    "Dead Poets Society": [
+      "Robin Williams",
+      "Teacher",
+      "Carpe Diem"
+    ],
+    "A Beautiful Mind": [
+      "Russell Crowe",
+      "Mathematician",
+      "Nobel"
+    ],
+    "American Beauty": [
+      "Kevin Spacey",
+      "Rose petals",
+      "Suburbia"
+    ],
+    "Whiplash": [
+      "Drummer",
+      "Jazz",
+      "Teacher"
+    ],
+    "Gran Torino": [
+      "Clint Eastwood",
+      "Car",
+      "Neighbor"
+    ],
+    "The Pianist": [
+      "Holocaust",
+      "Warsaw",
+      "Adrien Brody"
+    ],
+    "Amadeus": [
+      "Mozart",
+      "Salieri",
+      "Composer"
+    ],
+    "Scent of a Woman": [
+      "Al Pacino",
+      "Blind",
+      "Tango"
+    ],
+    "Requiem for a Dream": [
+      "Addiction",
+      "Drugs",
+      "Aronofsky"
+    ],
+    "Eternal Sunshine": [
+      "Memory",
+      "Jim Carrey",
+      "Erase"
+    ],
+    "The Wolf of Wall Street": [
+      "DiCaprio",
+      "Stockbroker",
+      "Scorsese"
+    ],
+    "Ford v Ferrari": [
+      "Le Mans",
+      "Racing",
+      "Christian Bale"
+    ],
+    "Raging Bull": [
+      "Boxing",
+      "De Niro",
+      "Scorsese"
+    ],
+    "Apocalypse Now": [
+      "Vietnam",
+      "Marlon Brando",
+      "Coppola"
+    ],
+    "Full Metal Jacket": [
+      "Vietnam",
+      "Kubrick",
+      "Boot camp"
+    ],
+    "Das Boot": [
+      "Submarine",
+      "German",
+      "WWII"
+    ],
+    "Downfall": [
+      "Hitler",
+      "Bunker",
+      "German"
+    ],
+    "Die Hard": [
+      "Bruce Willis",
+      "Christmas",
+      "Skyscraper"
+    ],
+    "Aliens": [
+      "Ripley",
+      "Xenomorph",
+      "Marines"
+    ],
+    "Inglourious Basterds": [
+      "Nazis",
+      "Tarantino",
+      "Brad Pitt"
+    ],
+    "Hacksaw Ridge": [
+      "Medic",
+      "Mel Gibson",
+      "Pacifist"
+    ],
+    "Casablanca": [
+      "Humphrey Bogart",
+      "Morocco",
+      "Ingrid Bergman"
+    ],
+    "Citizen Kane": [
+      "Orson Welles",
+      "Rosebud",
+      "Newspaper"
+    ],
+    "Psycho": [
+      "Hitchcock",
+      "Shower",
+      "Motel"
+    ],
+    "Rear Window": [
+      "Hitchcock",
+      "James Stewart",
+      "Neighbors"
+    ],
+    "Vertigo": [
+      "Hitchcock",
+      "Fear of heights",
+      "James Stewart"
+    ],
+    "North by Northwest": [
+      "Hitchcock",
+      "Cary Grant",
+      "Crop duster"
+    ],
+    "Sunset Boulevard": [
+      "Hollywood",
+      "Faded star",
+      "Mansion"
+    ],
+    "Some Like It Hot": [
+      "Marilyn Monroe",
+      "Dresses",
+      "Comedy"
+    ],
+    "Singin' in the Rain": [
+      "Musical",
+      "Gene Kelly",
+      "Umbrella"
+    ],
+    "Lawrence of Arabia": [
+      "Desert",
+      "Peter O'Toole",
+      "David Lean"
+    ],
+    "The Bridge on the River Kwai": [
+      "WWII",
+      "Prisoners",
+      "Whistling"
+    ],
+    "Modern Times": [
+      "Charlie Chaplin",
+      "Factory",
+      "Silent"
+    ],
+    "City Lights": [
+      "Charlie Chaplin",
+      "Blind girl",
+      "Silent"
+    ],
+    "The Great Dictator": [
+      "Charlie Chaplin",
+      "Hitler",
+      "Satire"
+    ],
+    "Dr. Strangelove": [
+      "Kubrick",
+      "Nuclear",
+      "Peter Sellers"
+    ],
+    "2001: A Space Odyssey": [
+      "Kubrick",
+      "HAL",
+      "Monolith"
+    ],
+    "A Clockwork Orange": [
+      "Kubrick",
+      "Violence",
+      "Droogs"
+    ],
+    "The Good, the Bad and the Ugly": [
+      "Western",
+      "Clint Eastwood",
+      "Leone"
+    ],
+    "Once Upon a Time in the West": [
+      "Western",
+      "Leone",
+      "Harmonica"
+    ],
+    "Monty Python Holy Grail": [
+      "British",
+      "Comedy",
+      "Coconuts"
+    ],
+    "Howl's Moving Castle": [
+      "Ghibli",
+      "Miyazaki",
+      "Wizard"
+    ],
+    "Grave of the Fireflies": [
+      "Ghibli",
+      "Brother",
+      "War"
+    ],
+    "Your Name": [
+      "Anime",
+      "Body swap",
+      "Comet"
+    ],
+    "Into the Spider-Verse": [
+      "Miles Morales",
+      "Marvel",
+      "Animated"
+    ],
+    "Klaus": [
+      "Santa",
+      "Christmas",
+      "Netflix"
+    ],
+    "Taare Zameen Par": [
+      "Bollywood",
+      "Aamir Khan",
+      "Dyslexia"
+    ],
+    "Seven Samurai": [
+      "Kurosawa",
+      "Japan",
+      "Warriors"
+    ],
+    "Rashomon": [
+      "Kurosawa",
+      "Japan",
+      "Witnesses"
+    ],
+    "City of God": [
+      "Brazil",
+      "Favela",
+      "Gangs"
+    ],
+    "The Lives of Others": [
+      "German",
+      "Stasi",
+      "Surveillance"
+    ],
+    "The Usual Suspects": [
+      "Kevin Spacey",
+      "Keyser Soze",
+      "Lineup"
+    ],
+    "Raiders of the Lost Ark": [
+      "Indiana Jones",
+      "Harrison Ford",
+      "Nazis"
+    ],
+    "The Thing": [
+      "Antarctica",
+      "Carpenter",
+      "Horror"
+    ],
+    "Kill Bill: Vol. 1": [
+      "Tarantino",
+      "Uma Thurman",
+      "Sword"
+    ],
+    "Unforgiven": [
+      "Clint Eastwood",
+      "Western",
+      "Gunslinger"
+    ],
+    "The Elephant Man": [
+      "David Lynch",
+      "Deformed",
+      "Victorian"
+    ],
+    "The Gold Rush": [
+      "Charlie Chaplin",
+      "Silent",
+      "Klondike"
+    ],
+    "Westworld": [
+      "Robots",
+      "Theme park",
+      "HBO"
+    ],
+    "Mr. Robot": [
+      "Hacker",
+      "Rami Malek",
+      "Anonymous"
+    ],
+    "The Boys": [
+      "Superheroes",
+      "Amazon",
+      "Homelander"
+    ],
+    "Arcane": [
+      "League of Legends",
+      "Netflix",
+      "Animated"
+    ],
+    "Battlestar Galactica": [
+      "Space",
+      "Cylons",
+      "Sci-Fi"
+    ],
+    "Firefly": [
+      "Space",
+      "Western",
+      "Serenity"
+    ],
+    "Star Trek: The Next Generation": [
+      "Picard",
+      "Enterprise",
+      "Space"
+    ],
+    "House of the Dragon": [
+      "Targaryen",
+      "Dragons",
+      "HBO"
+    ],
+    "Ted Lasso": [
+      "Football",
+      "American",
+      "Apple TV"
+    ],
+    "The Bear": [
+      "Chef",
+      "Restaurant",
+      "Chicago"
+    ],
+    "BoJack Horseman": [
+      "Animated",
+      "Horse",
+      "Netflix"
+    ],
+    "Fullmetal Alchemist": [
+      "Anime",
+      "Brothers",
+      "Alchemy"
+    ],
+    "Hunter x Hunter": [
+      "Anime",
+      "Gon",
+      "Killua"
+    ],
+    "Cowboy Bebop": [
+      "Anime",
+      "Bounty hunters",
+      "Jazz"
+    ],
+    "Steins;Gate": [
+      "Anime",
+      "Time travel",
+      "Microwave"
+    ],
+    "Code Geass": [
+      "Anime",
+      "Lelouch",
+      "Mecha"
+    ],
+    "Neon Genesis Evangelion": [
+      "Anime",
+      "Mecha",
+      "Shinji"
+    ],
+    "Gintama": [
+      "Anime",
+      "Samurai",
+      "Comedy"
+    ],
+    "Vinland Saga": [
+      "Anime",
+      "Vikings",
+      "Thorfinn"
+    ],
+    "Demon Slayer": [
+      "Anime",
+      "Tanjiro",
+      "Swords"
+    ],
+    "Monster": [
+      "Anime",
+      "Doctor",
+      "Serial killer"
+    ],
+    "Clannad": [
+      "Anime",
+      "Romance",
+      "Visual novel"
+    ],
+    "Shrek": [
+      "Ogre",
+      "Swamp",
+      "Donkey"
+    ],
+    "Pinocchio": [
+      "Nose",
+      "Wood",
+      "Puppet"
+    ],
+    "Cinderella": [
+      "Slipper",
+      "Pumpkin",
+      "Stepmother"
+    ],
+    "Mickey Mouse": [
+      "Disney",
+      "Cartoon",
+      "Minnie"
+    ],
+    "Snow White": [
+      "Dwarfs",
+      "Apple",
+      "Fairy tale"
+    ],
+    "SpongeBob SquarePants": [
+      "Yellow",
+      "Pineapple",
+      "Patrick"
+    ],
+    "Darth Vader": [
+      "Star Wars",
+      "Black",
+      "Father"
+    ],
+    "Sherlock Holmes": [
+      "Detective",
+      "Watson",
+      "Baker Street"
+    ],
+    "Mario": [
+      "Plumber",
+      "Nintendo",
+      "Luigi"
+    ],
+    "Iron Man": [
+      "Tony Stark",
+      "Marvel",
+      "Suit"
+    ],
+    "Spider-Man": [
+      "Marvel",
+      "Web",
+      "Peter Parker"
+    ],
+    "Batman": [
+      "Gotham",
+      "Bruce Wayne",
+      "Cape"
+    ],
+    "Wonder Woman": [
+      "Amazon",
+      "Lasso",
+      "Diana"
+    ],
+    "Superman": [
+      "Krypton",
+      "Cape",
+      "Clark Kent"
+    ],
+    "Mr Bean": [
+      "Comedian",
+      "Teddy",
+      "Rowan Atkinson"
+    ],
+    "Barbie": [
+      "Doll",
+      "Ken",
+      "Pink"
+    ],
+    "Santa Claus": [
+      "Christmas",
+      "Reindeer",
+      "Sleigh"
+    ],
+    "Hulk": [
+      "Green",
+      "Angry",
+      "Marvel"
+    ],
+    "Captain America": [
+      "Shield",
+      "Marvel",
+      "Soldier"
+    ],
+    "Joker": [
+      "Batman",
+      "Clown",
+      "Gotham"
+    ],
+    "Homer Simpson": [
+      "Donut",
+      "Springfield",
+      "Bart"
+    ],
+    "Bugs Bunny": [
+      "Carrot",
+      "Looney Tunes",
+      "Cartoon"
+    ],
+    "Winnie the Pooh": [
+      "Honey",
+      "Bear",
+      "Piglet"
+    ],
+    "Peter Pan": [
+      "Neverland",
+      "Tinker Bell",
+      "Flying"
+    ],
+    "Robin Hood": [
+      "Arrows",
+      "Sherwood",
+      "Thief"
+    ],
+    "Dracula": [
+      "Vampire",
+      "Blood",
+      "Transylvania"
+    ],
+    "Frankenstein": [
+      "Monster",
+      "Creature",
+      "Lab"
+    ],
+    "Tarzan": [
+      "Jungle",
+      "Vine",
+      "Apes"
+    ],
+    "Pikachu": [
+      "Pokemon",
+      "Yellow",
+      "Electric"
+    ],
+    "Sonic the Hedgehog": [
+      "Fast",
+      "Blue",
+      "Sega"
+    ],
+    "Yoda": [
+      "Star Wars",
+      "Green",
+      "Jedi"
+    ],
+    "Gandalf": [
+      "Wizard",
+      "Lord of the Rings",
+      "Hobbit"
+    ],
+    "Elsa": [
+      "Frozen",
+      "Ice",
+      "Queen"
+    ],
+    "Buzz Lightyear": [
+      "Toy Story",
+      "Space Ranger",
+      "Infinity"
+    ],
+    "Scooby-Doo": [
+      "Dog",
+      "Mystery",
+      "Shaggy"
+    ],
+    "Garfield": [
+      "Lasagna",
+      "Cat",
+      "Orange"
+    ],
+    "Popeye": [
+      "Spinach",
+      "Sailor",
+      "Olive"
+    ],
+    "Captain Jack Sparrow": [
+      "Pirate",
+      "Johnny Depp",
+      "Rum"
+    ],
+    "Hello Kitty": [
+      "Sanrio",
+      "Bow",
+      "Cat"
+    ],
+    "Little Red Riding Hood": [
+      "Wolf",
+      "Grandma",
+      "Basket"
+    ],
+    "Tetris": [
+      "Blocks",
+      "Russian",
+      "Falling"
+    ],
+    "Pokemon": [
+      "Pikachu",
+      "Catch",
+      "Ash"
+    ],
+    "Minecraft": [
+      "Blocks",
+      "Creeper",
+      "Steve"
+    ],
+    "Fortnite": [
+      "Battle Royale",
+      "Dance",
+      "Epic"
+    ],
+    "Pac-Man": [
+      "Ghosts",
+      "Yellow",
+      "Maze"
+    ],
+    "The Sims": [
+      "Life",
+      "Simulation",
+      "House"
+    ],
+    "Angry Birds": [
+      "Pigs",
+      "Slingshot",
+      "Phone"
+    ],
+    "Candy Crush": [
+      "Match",
+      "Sweets",
+      "Levels"
+    ],
+    "FIFA": [
+      "Football",
+      "Soccer",
+      "EA"
+    ],
+    "Call of Duty": [
+      "Shooter",
+      "War",
+      "Warzone"
+    ],
+    "Grand Theft Auto": [
+      "Rockstar",
+      "Crime",
+      "Heist"
+    ],
+    "Among Us": [
+      "Impostor",
+      "Spaceship",
+      "Crewmate"
+    ],
+    "Roblox": [
+      "Kids",
+      "Avatar",
+      "Blocks"
+    ],
+    "Street Fighter": [
+      "Fighting",
+      "Ryu",
+      "Arcade"
+    ],
+    "Zelda": [
+      "Link",
+      "Nintendo",
+      "Hyrule"
+    ],
+    "Space Invaders": [
+      "Aliens",
+      "Arcade",
+      "Shoot"
+    ],
+    "Chess": [
+      "King",
+      "Queen",
+      "Board"
+    ],
+    "Monopoly": [
+      "Board",
+      "Property",
+      "Jail"
+    ],
+    "Scrabble": [
+      "Letters",
+      "Board",
+      "Tiles"
+    ],
+    "Uno": [
+      "Cards",
+      "Colors",
+      "Reverse"
+    ],
+    "Jenga": [
+      "Tower",
+      "Blocks",
+      "Wood"
+    ],
+    "Rubik's Cube": [
+      "Puzzle",
+      "Colors",
+      "Twist"
+    ],
+    "PUBG": [
+      "Battle Royale",
+      "Shooter",
+      "Chicken Dinner"
+    ],
+    "Clash of Clans": [
+      "Village",
+      "Troops",
+      "Supercell"
+    ],
+    "Subway Surfers": [
+      "Runner",
+      "Train",
+      "Phone"
+    ],
+    "Mortal Kombat": [
+      "Fatality",
+      "Fighting",
+      "Scorpion"
+    ],
+    "Rocket League": [
+      "Cars",
+      "Soccer",
+      "Ball"
+    ],
+    "Temple Run": [
+      "Runner",
+      "Idol",
+      "Phone"
+    ],
+    "Fall Guys": [
+      "Beans",
+      "Obstacle",
+      "Crown"
+    ],
+    "Yo-yo": [
+      "String",
+      "Toy",
+      "Tricks"
+    ],
+    "Marbles": [
+      "Glass",
+      "Balls",
+      "Roll"
+    ],
+    "Hopscotch": [
+      "Chalk",
+      "Jump",
+      "Squares"
+    ],
+    "Kite": [
+      "Wind",
+      "String",
+      "Fly"
+    ],
+    "Ludo": [
+      "Dice",
+      "Board",
+      "Tokens"
+    ],
+    "Dominoes": [
+      "Tiles",
+      "Dots",
+      "Tumble"
+    ],
+    "Poker": [
+      "Cards",
+      "Casino",
+      "Bluff"
+    ],
+    "Snakes and Ladders": [
+      "Dice",
+      "Board",
+      "Climb"
+    ],
+    "Connect Four": [
+      "Discs",
+      "Row",
+      "Grid"
+    ],
+    "Hangman": [
+      "Letters",
+      "Word",
+      "Guess"
+    ],
+    "Twister": [
+      "Mat",
+      "Colors",
+      "Spinner"
+    ],
+    "Elephant": [
+      "Trunk",
+      "Tusks",
+      "Africa"
+    ],
+    "Penguin": [
+      "Antarctica",
+      "Tuxedo",
+      "Waddle"
+    ],
+    "Kangaroo": [
+      "Australia",
+      "Pouch",
+      "Hop"
+    ],
+    "Octopus": [
+      "Tentacles",
+      "Ocean",
+      "Eight"
+    ],
+    "Giraffe": [
+      "Neck",
+      "Tall",
+      "Africa"
+    ],
+    "Hedgehog": [
+      "Spikes",
+      "Prickly",
+      "Sonic"
+    ],
+    "Dolphin": [
+      "Ocean",
+      "Flipper",
+      "Smart"
+    ],
+    "Flamingo": [
+      "Pink",
+      "Leg",
+      "Bird"
+    ],
+    "Lion": [
+      "King",
+      "Mane",
+      "Roar"
+    ],
+    "Tiger": [
+      "Stripes",
+      "Orange",
+      "Roar"
+    ],
+    "Panda": [
+      "Bamboo",
+      "China",
+      "Black and white"
+    ],
+    "Koala": [
+      "Australia",
+      "Eucalyptus",
+      "Sleepy"
+    ],
+    "Zebra": [
+      "Stripes",
+      "Africa",
+      "Horse"
+    ],
+    "Crocodile": [
+      "Teeth",
+      "Nile",
+      "Reptile"
+    ],
+    "Shark": [
+      "Jaws",
+      "Fin",
+      "Ocean"
+    ],
+    "Owl": [
+      "Night",
+      "Hoot",
+      "Wise"
+    ],
+    "Camel": [
+      "Desert",
+      "Hump",
+      "Sahara"
+    ],
+    "Snake": [
+      "Venom",
+      "Slither",
+      "Reptile"
+    ],
+    "Butterfly": [
+      "Wings",
+      "Caterpillar",
+      "Insect"
+    ],
+    "Monkey": [
+      "Banana",
+      "Ape",
+      "Tree"
+    ],
+    "Bat": [
+      "Cave",
+      "Night",
+      "Vampire"
+    ],
+    "Peacock": [
+      "Feathers",
+      "Tail",
+      "Colorful"
+    ],
+    "Polar Bear": [
+      "Arctic",
+      "North Pole",
+      "Seals"
+    ],
+    "Sloth": [
+      "Slow",
+      "Tree",
+      "Lazy"
+    ],
+    "Chameleon": [
+      "Colors",
+      "Lizard",
+      "Camouflage"
+    ],
+    "Parrot": [
+      "Talk",
+      "Pirate",
+      "Colorful"
+    ],
+    "Whale": [
+      "Ocean",
+      "Blue",
+      "Huge"
+    ],
+    "Horse": [
+      "Ride",
+      "Gallop",
+      "Saddle"
+    ],
+    "Rabbit": [
+      "Carrot",
+      "Ears",
+      "Hop"
+    ],
+    "Spider": [
+      "Web",
+      "Legs",
+      "Insect"
+    ],
     "Egypt": [
       "Africa",
       "Cairo",
-      "Arab",
-      "Country"
+      "Arab"
     ],
     "Japan": [
       "Asia",
       "Tokyo",
-      "Island",
-      "Sushi"
+      "Island"
     ],
     "Brazil": [
       "South America",
       "Rio",
-      "Football",
-      "Carnival",
       "Portuguese"
     ],
     "Italy": [
       "Europe",
-      "Pizza",
       "Rome",
-      "Pasta",
-      "Boot"
+      "Pizza"
     ],
     "France": [
       "Europe",
       "Paris",
-      "Eiffel",
-      "French",
-      "Wine"
+      "French"
+    ],
+    "Mexico": [
+      "Mexican",
+      "Tacos",
+      "Spanish"
     ],
     "India": [
       "Asia",
       "Delhi",
-      "Bollywood",
-      "Curry",
-      "Taj Mahal"
+      "Bollywood"
     ],
     "China": [
       "Asia",
       "Beijing",
-      "Wall",
-      "Panda",
       "Chinese"
     ],
     "Australia": [
       "Kangaroo",
       "Sydney",
-      "Continent",
-      "Koala"
+      "Continent"
+    ],
+    "Canada": [
+      "North America",
+      "Maple",
+      "Ottawa"
+    ],
+    "United States": [
+      "USA",
+      "America",
+      "Washington"
+    ],
+    "United Kingdom": [
+      "UK",
+      "Britain",
+      "London"
     ],
     "Germany": [
       "Europe",
       "Berlin",
-      "Beer",
-      "Cars",
       "German"
     ],
+    "Spain": [
+      "Europe",
+      "Madrid",
+      "Spanish"
+    ],
+    "Russia": [
+      "Moscow",
+      "Putin",
+      "Russian"
+    ],
     "Saudi Arabia": [
-      "Mecca",
       "Riyadh",
-      "Oil",
-      "Kingdom",
-      "Arab"
+      "Mecca",
+      "Kingdom"
+    ],
+    "Greece": [
+      "Europe",
+      "Athens",
+      "Greek"
     ],
     "Turkey": [
       "Istanbul",
-      "Europe",
-      "Bird",
-      "Thanksgiving",
-      "Kebab"
+      "Ankara",
+      "Bird"
     ],
-    "Switzerland": [
-      "Chocolate",
-      "Alps",
-      "Watches",
-      "Banks",
-      "Cheese"
+    "Argentina": [
+      "Messi",
+      "Buenos Aires",
+      "South America"
     ],
-    "Jamaica": [
-      "Bob Marley",
-      "Reggae",
-      "Caribbean",
-      "Bolt"
+    "South Africa": [
+      "Cape Town",
+      "Mandela",
+      "Pretoria"
     ],
     "Morocco": [
       "Africa",
-      "Casablanca",
-      "Marrakech",
-      "Rabat"
+      "Rabat",
+      "Moroccan"
+    ],
+    "Jamaica": [
+      "Caribbean",
+      "Reggae",
+      "Bob Marley"
+    ],
+    "Switzerland": [
+      "Alps",
+      "Chocolate",
+      "Swiss"
+    ],
+    "Netherlands": [
+      "Holland",
+      "Dutch",
+      "Amsterdam"
+    ],
+    "Ireland": [
+      "Dublin",
+      "Irish",
+      "Guinness"
+    ],
+    "Sweden": [
+      "Stockholm",
+      "Swedish",
+      "Scandinavia"
+    ],
+    "Norway": [
+      "Oslo",
+      "Norwegian",
+      "Scandinavia"
+    ],
+    "Iceland": [
+      "Reykjavik",
+      "Icelandic",
+      "Nordic"
+    ],
+    "Thailand": [
+      "Bangkok",
+      "Thai",
+      "Asia"
+    ],
+    "South Korea": [
+      "Seoul",
+      "Korean",
+      "K-pop"
+    ],
+    "Portugal": [
+      "Lisbon",
+      "Portuguese",
+      "Ronaldo"
+    ],
+    "New Zealand": [
+      "Wellington",
+      "Kiwi",
+      "Oceania"
+    ],
+    "Kenya": [
+      "Nairobi",
+      "Safari",
+      "Africa"
+    ],
+    "Peru": [
+      "Lima",
+      "Machu Picchu",
+      "Peruvian"
+    ],
+    "Cuba": [
+      "Havana",
+      "Cigars",
+      "Castro"
+    ],
+    "Nigeria": [
+      "Lagos",
+      "Africa",
+      "Nigerian"
+    ],
+    "Lebanon": [
+      "Beirut",
+      "Lebanese",
+      "Levant"
+    ],
+    "Jordan": [
+      "Amman",
+      "Petra",
+      "Jordanian"
+    ],
+    "Indonesia": [
+      "Jakarta",
+      "Indonesian",
+      "Bali"
+    ],
+    "United Arab Emirates": [
+      "UAE",
+      "Dubai",
+      "Abu Dhabi"
+    ],
+    "Ethiopia": [
+      "Addis Ababa",
+      "Africa",
+      "Coffee"
+    ],
+    "Ghana": [
+      "Accra",
+      "Africa",
+      "Ghanaian"
+    ],
+    "Tanzania": [
+      "Kilimanjaro",
+      "Zanzibar",
+      "Africa"
+    ],
+    "Senegal": [
+      "Dakar",
+      "Africa",
+      "Senegalese"
+    ],
+    "Poland": [
+      "Warsaw",
+      "Polish",
+      "Europe"
+    ],
+    "Ukraine": [
+      "Kyiv",
+      "Ukrainian",
+      "Russia"
+    ],
+    "Austria": [
+      "Vienna",
+      "Austrian",
+      "Mozart"
+    ],
+    "Belgium": [
+      "Brussels",
+      "Belgian",
+      "Waffles"
+    ],
+    "Denmark": [
+      "Copenhagen",
+      "Danish",
+      "Scandinavia"
+    ],
+    "Finland": [
+      "Helsinki",
+      "Finnish",
+      "Nordic"
+    ],
+    "Czech Republic": [
+      "Prague",
+      "Czechia",
+      "Europe"
+    ],
+    "Hungary": [
+      "Budapest",
+      "Hungarian",
+      "Danube"
+    ],
+    "Romania": [
+      "Bucharest",
+      "Dracula",
+      "Romanian"
+    ],
+    "Pakistan": [
+      "Islamabad",
+      "Karachi",
+      "Pakistani"
+    ],
+    "Bangladesh": [
+      "Dhaka",
+      "Bengali",
+      "Asia"
+    ],
+    "Iran": [
+      "Tehran",
+      "Persian",
+      "Iranian"
+    ],
+    "Afghanistan": [
+      "Kabul",
+      "Taliban",
+      "Afghan"
+    ],
+    "Malaysia": [
+      "Kuala Lumpur",
+      "Malay",
+      "Asia"
+    ],
+    "Vietnam": [
+      "Hanoi",
+      "Vietnamese",
+      "War"
+    ],
+    "Philippines": [
+      "Manila",
+      "Filipino",
+      "Islands"
+    ],
+    "Sri Lanka": [
+      "Colombo",
+      "Tea",
+      "Island"
+    ],
+    "Nepal": [
+      "Kathmandu",
+      "Everest",
+      "Himalayas"
+    ],
+    "North Korea": [
+      "Pyongyang",
+      "Kim",
+      "Korean"
+    ],
+    "Colombia": [
+      "Bogota",
+      "Colombian",
+      "Coffee"
+    ],
+    "Chile": [
+      "Santiago",
+      "Chilean",
+      "Andes"
+    ],
+    "Venezuela": [
+      "Caracas",
+      "Venezuelan",
+      "Oil"
+    ],
+    "Ecuador": [
+      "Quito",
+      "Galapagos",
+      "Ecuadorian"
+    ],
+    "Iraq": [
+      "Baghdad",
+      "Iraqi",
+      "Saddam"
+    ],
+    "Syria": [
+      "Damascus",
+      "Syrian",
+      "Aleppo"
+    ],
+    "Palestine": [
+      "Jerusalem",
+      "Gaza",
+      "Palestinian"
+    ],
+    "Kuwait": [
+      "Gulf",
+      "Kuwaiti",
+      "Oil"
+    ],
+    "Qatar": [
+      "Doha",
+      "Qatari",
+      "World Cup"
+    ],
+    "Libya": [
+      "Tripoli",
+      "Libyan",
+      "Gaddafi"
+    ],
+    "Tunisia": [
+      "Tunis",
+      "Tunisian",
+      "Carthage"
+    ],
+    "Algeria": [
+      "Algiers",
+      "Algerian",
+      "Sahara"
+    ],
+    "Sudan": [
+      "Khartoum",
+      "Sudanese",
+      "Nile"
+    ],
+    "Yemen": [
+      "Sanaa",
+      "Yemeni",
+      "Aden"
+    ],
+    "Oman": [
+      "Muscat",
+      "Omani",
+      "Gulf"
+    ],
+    "Uganda": [
+      "Kampala",
+      "Africa",
+      "Idi Amin"
+    ],
+    "Ivory Coast": [
+      "Abidjan",
+      "Africa",
+      "Cocoa"
+    ],
+    "Cameroon": [
+      "Yaounde",
+      "Africa",
+      "Cameroonian"
+    ],
+    "Chad": [
+      "Africa",
+      "Sahara",
+      "N'Djamena"
+    ],
+    "Zimbabwe": [
+      "Harare",
+      "Africa",
+      "Mugabe"
+    ],
+    "Bulgaria": [
+      "Sofia",
+      "Balkans",
+      "Bulgarian"
+    ],
+    "Serbia": [
+      "Belgrade",
+      "Balkans",
+      "Serbian"
+    ],
+    "Croatia": [
+      "Zagreb",
+      "Adriatic",
+      "Croatian"
+    ],
+    "Bosnia and Herzegovina": [
+      "Sarajevo",
+      "Balkans",
+      "Bosnian"
+    ],
+    "Albania": [
+      "Tirana",
+      "Balkans",
+      "Albanian"
+    ],
+    "Slovakia": [
+      "Bratislava",
+      "Slovak",
+      "Europe"
+    ],
+    "Luxembourg": [
+      "Tiny",
+      "Banks",
+      "Europe"
+    ],
+    "Malta": [
+      "Valletta",
+      "Island",
+      "Mediterranean"
+    ],
+    "Cyprus": [
+      "Nicosia",
+      "Island",
+      "Mediterranean"
+    ],
+    "Monaco": [
+      "Grand Prix",
+      "Casino",
+      "Principality"
+    ],
+    "Vatican City": [
+      "Pope",
+      "Rome",
+      "Catholic"
+    ],
+    "Maldives": [
+      "Male",
+      "Resorts",
+      "Islands"
+    ],
+    "Kazakhstan": [
+      "Astana",
+      "Asia",
+      "Borat"
+    ],
+    "Uzbekistan": [
+      "Tashkent",
+      "Samarkand",
+      "Central Asia"
+    ],
+    "Turkmenistan": [
+      "Ashgabat",
+      "Gas",
+      "Central Asia"
+    ],
+    "Mongolia": [
+      "Genghis Khan",
+      "Ulaanbaatar",
+      "Steppe"
+    ],
+    "Myanmar": [
+      "Burma",
+      "Yangon",
+      "Asia"
+    ],
+    "Cambodia": [
+      "Phnom Penh",
+      "Angkor Wat",
+      "Khmer"
+    ],
+    "Laos": [
+      "Vientiane",
+      "Asia",
+      "Mekong"
+    ],
+    "Azerbaijan": [
+      "Baku",
+      "Caucasus",
+      "Azeri"
+    ],
+    "Georgia": [
+      "Tbilisi",
+      "Caucasus",
+      "Stalin"
+    ],
+    "Armenia": [
+      "Yerevan",
+      "Caucasus",
+      "Armenian"
+    ],
+    "Bolivia": [
+      "La Paz",
+      "Andes",
+      "Bolivian"
+    ],
+    "Uruguay": [
+      "Montevideo",
+      "Uruguayan",
+      "South America"
+    ],
+    "Paraguay": [
+      "Asuncion",
+      "Paraguayan",
+      "South America"
+    ],
+    "Panama": [
+      "Canal",
+      "Isthmus",
+      "Hat"
+    ],
+    "Costa Rica": [
+      "San Jose",
+      "Central America",
+      "Rainforest"
+    ],
+    "Guatemala": [
+      "Mayan",
+      "Central America",
+      "Guatemalan"
+    ],
+    "Dominican Republic": [
+      "Caribbean",
+      "Santo Domingo",
+      "Baseball"
+    ],
+    "Bahamas": [
+      "Nassau",
+      "Caribbean",
+      "Islands"
+    ],
+    "Bahrain": [
+      "Manama",
+      "Gulf",
+      "Formula 1"
+    ],
+    "Somalia": [
+      "Mogadishu",
+      "Africa",
+      "Pirates"
+    ],
+    "Mauritania": [
+      "Nouakchott",
+      "Africa",
+      "Sahara"
     ],
     "Paris": [
       "France",
       "Eiffel",
-      "Louvre",
-      "Capital",
-      "Romance"
+      "Capital"
     ],
     "New York": [
       "USA",
-      "Big Apple",
       "Manhattan",
-      "Liberty"
+      "Big Apple"
     ],
     "Venice": [
       "Italy",
-      "Canal",
-      "Gondola",
-      "Water"
+      "Canals",
+      "Gondola"
+    ],
+    "Cape Town": [
+      "South Africa",
+      "Table Mountain",
+      "Africa"
     ],
     "London": [
       "England",
       "Big Ben",
-      "Capital",
-      "UK"
+      "Thames"
     ],
     "Tokyo": [
       "Japan",
       "Capital",
-      "Asia",
       "Anime"
     ],
     "Rome": [
       "Italy",
       "Colosseum",
-      "Capital",
       "Vatican"
     ],
     "Dubai": [
       "UAE",
       "Burj Khalifa",
-      "Emirates",
-      "Skyscraper",
-      "Desert"
+      "Skyscraper"
     ],
     "Cairo": [
       "Egypt",
       "Capital",
-      "Nile",
-      "Africa"
+      "Nile"
+    ],
+    "Los Angeles": [
+      "California",
+      "Hollywood",
+      "LA"
     ],
     "Las Vegas": [
       "Casino",
-      "Gambling",
       "Nevada",
-      "Strip"
+      "Gambling"
+    ],
+    "Rio de Janeiro": [
+      "Brazil",
+      "Carnival",
+      "Copacabana"
     ],
     "Sydney": [
       "Australia",
       "Opera House",
-      "Bridge",
-      "Kangaroo"
+      "Harbour"
     ],
     "Barcelona": [
       "Spain",
       "Messi",
-      "Football",
       "Gaudi"
     ],
-    "Moscow": [
-      "Russia",
-      "Kremlin",
-      "Red Square",
-      "Capital"
+    "Amsterdam": [
+      "Netherlands",
+      "Canals",
+      "Tulips"
     ],
     "Istanbul": [
       "Turkey",
       "Bosphorus",
-      "Constantinople",
-      "Capital"
+      "Mosque"
+    ],
+    "Moscow": [
+      "Russia",
+      "Kremlin",
+      "Red Square"
     ],
     "Hollywood": [
       "Movies",
-      "Actors",
       "Los Angeles",
       "Sign"
+    ],
+    "Mecca": [
+      "Kaaba",
+      "Hajj",
+      "Saudi"
+    ],
+    "Beijing": [
+      "China",
+      "Capital",
+      "Forbidden City"
+    ],
+    "Hong Kong": [
+      "China",
+      "Island",
+      "Skyline"
+    ],
+    "Singapore": [
+      "Asia",
+      "Merlion",
+      "Marina Bay"
+    ],
+    "Berlin": [
+      "Germany",
+      "Wall",
+      "Capital"
+    ],
+    "Athens": [
+      "Greece",
+      "Acropolis",
+      "Olympics"
+    ],
+    "Bangkok": [
+      "Thailand",
+      "Capital",
+      "Tuk-tuk"
+    ],
+    "Mumbai": [
+      "India",
+      "Bollywood",
+      "Bombay"
+    ],
+    "Toronto": [
+      "Canada",
+      "CN Tower",
+      "Ontario"
+    ],
+    "San Francisco": [
+      "California",
+      "Golden Gate",
+      "Bridge"
+    ],
+    "Chicago": [
+      "Illinois",
+      "Windy",
+      "Bulls"
+    ],
+    "Miami": [
+      "Florida",
+      "Beach",
+      "Heat"
+    ],
+    "Marrakech": [
+      "Morocco",
+      "Souk",
+      "Medina"
+    ],
+    "Riyadh": [
+      "Saudi",
+      "Capital",
+      "Kingdom"
+    ],
+    "Madrid": [
+      "Spain",
+      "Capital",
+      "Real"
+    ],
+    "Mexico City": [
+      "Capital",
+      "Aztecs",
+      "Latin America"
+    ],
+    "Seoul": [
+      "Korea",
+      "Capital",
+      "K-pop"
+    ],
+    "Lisbon": [
+      "Portugal",
+      "Capital",
+      "Tram"
+    ],
+    "Havana": [
+      "Cuba",
+      "Cigars",
+      "Capital"
+    ],
+    "Vienna": [
+      "Austria",
+      "Mozart",
+      "Waltz"
+    ],
+    "Alexandria": [
+      "Egypt",
+      "Alexander",
+      "Library"
+    ],
+    "Luxor": [
+      "Egypt",
+      "Karnak",
+      "Valley of Kings"
+    ],
+    "Aswan": [
+      "Egypt",
+      "Dam",
+      "Nubia"
+    ],
+    "Sharm El-Sheikh": [
+      "Egypt",
+      "Red Sea",
+      "Diving"
+    ],
+    "Jerusalem": [
+      "Palestine",
+      "Al-Aqsa",
+      "Holy"
+    ],
+    "Jeddah": [
+      "Saudi",
+      "Red Sea",
+      "Port"
+    ],
+    "Baghdad": [
+      "Iraq",
+      "Capital",
+      "Tigris"
+    ],
+    "Damascus": [
+      "Syria",
+      "Capital",
+      "Umayyad"
+    ],
+    "Beirut": [
+      "Lebanon",
+      "Capital",
+      "Port"
+    ],
+    "Amman": [
+      "Jordan",
+      "Capital",
+      "Citadel"
+    ],
+    "Doha": [
+      "Qatar",
+      "Capital",
+      "World Cup"
+    ],
+    "Abu Dhabi": [
+      "UAE",
+      "Capital",
+      "Emirates"
+    ],
+    "Tehran": [
+      "Iran",
+      "Capital",
+      "Persian"
+    ],
+    "Prague": [
+      "Czech",
+      "Castle",
+      "Capital"
+    ],
+    "Budapest": [
+      "Hungary",
+      "Danube",
+      "Capital"
+    ],
+    "Munich": [
+      "Germany",
+      "Beer",
+      "Oktoberfest"
+    ],
+    "Milan": [
+      "Italy",
+      "Fashion",
+      "Inter"
+    ],
+    "Florence": [
+      "Italy",
+      "Renaissance",
+      "Tuscany"
+    ],
+    "Brussels": [
+      "Belgium",
+      "Capital",
+      "EU"
+    ],
+    "Dublin": [
+      "Ireland",
+      "Guinness",
+      "Capital"
+    ],
+    "Edinburgh": [
+      "Scotland",
+      "Castle",
+      "Capital"
+    ],
+    "Stockholm": [
+      "Sweden",
+      "Capital",
+      "Nobel"
+    ],
+    "Copenhagen": [
+      "Denmark",
+      "Capital",
+      "Mermaid"
+    ],
+    "Zurich": [
+      "Switzerland",
+      "Bank",
+      "Lake"
+    ],
+    "St. Petersburg": [
+      "Russia",
+      "Tsar",
+      "Hermitage"
+    ],
+    "Manchester": [
+      "England",
+      "United",
+      "City"
+    ],
+    "Washington D.C.": [
+      "USA",
+      "White House",
+      "Capital"
+    ],
+    "Boston": [
+      "Massachusetts",
+      "Harvard",
+      "Red Sox"
+    ],
+    "New Orleans": [
+      "Louisiana",
+      "Jazz",
+      "Mardi Gras"
+    ],
+    "Buenos Aires": [
+      "Argentina",
+      "Tango",
+      "Capital"
+    ],
+    "Sao Paulo": [
+      "Brazil",
+      "Biggest",
+      "Skyscrapers"
+    ],
+    "Vancouver": [
+      "Canada",
+      "Mountains",
+      "Olympics"
+    ],
+    "Shanghai": [
+      "China",
+      "Bund",
+      "Skyscrapers"
+    ],
+    "New Delhi": [
+      "India",
+      "Capital",
+      "Gandhi"
+    ],
+    "Kyoto": [
+      "Japan",
+      "Temples",
+      "Geisha"
+    ],
+    "Kuala Lumpur": [
+      "Malaysia",
+      "Petronas",
+      "Twin Towers"
+    ],
+    "Melbourne": [
+      "Australia",
+      "Tennis",
+      "Coffee"
+    ],
+    "Johannesburg": [
+      "South Africa",
+      "Gold",
+      "Mandela"
+    ],
+    "Nairobi": [
+      "Kenya",
+      "Safari",
+      "Capital"
+    ],
+    "Lagos": [
+      "Nigeria",
+      "Africa",
+      "Nollywood"
+    ],
+    "Great Wall of China": [
+      "Asia",
+      "Dynasty",
+      "Space"
+    ],
+    "Sahara Desert": [
+      "Africa",
+      "Sand",
+      "Camel"
+    ],
+    "Mount Everest": [
+      "Himalayas",
+      "Nepal",
+      "Highest"
+    ],
+    "Amazon Rainforest": [
+      "Brazil",
+      "Jungle",
+      "South America"
     ],
     "Eiffel Tower": [
       "Paris",
       "France",
-      "Iron",
-      "Europe"
+      "Iron"
     ],
     "Statue of Liberty": [
       "New York",
-      "America",
       "Torch",
-      "Green",
-      "Lady"
+      "America"
     ],
     "Pyramids of Giza": [
       "Egypt",
       "Pharaoh",
-      "Tomb",
-      "Triangle",
-      "Cairo"
+      "Tomb"
     ],
     "Taj Mahal": [
       "India",
       "Agra",
-      "Love",
-      "Marble",
-      "Wife"
+      "Marble"
     ],
     "Colosseum": [
       "Rome",
-      "Italy",
-      "Gladiator",
-      "Arena"
+      "Gladiators",
+      "Italy"
     ],
     "Big Ben": [
       "London",
       "Clock",
-      "England",
-      "Bell"
+      "England"
     ],
-    "Great Wall of China": [
-      "China",
-      "Asia",
-      "Space",
-      "Dynasty",
-      "Beijing"
+    "Leaning Tower of Pisa": [
+      "Italy",
+      "Tilted",
+      "Crooked"
     ],
-    "Mount Everest": [
-      "Highest",
-      "Nepal",
-      "Himalayas",
-      "Peak",
-      "Climb"
-    ],
-    "Sphinx": [
-      "Egypt",
-      "Lion",
-      "Riddle",
-      "Giza"
-    ],
-    "Machu Picchu": [
-      "Peru",
-      "Inca",
-      "Andes",
-      "Ruins"
+    "Sydney Opera House": [
+      "Australia",
+      "Shells",
+      "Harbour"
     ],
     "Burj Khalifa": [
       "Dubai",
       "Tallest",
-      "Skyscraper",
       "UAE"
     ],
-    "Niagara Falls": [
-      "Canada",
-      "USA",
-      "Water",
-      "Waterfall",
-      "Honeymoon"
+    "Machu Picchu": [
+      "Peru",
+      "Inca",
+      "Andes"
     ],
-    "Petra": [
-      "Jordan",
-      "Rose",
-      "Carved",
-      "Rock"
+    "Stonehenge": [
+      "England",
+      "Stones",
+      "Circle"
     ],
     "Christ the Redeemer": [
       "Brazil",
       "Rio",
-      "Jesus",
-      "Statue",
-      "Arms"
+      "Jesus"
     ],
-    "Pineapple": [
-      "Fruit",
-      "Yellow",
-      "Tropical",
-      "Spiky",
-      "Hawaii"
-    ],
-    "Watermelon": [
-      "Fruit",
+    "Golden Gate Bridge": [
+      "San Francisco",
       "Red",
-      "Seeds",
-      "Summer",
-      "Green"
+      "California"
     ],
-    "Avocado": [
-      "Green",
-      "Guacamole",
-      "Fruit",
-      "Toast"
+    "Mount Rushmore": [
+      "Presidents",
+      "Faces",
+      "USA"
+    ],
+    "Niagara Falls": [
+      "Canada",
+      "Waterfall",
+      "Honeymoon"
+    ],
+    "Grand Canyon": [
+      "Arizona",
+      "Colorado River",
+      "USA"
+    ],
+    "Petra": [
+      "Jordan",
+      "Rose",
+      "Carved"
+    ],
+    "Sphinx": [
+      "Egypt",
+      "Lion",
+      "Giza"
+    ],
+    "Buckingham Palace": [
+      "London",
+      "Royal",
+      "Guards"
+    ],
+    "White House": [
+      "Washington",
+      "President",
+      "USA"
+    ],
+    "Times Square": [
+      "New York",
+      "Billboards",
+      "New Year"
+    ],
+    "Louvre": [
+      "Paris",
+      "Mona Lisa",
+      "Museum"
+    ],
+    "Tower Bridge": [
+      "London",
+      "Thames",
+      "England"
+    ],
+    "Mount Fuji": [
+      "Japan",
+      "Tokyo",
+      "Volcano"
+    ],
+    "Dead Sea": [
+      "Salt",
+      "Float",
+      "Jordan"
+    ],
+    "Nile River": [
+      "Egypt",
+      "Longest",
+      "Africa"
+    ],
+    "Great Barrier Reef": [
+      "Australia",
+      "Coral",
+      "Diving"
+    ],
+    "Victoria Falls": [
+      "Africa",
+      "Zambia",
+      "Waterfall"
+    ],
+    "Disneyland": [
+      "Mickey",
+      "Theme Park",
+      "Rides"
+    ],
+    "Empire State Building": [
+      "New York",
+      "Skyscraper",
+      "King Kong"
+    ],
+    "Sagrada Familia": [
+      "Barcelona",
+      "Gaudi",
+      "Church"
+    ],
+    "Red Square": [
+      "Moscow",
+      "Russia",
+      "Kremlin"
+    ],
+    "North Pole": [
+      "Santa",
+      "Arctic",
+      "Cold"
+    ],
+    "Mount Kilimanjaro": [
+      "Tanzania",
+      "Africa",
+      "Highest"
+    ],
+    "Easter Island": [
+      "Chile",
+      "Statues",
+      "Heads"
     ],
     "Pizza": [
       "Italy",
       "Cheese",
-      "Slice",
-      "Dough"
+      "Slice"
     ],
     "Sushi": [
       "Japan",
-      "Rice",
       "Raw",
-      "Fish",
-      "Chopsticks"
+      "Rice"
+    ],
+    "Chocolate Cake": [
+      "Dessert",
+      "Birthday",
+      "Sweet"
     ],
     "Popcorn": [
       "Cinema",
-      "Movies",
       "Corn",
       "Butter"
     ],
     "Pancakes": [
       "Syrup",
       "Breakfast",
-      "Flip",
       "Batter"
     ],
     "Cappuccino": [
       "Coffee",
       "Milk",
-      "Foam",
-      "Espresso"
+      "Foam"
+    ],
+    "Burrito": [
+      "Mexico",
+      "Tortilla",
+      "Wrap"
+    ],
+    "Ice Cream": [
+      "Cold",
+      "Cone",
+      "Scoop"
     ],
     "Hamburger": [
-      "Burger",
       "Beef",
       "Bun",
-      "McDonald's",
       "Fast food"
+    ],
+    "French Fries": [
+      "Potato",
+      "Fried",
+      "Ketchup"
     ],
     "Hot Dog": [
       "Sausage",
       "Bun",
-      "Mustard",
-      "Dog"
+      "Mustard"
     ],
     "Spaghetti": [
       "Pasta",
       "Italy",
-      "Noodles",
       "Sauce"
     ],
     "Tacos": [
       "Mexico",
       "Tortilla",
-      "Shell",
-      "Tuesday"
+      "Shell"
     ],
     "Falafel": [
       "Chickpeas",
       "Fried",
-      "Ball",
-      "Sandwich",
-      "Hummus"
+      "Ball"
     ],
-    "Chocolate Cake": [
+    "Hummus": [
+      "Chickpeas",
+      "Dip",
+      "Tahini"
+    ],
+    "Shawarma": [
+      "Meat",
+      "Wrap",
+      "Spit"
+    ],
+    "Croissant": [
+      "France",
+      "Butter",
+      "Pastry"
+    ],
+    "Donut": [
+      "Hole",
+      "Ring",
+      "Glaze"
+    ],
+    "Cheesecake": [
       "Dessert",
-      "Birthday",
-      "Sweet",
-      "Brown"
+      "Cream",
+      "Biscuit"
     ],
-    "Ice Cream": [
-      "Cold",
-      "Cone",
-      "Scoop",
-      "Vanilla",
-      "Melt"
+    "Pineapple": [
+      "Fruit",
+      "Yellow",
+      "Tropical"
     ],
-    "Tom Cruise": [
-      "Actor",
-      "Mission Impossible",
-      "Top Gun",
-      "Maverick"
+    "Watermelon": [
+      "Fruit",
+      "Seeds",
+      "Summer"
     ],
-    "Tom Hanks": [
-      "Actor",
-      "Forrest Gump",
-      "Woody",
-      "Cast Away"
+    "Avocado": [
+      "Green",
+      "Guacamole",
+      "Toast"
     ],
-    "Leonardo DiCaprio": [
-      "Titanic",
-      "Actor",
-      "Inception",
-      "Oscar"
+    "Orange Juice": [
+      "Drink",
+      "Breakfast",
+      "Vitamin C"
     ],
-    "Morgan Freeman": [
-      "Actor",
-      "Voice",
-      "Shawshank",
-      "Narrator",
-      "God"
+    "Milkshake": [
+      "Straw",
+      "Blend",
+      "Thick"
     ],
-    "Jim Carrey": [
-      "Actor",
-      "Comedian",
-      "Mask",
-      "Ace Ventura"
+    "Fried Chicken": [
+      "KFC",
+      "Crispy",
+      "Drumstick"
     ],
-    "Dwayne Johnson": [
-      "Rock",
-      "Wrestler",
+    "Lasagna": [
+      "Italy",
+      "Layers",
+      "Pasta"
+    ],
+    "Kebab": [
+      "Grilled",
+      "Skewer",
+      "Meat"
+    ],
+    "Ramen": [
+      "Japan",
+      "Noodles",
+      "Soup"
+    ],
+    "Waffles": [
+      "Syrup",
+      "Belgium",
+      "Grid"
+    ],
+    "Cotton Candy": [
+      "Fair",
+      "Sugar",
+      "Fluffy"
+    ],
+    "Lemonade": [
+      "Sour",
+      "Summer",
+      "Yellow"
+    ],
+    "Soccer": [
+      "Football",
+      "Goal",
+      "Pitch"
+    ],
+    "Yoga": [
+      "Stretch",
+      "Meditation",
+      "India"
+    ],
+    "Skateboarding": [
+      "Board",
+      "Wheels",
+      "Ramp"
+    ],
+    "Marathon": [
+      "Running",
+      "Race",
+      "Greece"
+    ],
+    "Table Tennis": [
+      "Ping Pong",
+      "Paddle",
+      "Net"
+    ],
+    "Surfing": [
+      "Waves",
+      "Board",
+      "Beach"
+    ],
+    "Bowling": [
+      "Pins",
+      "Strike",
+      "Alley"
+    ],
+    "Karate": [
+      "Japan",
+      "Kick",
+      "Belt"
+    ],
+    "Tennis": [
+      "Racket",
+      "Court",
+      "Wimbledon"
+    ],
+    "Rugby": [
+      "Oval",
+      "Tackle",
+      "Scrum"
+    ],
+    "Golf": [
+      "Club",
+      "Hole",
+      "Course"
+    ],
+    "Formula 1": [
+      "Racing",
+      "Cars",
+      "Grand Prix"
+    ],
+    "Basketball": [
+      "Hoop",
+      "NBA",
+      "Dunk"
+    ],
+    "Baseball": [
+      "Bat",
+      "Pitcher",
+      "Home run"
+    ],
+    "American Football": [
+      "NFL",
+      "Touchdown",
+      "Super Bowl"
+    ],
+    "Ice Hockey": [
+      "Puck",
+      "Stick",
+      "Rink"
+    ],
+    "Volleyball": [
+      "Net",
+      "Spike",
+      "Beach"
+    ],
+    "Cricket": [
+      "Bat",
+      "Wicket",
+      "England"
+    ],
+    "Cycling": [
+      "Bike",
+      "Pedal",
+      "Tour de France"
+    ],
+    "Athletics": [
+      "Running",
+      "Track",
+      "Olympics"
+    ],
+    "Boxing": [
+      "Gloves",
+      "Ring",
+      "Punch"
+    ],
+    "Swimming": [
+      "Pool",
+      "Water",
+      "Strokes"
+    ],
+    "Skiing": [
+      "Snow",
+      "Slope",
+      "Poles"
+    ],
+    "Snowboarding": [
+      "Winter",
+      "Slope",
+      "Mountain"
+    ],
+    "Wrestling": [
+      "Mat",
       "WWE",
-      "Bald"
+      "Pin"
     ],
-    "Brad Pitt": [
-      "Actor",
-      "Angelina",
-      "Fight Club",
-      "Handsome"
+    "Badminton": [
+      "Shuttlecock",
+      "Racket",
+      "Net"
     ],
-    "Arnold Schwarzenegger": [
-      "Terminator",
-      "Governor",
-      "Bodybuilder",
-      "Austria",
+    "Handball": [
+      "Throw",
+      "Goal",
+      "Team"
+    ],
+    "Water Polo": [
+      "Pool",
+      "Goal",
+      "Swim"
+    ],
+    "Gymnastics": [
+      "Flip",
+      "Balance",
+      "Beam"
+    ],
+    "Horse Racing": [
+      "Jockey",
+      "Bet",
+      "Derby"
+    ],
+    "Archery": [
+      "Bow",
+      "Arrow",
+      "Target"
+    ],
+    "Fencing": [
+      "Sword",
+      "Foil",
+      "Mask"
+    ],
+    "Diving": [
+      "Board",
+      "Splash",
+      "Pool"
+    ],
+    "Rowing": [
+      "Boat",
+      "Oars",
+      "Crew"
+    ],
+    "Sailing": [
+      "Boat",
+      "Wind",
+      "Sea"
+    ],
+    "Darts": [
+      "Bullseye",
+      "Board",
+      "Throw"
+    ],
+    "Snooker": [
+      "Cue",
+      "Table",
+      "Balls"
+    ],
+    "Judo": [
+      "Japan",
+      "Throw",
+      "Belt"
+    ],
+    "Rock Climbing": [
+      "Wall",
+      "Rope",
+      "Mountain"
+    ],
+    "Weightlifting": [
+      "Barbell",
+      "Gym",
       "Muscles"
     ],
-    "Johnny Depp": [
+    "Figure Skating": [
+      "Ice",
+      "Spin",
+      "Skates"
+    ],
+    "Taekwondo": [
+      "Korea",
+      "Kick",
+      "Belt"
+    ],
+    "Olympics": [
+      "Games",
+      "Medals",
+      "Gold"
+    ],
+    "World Cup": [
+      "Football",
+      "Trophy",
+      "FIFA"
+    ],
+    "Super Bowl": [
+      "NFL",
+      "Halftime",
+      "Final"
+    ],
+    "Wimbledon": [
+      "Tennis",
+      "London",
+      "Grass"
+    ],
+    "Tour de France": [
+      "Cycling",
+      "Yellow Jersey",
+      "Bike"
+    ],
+    "Cristiano Ronaldo": [
+      "Football",
+      "Portugal",
+      "Siuu"
+    ],
+    "Serena Williams": [
+      "Tennis",
+      "Venus",
+      "Grand Slam"
+    ],
+    "Michael Jordan": [
+      "Basketball",
+      "Bulls",
+      "Air"
+    ],
+    "Tiger Woods": [
+      "Golf",
+      "Masters",
+      "Club"
+    ],
+    "Roger Federer": [
+      "Tennis",
+      "Swiss",
+      "Wimbledon"
+    ],
+    "Muhammad Ali": [
+      "Boxing",
+      "Greatest",
+      "Butterfly"
+    ],
+    "David Beckham": [
+      "Football",
+      "England",
+      "Victoria"
+    ],
+    "Lionel Messi": [
+      "Football",
+      "Argentina",
+      "Barcelona"
+    ],
+    "LeBron James": [
+      "Basketball",
+      "Lakers",
+      "King"
+    ],
+    "Usain Bolt": [
+      "Sprinter",
+      "Jamaica",
+      "Lightning"
+    ],
+    "Mohamed Salah": [
+      "Liverpool",
+      "Egyptian",
+      "Football"
+    ],
+    "Neymar": [
+      "Brazil",
+      "Football",
+      "PSG"
+    ],
+    "Kylian Mbappe": [
+      "France",
+      "Football",
+      "PSG"
+    ],
+    "Zinedine Zidane": [
+      "France",
+      "Headbutt",
+      "Football"
+    ],
+    "Pele": [
+      "Brazil",
+      "Football",
+      "King"
+    ],
+    "Diego Maradona": [
+      "Argentina",
+      "Hand of God",
+      "Football"
+    ],
+    "Ronaldinho": [
+      "Brazil",
+      "Football",
+      "Barcelona"
+    ],
+    "Rafael Nadal": [
+      "Tennis",
+      "Clay",
+      "Spain"
+    ],
+    "Novak Djokovic": [
+      "Tennis",
+      "Serbia",
+      "Grand Slam"
+    ],
+    "Michael Phelps": [
+      "Swimming",
+      "Olympics",
+      "Gold"
+    ],
+    "Lewis Hamilton": [
+      "Formula 1",
+      "Mercedes",
+      "British"
+    ],
+    "Michael Schumacher": [
+      "Formula 1",
+      "Ferrari",
+      "German"
+    ],
+    "Mike Tyson": [
+      "Boxing",
+      "Ear",
+      "Heavyweight"
+    ],
+    "Kobe Bryant": [
+      "Basketball",
+      "Lakers",
+      "Black Mamba"
+    ],
+    "Shaquille O'Neal": [
+      "Basketball",
+      "Lakers",
+      "Big"
+    ],
+    "Stephen Curry": [
+      "Basketball",
+      "Warriors",
+      "Three-pointer"
+    ],
+    "Tom Brady": [
+      "NFL",
+      "Patriots",
+      "Quarterback"
+    ],
+    "Simone Biles": [
+      "Gymnastics",
+      "Olympics",
+      "Flip"
+    ],
+    "Conor McGregor": [
+      "UFC",
+      "Irish",
+      "Fighter"
+    ],
+    "Wayne Rooney": [
+      "Manchester United",
+      "England",
+      "Football"
+    ],
+    "Zlatan Ibrahimovic": [
+      "Sweden",
+      "Football",
+      "Striker"
+    ],
+    "Karim Benzema": [
+      "Real Madrid",
+      "France",
+      "Football"
+    ],
+    "Erling Haaland": [
+      "Norway",
+      "Manchester City",
+      "Football"
+    ],
+    "Virat Kohli": [
+      "Cricket",
+      "India",
+      "Batsman"
+    ],
+    "Sachin Tendulkar": [
+      "Cricket",
+      "India",
+      "Master Blaster"
+    ],
+    "Khabib Nurmagomedov": [
+      "UFC",
+      "Russian",
+      "Eagle"
+    ],
+    "Valentino Rossi": [
+      "MotoGP",
+      "Italy",
+      "46"
+    ],
+    "Ayrton Senna": [
+      "Formula 1",
+      "Brazil",
+      "McLaren"
+    ],
+    "Wayne Gretzky": [
+      "Hockey",
+      "Canada",
+      "Great One"
+    ],
+    "Lego": [
+      "Bricks",
+      "Toy",
+      "Danish"
+    ],
+    "Nike": [
+      "Swoosh",
+      "Shoes",
+      "Just Do It"
+    ],
+    "McDonald's": [
+      "Burger",
+      "Golden Arches",
+      "Ronald"
+    ],
+    "Netflix": [
+      "Streaming",
+      "Movies",
+      "Subscription"
+    ],
+    "IKEA": [
+      "Furniture",
+      "Swedish",
+      "Flat-pack"
+    ],
+    "Coca-Cola": [
+      "Soda",
+      "Fizzy",
+      "Pepsi"
+    ],
+    "Google": [
+      "Search",
+      "Android",
+      "Chrome"
+    ],
+    "Adidas": [
+      "Three Stripes",
+      "Shoes",
+      "German"
+    ],
+    "Apple": [
+      "iPhone",
+      "Steve Jobs",
+      "Mac"
+    ],
+    "Samsung": [
+      "Galaxy",
+      "Korean",
+      "Phone"
+    ],
+    "Starbucks": [
+      "Coffee",
+      "Green",
+      "Mermaid"
+    ],
+    "Microsoft": [
+      "Windows",
+      "Bill Gates",
+      "Office"
+    ],
+    "Toyota": [
+      "Japanese",
+      "Car",
+      "Corolla"
+    ],
+    "Amazon": [
+      "Online",
+      "Delivery",
+      "Bezos"
+    ],
+    "Mercedes-Benz": [
+      "Star",
+      "German",
+      "Luxury"
+    ],
+    "BMW": [
+      "German",
+      "Cars",
+      "Bavarian"
+    ],
+    "Disney": [
+      "Mickey",
+      "Princess",
+      "Theme Park"
+    ],
+    "Louis Vuitton": [
+      "Bag",
+      "Luxury",
+      "French"
+    ],
+    "Pepsi": [
+      "Cola",
+      "Soda",
+      "Blue"
+    ],
+    "Gucci": [
+      "Fashion",
+      "Italian",
+      "Luxury"
+    ],
+    "Colgate": [
+      "Toothpaste",
+      "Teeth",
+      "Smile"
+    ],
+    "Sony": [
+      "PlayStation",
+      "Japanese",
+      "Electronics"
+    ],
+    "KFC": [
+      "Chicken",
+      "Colonel",
+      "Fried"
+    ],
+    "Tesla": [
+      "Elon Musk",
+      "Electric",
+      "Car"
+    ],
+    "Burger King": [
+      "Whopper",
+      "Crown",
+      "Fast food"
+    ],
+    "Pizza Hut": [
+      "Roof",
+      "Delivery",
+      "Chain"
+    ],
+    "Subway": [
+      "Sandwiches",
+      "Footlong",
+      "Fresh"
+    ],
+    "Rolex": [
+      "Watch",
+      "Swiss",
+      "Luxury"
+    ],
+    "Ferrari": [
+      "Italian",
+      "Red",
+      "Racing"
+    ],
+    "Lamborghini": [
+      "Italian",
+      "Bull",
+      "Supercar"
+    ],
+    "Red Bull": [
+      "Wings",
+      "Energy",
+      "Drink"
+    ],
+    "Nestle": [
+      "Swiss",
+      "Chocolate",
+      "Food"
+    ],
+    "Nintendo": [
+      "Mario",
+      "Japanese",
+      "Switch"
+    ],
+    "PlayStation": [
+      "Sony",
+      "Console",
+      "Controller"
+    ],
+    "Uber": [
+      "Taxi",
+      "Rides",
+      "Driver"
+    ],
+    "Visa": [
+      "Credit card",
+      "Payment",
+      "Bank"
+    ],
+    "Canon": [
+      "Camera",
+      "Japanese",
+      "Lens"
+    ],
+    "Heinz": [
+      "Ketchup",
+      "Beans",
+      "Tomato"
+    ],
+    "Kinder": [
+      "Egg",
+      "Chocolate",
+      "Surprise"
+    ],
+    "Nutella": [
+      "Hazelnut",
+      "Spread",
+      "Chocolate"
+    ],
+    "Pringles": [
+      "Chips",
+      "Tube",
+      "Mustache"
+    ],
+    "Oreo": [
+      "Cookie",
+      "Cream",
+      "Twist"
+    ],
+    "Zara": [
+      "Spanish",
+      "Clothes",
+      "Fashion"
+    ],
+    "H&M": [
+      "Swedish",
+      "Clothes",
+      "Fashion"
+    ],
+    "Puma": [
+      "Cat",
+      "Sports",
+      "Shoes"
+    ],
+    "Ford": [
+      "Mustang",
+      "Car",
+      "American"
+    ],
+    "Volkswagen": [
+      "German",
+      "Beetle",
+      "Car"
+    ],
+    "Spotify": [
+      "Music",
+      "Streaming",
+      "Playlist"
+    ],
+    "Facebook": [
+      "Social",
+      "Zuckerberg",
+      "Like"
+    ],
+    "eBay": [
+      "Auction",
+      "Online",
+      "Shopping"
+    ],
+    "WhatsApp": [
+      "Messages",
+      "Chat",
+      "Green"
+    ],
+    "YouTube": [
+      "Videos",
+      "Watch",
+      "Channel"
+    ],
+    "Instagram": [
+      "Photos",
+      "Stories",
+      "Filters"
+    ],
+    "Wikipedia": [
+      "Encyclopedia",
+      "Free",
+      "Articles"
+    ],
+    "Snapchat": [
+      "Ghost",
+      "Disappearing",
+      "Filters"
+    ],
+    "Zoom": [
+      "Meetings",
+      "Video",
+      "Calls"
+    ],
+    "TikTok": [
+      "Short videos",
+      "Dance",
+      "Chinese"
+    ],
+    "Twitter": [
+      "Tweets",
+      "Bird",
+      "X"
+    ],
+    "Google Maps": [
+      "Directions",
+      "Navigation",
+      "Location"
+    ],
+    "Gmail": [
+      "Email",
+      "Inbox",
+      "Google"
+    ],
+    "LinkedIn": [
+      "Jobs",
+      "Professional",
+      "CV"
+    ],
+    "Pinterest": [
+      "Pins",
+      "Boards",
+      "Ideas"
+    ],
+    "Reddit": [
+      "Forum",
+      "Subreddit",
+      "Upvote"
+    ],
+    "Telegram": [
+      "Messages",
+      "Channels",
+      "Chat"
+    ],
+    "Tinder": [
+      "Dating",
+      "Swipe",
+      "Match"
+    ],
+    "ChatGPT": [
+      "AI",
+      "OpenAI",
+      "Chatbot"
+    ],
+    "Shazam": [
+      "Song",
+      "Identify",
+      "Music"
+    ],
+    "Duolingo": [
+      "Language",
+      "Owl",
+      "Learning"
+    ],
+    "Discord": [
+      "Gamers",
+      "Servers",
+      "Chat"
+    ],
+    "Twitch": [
+      "Streaming",
+      "Gamers",
+      "Live"
+    ],
+    "Airbnb": [
+      "Rent",
+      "Stay",
+      "Host"
+    ],
+    "PayPal": [
+      "Payments",
+      "Money",
+      "Online"
+    ],
+    "Karaoke": [
+      "Singing",
+      "Microphone",
+      "Lyrics"
+    ],
+    "Camping": [
+      "Tent",
+      "Fire",
+      "Outdoors"
+    ],
+    "Fishing": [
+      "Rod",
+      "Hook",
+      "Lake"
+    ],
+    "Baking": [
+      "Oven",
+      "Flour",
+      "Cake"
+    ],
+    "Hide and Seek": [
+      "Count",
+      "Kids",
+      "Find"
+    ],
+    "Gardening": [
+      "Plants",
+      "Flowers",
+      "Soil"
+    ],
+    "Selfie": [
+      "Phone",
+      "Camera",
+      "Photo"
+    ],
+    "Barbecue": [
+      "Grill",
+      "Meat",
+      "Smoke"
+    ],
+    "Dancing": [
+      "Music",
+      "Moves",
+      "Party"
+    ],
+    "Painting": [
+      "Brush",
+      "Canvas",
+      "Colors"
+    ],
+    "Knitting": [
+      "Wool",
+      "Needles",
+      "Sweater"
+    ],
+    "Shopping": [
+      "Mall",
+      "Buy",
+      "Bags"
+    ],
+    "Picnic": [
+      "Blanket",
+      "Park",
+      "Basket"
+    ],
+    "Sleepwalking": [
+      "Night",
+      "Bed",
+      "Wander"
+    ],
+    "Sunbathing": [
+      "Beach",
+      "Tan",
+      "Cream"
+    ],
+    "Snowball Fight": [
+      "Winter",
+      "Throw",
+      "Cold"
+    ],
+    "Treasure Hunt": [
+      "Map",
       "Pirates",
-      "Jack Sparrow",
+      "Clues"
+    ],
+    "Magic Trick": [
+      "Hat",
+      "Rabbit",
+      "Wand"
+    ],
+    "Juggling": [
+      "Balls",
+      "Circus",
+      "Throw"
+    ],
+    "Road Trip": [
+      "Car",
+      "Highway",
+      "Journey"
+    ],
+    "Birthday Party": [
+      "Cake",
+      "Candles",
+      "Balloons"
+    ],
+    "Wedding": [
+      "Bride",
+      "Groom",
+      "Ring"
+    ],
+    "Job Interview": [
+      "Questions",
+      "CV",
+      "Hired"
+    ],
+    "Babysitting": [
+      "Kids",
+      "Parents",
+      "Night"
+    ],
+    "Jogging": [
+      "Running",
+      "Morning",
+      "Park"
+    ],
+    "Bungee Jumping": [
+      "Rope",
+      "Bridge",
+      "Fall"
+    ],
+    "Skydiving": [
+      "Plane",
+      "Parachute",
+      "Fall"
+    ],
+    "Scuba Diving": [
+      "Ocean",
+      "Oxygen",
+      "Underwater"
+    ],
+    "Photography": [
+      "Camera",
+      "Lens",
+      "Pictures"
+    ],
+    "Pillow Fight": [
+      "Bed",
+      "Feathers",
+      "Sleepover"
+    ],
+    "Umm Kulthum": [
+      "Egyptian",
+      "Diva",
+      "Thursday"
+    ],
+    "Abdel Halim Hafez": [
+      "Egyptian",
+      "Romantic",
+      "Nightingale"
+    ],
+    "Fairuz": [
+      "Lebanese",
+      "Rahbani",
+      "Morning"
+    ],
+    "Mohamed Abdel Wahab": [
+      "Egyptian",
+      "Composer",
+      "Oud"
+    ],
+    "Farid al-Atrash": [
+      "Syrian",
+      "Oud",
+      "Prince"
+    ],
+    "Asmahan": [
+      "Syrian",
+      "Princess",
+      "Crash"
+    ],
+    "Warda": [
+      "Algerian",
+      "Rose",
+      "Diva"
+    ],
+    "Sabah": [
+      "Lebanese",
+      "Actress",
+      "Diva"
+    ],
+    "Nagat El Saghira": [
+      "Egyptian",
+      "Singer",
+      "Little"
+    ],
+    "Amr Diab": [
+      "Egyptian",
+      "Nour el Ain",
+      "Pop"
+    ],
+    "Mohamed Mounir": [
+      "Egyptian",
+      "Nubian",
+      "King"
+    ],
+    "Hakim": [
+      "Egyptian",
+      "Pop",
+      "Shaabi"
+    ],
+    "Tamer Hosny": [
+      "Egyptian",
+      "Pop",
+      "Actor"
+    ],
+    "Sherine Abdel Wahab": [
+      "Egyptian",
+      "Pop",
+      "Female"
+    ],
+    "Angham": [
+      "Egyptian",
+      "Female",
+      "Voice"
+    ],
+    "Elissa": [
+      "Lebanese",
+      "Female",
+      "Pop"
+    ],
+    "Nancy Ajram": [
+      "Lebanese",
+      "Pop",
+      "Kids"
+    ],
+    "Haifa Wehbe": [
+      "Lebanese",
+      "Actress",
+      "Pop"
+    ],
+    "Najwa Karam": [
+      "Lebanese",
+      "Female",
+      "Mawwal"
+    ],
+    "Wael Kfoury": [
+      "Lebanese",
+      "Male",
+      "Romantic"
+    ],
+    "Kadim Al Sahir": [
+      "Iraqi",
+      "Czar",
+      "Romantic"
+    ],
+    "Majida El Roumi": [
+      "Lebanese",
+      "Female",
+      "Opera"
+    ],
+    "Assala Nasri": [
+      "Syrian",
+      "Female",
+      "Voice"
+    ],
+    "Hussain Al Jasmi": [
+      "Emirati",
+      "Male",
+      "Khaleeji"
+    ],
+    "Mohammed Assaf": [
+      "Palestinian",
+      "Arab Idol",
+      "Winner"
+    ],
+    "Ahlam": [
+      "Emirati",
+      "Female",
+      "Khaleeji"
+    ],
+    "Rashed Al Majed": [
+      "Saudi",
+      "Male",
+      "Khaleeji"
+    ],
+    "Mohamed Abdu": [
+      "Saudi",
+      "Khaleeji",
+      "Male"
+    ],
+    "Latifa": [
+      "Tunisian",
+      "Female",
+      "Pop"
+    ],
+    "Saber Rebai": [
+      "Tunisian",
+      "Male",
+      "Pop"
+    ],
+    "Cheb Khaled": [
+      "Algerian",
+      "Rai",
+      "Aicha"
+    ],
+    "Ragheb Alama": [
+      "Lebanese",
+      "Male",
+      "Pop"
+    ],
+    "Melhem Zein": [
+      "Lebanese",
+      "Male",
+      "Ballads"
+    ],
+    "Diana Haddad": [
+      "Lebanese",
+      "Female",
+      "Pop"
+    ],
+    "Ruby": [
+      "Lebanese",
+      "Female",
+      "Clips"
+    ],
+    "Hamada Helal": [
+      "Egyptian",
+      "Male",
+      "Pop"
+    ],
+    "Ahmed Saad": [
+      "Egyptian",
+      "Male",
+      "Pop"
+    ],
+    "Mostafa Kamel": [
+      "Egyptian",
+      "Male",
+      "Pop"
+    ],
+    "Ali El Haggar": [
+      "Egyptian",
+      "Male",
+      "Pop"
+    ],
+    "Adel Imam": [
+      "Comedian",
       "Actor",
+      "Zaeem"
+    ],
+    "Ahmed Zaki": [
+      "Actor",
+      "Black Tiger",
+      "Nasser"
+    ],
+    "Soad Hosny": [
+      "Actress",
+      "Cinderella",
+      "Diva"
+    ],
+    "Faten Hamama": [
+      "Actress",
+      "Omar Sharif",
+      "Golden Age"
+    ],
+    "Omar Sharif": [
+      "Actor",
+      "Zhivago",
+      "Hollywood"
+    ],
+    "Yehia El Fakharany": [
+      "Actor",
+      "Ramadan",
+      "Dramas"
+    ],
+    "Ahmed Helmy": [
+      "Comedian",
+      "Actor",
+      "Egyptian"
+    ],
+    "Mohamed Henedy": [
+      "Comedian",
+      "Actor",
+      "Egyptian"
+    ],
+    "Karim Abdel Aziz": [
+      "Actor",
+      "Egyptian",
+      "Star"
+    ],
+    "Ahmed El Sakka": [
+      "Actor",
+      "Egyptian",
+      "Star"
+    ],
+    "Mohamed Ramadan": [
+      "Actor",
+      "Singer",
+      "Egyptian"
+    ],
+    "Mostafa Shaban": [
+      "Actor",
+      "Egyptian",
+      "Series"
+    ],
+    "Yousra": [
+      "Actress",
+      "Egyptian",
+      "Diva"
+    ],
+    "Elham Shahin": [
+      "Actress",
+      "Egyptian",
+      "Veteran"
+    ],
+    "Laila Elwi": [
+      "Actress",
+      "Egyptian",
+      "Series"
+    ],
+    "Mona Zaki": [
+      "Actress",
+      "Egyptian",
+      "Ahmed Helmy"
+    ],
+    "Menna Shalabi": [
+      "Actress",
+      "Egyptian",
+      "Series"
+    ],
+    "Hend Sabry": [
+      "Actress",
+      "Tunisian",
+      "Egyptian"
+    ],
+    "Donia Samir Ghanem": [
+      "Actress",
+      "Singer",
+      "Comedian"
+    ],
+    "Ghada Adel": [
+      "Actress",
+      "Egyptian",
+      "Comedy"
+    ],
+    "Ahmed Ezz": [
+      "Actor",
+      "Egyptian",
+      "Star"
+    ],
+    "Amr Waked": [
+      "Actor",
+      "Egyptian",
+      "Hollywood"
+    ],
+    "Ahmed Mekky": [
+      "Actor",
+      "Singer",
+      "Comedian"
+    ],
+    "Hany Ramzy": [
+      "Actor",
+      "Comedian",
+      "Egyptian"
+    ],
+    "Mohamed Saad": [
+      "Actor",
+      "Ellemby",
+      "Comedian"
+    ],
+    "Ali Rabee": [
+      "Actor",
+      "Comedian",
+      "Egyptian"
+    ],
+    "Mahmoud Abdel Aziz": [
+      "Actor",
+      "Egyptian",
+      "Veteran"
+    ],
+    "Nour El-Sherif": [
+      "Actor",
+      "Egyptian",
+      "Veteran"
+    ],
+    "Hussein Fahmy": [
+      "Actor",
+      "Egyptian",
+      "Veteran"
+    ],
+    "Samir Ghanem": [
+      "Comedian",
+      "Actor",
+      "Egyptian"
+    ],
+    "Mohamed Sobhi": [
+      "Actor",
+      "Comedian",
+      "Egyptian"
+    ],
+    "Laila Mourad": [
+      "Singer",
+      "Actress",
+      "Egyptian"
+    ],
+    "Taher Abu Layla": [
+      "Actor",
+      "Egyptian",
+      "Comedian"
+    ],
+    "Bassem Youssef": [
+      "Satire",
+      "Surgeon",
+      "Show"
+    ],
+    "Amr Adib": [
+      "TV",
+      "Host",
+      "Egyptian"
+    ],
+    "Ibrahim Eissa": [
+      "Journalist",
+      "Writer",
+      "Egyptian"
+    ],
+    "Mohamed Aboutrika": [
+      "Football",
+      "Ahly",
+      "Egyptian"
+    ],
+    "Ahmed Hassan": [
+      "Football",
+      "Egyptian",
       "Captain"
     ],
-    "Keanu Reeves": [
-      "Matrix",
-      "John Wick",
-      "Neo",
-      "Actor"
+    "Hossam Hassan": [
+      "Football",
+      "Egyptian",
+      "Striker"
     ],
-    "Will Smith": [
-      "Slap",
-      "Oscar",
-      "Fresh Prince",
-      "Men in Black",
-      "Rapper"
+    "Ibrahim Hassan": [
+      "Football",
+      "Egyptian",
+      "Brother"
     ],
-    "Jackie Chan": [
-      "Kung Fu",
-      "Martial Arts",
-      "Rush Hour",
-      "Hong Kong",
-      "Actor"
+    "Mido": [
+      "Football",
+      "Egyptian",
+      "Tottenham"
     ],
-    "Charlie Chaplin": [
-      "Silent",
-      "Mustache",
-      "Comedian",
-      "Black and white"
+    "Ahmed Hegazi": [
+      "Football",
+      "Egyptian",
+      "Defender"
     ],
-    "Elon Musk": [
-      "Tesla",
-      "SpaceX",
-      "Twitter",
-      "Billionaire"
+    "Hamo Bika": [
+      "Singer",
+      "Shaabi",
+      "Egyptian"
     ],
-    "Gordon Ramsay": [
-      "Chef",
-      "Cook",
-      "Kitchen",
-      "Angry",
-      "Swear"
-    ],
-    "Jennifer Aniston": [
-      "Friends",
-      "Rachel",
+    "Rania Youssef": [
       "Actress",
-      "Brad Pitt"
+      "Egyptian",
+      "Dress"
     ],
-    "Robin Williams": [
-      "Mrs. Doubtfire",
-      "Genie",
-      "Comedian",
-      "Jumanji"
+    "Sherine Reda": [
+      "Actress",
+      "Egyptian",
+      "Series"
     ],
-    "Denzel Washington": [
-      "Training Day",
-      "Oscar",
-      "Malcolm X",
-      "Flight"
+    "Ramez Galal": [
+      "Prank",
+      "Host",
+      "Egyptian"
+    ],
+    "Microbus": [
+      "Van",
+      "Transport",
+      "Passengers"
+    ],
+    "Tuk-tuk": [
+      "Three wheels",
+      "Taxi",
+      "Small"
+    ],
+    "Tram": [
+      "Rail",
+      "Track",
+      "Electric"
+    ],
+    "The metro": [
+      "Underground",
+      "Train",
+      "Stations"
+    ],
+    "Ahwa": [
+      "Coffee",
+      "Cafe",
+      "Backgammon"
+    ],
+    "Shisha": [
+      "Hookah",
+      "Smoke",
+      "Coal"
+    ],
+    "Tea with mint": [
+      "Hot",
+      "Drink",
+      "Cup"
+    ],
+    "Sugarcane juice": [
+      "Drink",
+      "Sweet",
+      "Stalks"
+    ],
+    "Tamarind drink": [
+      "Sour",
+      "Ramadan",
+      "Brown"
+    ],
+    "Karkadeh": [
+      "Hibiscus",
+      "Red",
+      "Drink"
+    ],
+    "Balady bread": [
+      "Aish",
+      "Flat",
+      "Baked"
+    ],
+    "Felucca on the Nile": [
+      "Sail",
+      "Boat",
+      "Aswan"
+    ],
+    "Khan el-Khalili": [
+      "Bazaar",
+      "Market",
+      "Souvenirs"
+    ],
+    "Al-Hussein": [
+      "Mosque",
+      "Square",
+      "Cairo"
+    ],
+    "Al-Azhar": [
+      "Mosque",
+      "University",
+      "Cairo"
+    ],
+    "Tahrir Square": [
+      "Revolution",
+      "Cairo",
+      "Downtown"
+    ],
+    "Downtown": [
+      "Cairo",
+      "Center",
+      "Streets"
+    ],
+    "The Corniche": [
+      "Nile",
+      "Walk",
+      "Road"
+    ],
+    "Cairo Tower": [
+      "Tall",
+      "Zamalek",
+      "Nile"
+    ],
+    "Zamalek": [
+      "Island",
+      "Cairo",
+      "Club"
+    ],
+    "Ramadan lanterns": [
+      "Fanous",
+      "Light",
+      "Decoration"
+    ],
+    "Mesaharaty": [
+      "Drum",
+      "Wake up",
+      "Suhoor"
+    ],
+    "Maidat Rahman": [
+      "Table",
+      "Free",
+      "Iftar"
+    ],
+    "Mawlid": [
+      "Prophet",
+      "Birthday",
+      "Sweets"
+    ],
+    "Sham El-Nessim": [
+      "Spring",
+      "Monday",
+      "Picnic"
+    ],
+    "Eid cookies": [
+      "Kahk",
+      "Powdered",
+      "Baked"
+    ],
+    "Sibou": [
+      "Newborn",
+      "Baby",
+      "Celebration"
+    ],
+    "Zaffa": [
+      "Wedding",
+      "Procession",
+      "Music"
+    ],
+    "Mahraganat music": [
+      "Electro",
+      "Shaabi",
+      "Streets"
+    ],
+    "Inshallah": [
+      "God",
+      "Willing",
+      "Maybe"
+    ],
+    "Ma'alesh": [
+      "Sorry",
+      "Never mind",
+      "Excuse"
+    ],
+    "Galabeya": [
+      "Robe",
+      "Dress",
+      "Traditional"
+    ],
+    "Tarboosh": [
+      "Hat",
+      "Red",
+      "Fez"
+    ],
+    "Shebshebs": [
+      "Slippers",
+      "Flip-flops",
+      "Shoes"
+    ],
+    "Balcony laundry lines": [
+      "Clothes",
+      "Hanging",
+      "Building"
+    ],
+    "Doorman": [
+      "Building",
+      "Bawab",
+      "Door"
+    ],
+    "Mosque loudspeakers": [
+      "Prayer",
+      "Call",
+      "Sound"
+    ],
+    "Church bells in Shubra": [
+      "Christian",
+      "Cairo",
+      "Ring"
+    ],
+    "Thanaweya Amma": [
+      "Exam",
+      "High school",
+      "Students"
+    ],
+    "Private tutoring centers": [
+      "Lessons",
+      "Students",
+      "Teachers"
+    ],
+    "Ahly vs. Zamalek": [
+      "Derby",
+      "Football",
+      "Match"
+    ],
+    "Tawla": [
+      "Backgammon",
+      "Game",
+      "Dice"
+    ],
+    "Sebou'": [
+      "Seventh day",
+      "Mortar",
+      "Candles"
+    ],
+    "Evil eye amulets": [
+      "Blue",
+      "Protection",
+      "Hand"
+    ],
+    "Unifying Egypt (توحيد القطرين)": [
+      "Menes",
+      "Narmer",
+      "Upper"
+    ],
+    "Great Pyramid built (بناء الهرم الأكبر)": [
+      "Khufu",
+      "Giza",
+      "Pharaoh"
+    ],
+    "Battle of Kadesh (معركة قادش)": [
+      "Ramses",
+      "Hittites",
+      "Peace treaty"
+    ],
+    "Hyksos expelled (طرد الهكسوس)": [
+      "Ahmose",
+      "Invaders",
+      "Thebes"
+    ],
+    "Tut's tomb found (اكتشاف مقبرة توت)": [
+      "Howard Carter",
+      "Valley of Kings",
+      "Curse"
+    ],
+    "Rosetta Stone found (اكتشاف حجر رشيد)": [
+      "Napoleon",
+      "Hieroglyphs",
+      "Champollion"
+    ],
+    "Alexandria founded (تأسيس الإسكندرية)": [
+      "Alexander",
+      "Macedonian",
+      "Lighthouse"
+    ],
+    "Conquest of Egypt (فتح مصر)": [
+      "Amr ibn al-As",
+      "Islamic",
+      "Arabs"
+    ],
+    "Cairo founded (تأسيس القاهرة)": [
+      "Fatimids",
+      "Capital",
+      "Jawhar"
+    ],
+    "Battle of Mansoura (معركة المنصورة)": [
+      "Crusaders",
+      "Saint Louis",
+      "Capture"
+    ],
+    "Rise of the Mamluks (قيام المماليك)": [
+      "Slaves",
+      "Baybars",
+      "Sultanate"
+    ],
+    "Ottoman conquest (الفتح العثماني)": [
+      "Selim",
+      "1517",
+      "Turks"
+    ],
+    "French Campaign (الحملة الفرنسية)": [
+      "Napoleon",
+      "Bonaparte",
+      "1798"
+    ],
+    "Battle of the Pyramids (معركة الأهرام)": [
+      "Napoleon",
+      "Mamluks",
+      "French"
+    ],
+    "Citadel Massacre (مذبحة القلعة)": [
+      "Muhammad Ali",
+      "Mamluks",
+      "Killed"
+    ],
+    "Suez Canal opening (افتتاح قناة السويس)": [
+      "1869",
+      "Ismail",
+      "Aida"
+    ],
+    "Urabi Revolt (الثورة العرابية)": [
+      "Colonel",
+      "British",
+      "Occupation"
+    ],
+    "Bombing of Alexandria (ضرب الإسكندرية)": [
+      "British",
+      "1882",
+      "Navy"
+    ],
+    "Denshawai Incident (دنشواي)": [
+      "Pigeons",
+      "Villagers",
+      "British"
+    ],
+    "1919 Revolution (ثورة 1919)": [
+      "Saad Zaghloul",
+      "Wafd",
+      "Exile"
+    ],
+    "Banque Misr founded (تأسيس بنك مصر)": [
+      "Talaat Harb",
+      "Bank",
+      "Economy"
+    ],
+    "Cairo Fire (حريق القاهرة)": [
+      "1952",
+      "Burning",
+      "Black Saturday"
+    ],
+    "July 23 Revolution (ثورة 23 يوليو)": [
+      "Free Officers",
+      "Naguib",
+      "Nasser"
+    ],
+    "Suez Canal nationalized (تأميم قناة السويس)": [
+      "Nasser",
+      "1956",
+      "Speech"
+    ],
+    "Tripartite Aggression (العدوان الثلاثي)": [
+      "Britain",
+      "France",
+      "Israel"
+    ],
+    "Union with Syria (الوحدة مع سوريا)": [
+      "Nasser",
+      "1958",
+      "UAR"
+    ],
+    "Aswan High Dam (السد العالي)": [
+      "Nasser",
+      "Electricity",
+      "Lake Nasser"
+    ],
+    "Abu Simbel rescue (إنقاذ أبو سمبل)": [
+      "UNESCO",
+      "Moved",
+      "Ramses"
+    ],
+    "1967 Naksa (نكسة 1967)": [
+      "Israel",
+      "Defeat",
+      "Sinai"
+    ],
+    "War of Attrition (حرب الاستنزاف)": [
+      "Canal",
+      "Artillery",
+      "Nasser"
+    ],
+    "October 1973 War (حرب أكتوبر)": [
+      "Sadat",
+      "Crossing",
+      "Israel"
+    ],
+    "Bar-Lev Line crossing (عبور بارليف)": [
+      "Water cannon",
+      "Sand",
+      "Sinai"
+    ],
+    "Camp David Accords (كامب ديفيد)": [
+      "Sadat",
+      "Carter",
+      "Begin"
+    ],
+    "Sadat's assassination (اغتيال السادات)": [
+      "1981",
+      "Parade",
+      "Islambouli"
+    ],
+    "Return of Taba (استرداد طابا)": [
+      "Arbitration",
+      "Sinai",
+      "Resort"
+    ],
+    "January 25 Revolution (ثورة 25 يناير)": [
+      "Tahrir",
+      "Mubarak",
+      "2011"
+    ],
+    "June 30 (30 يونيو)": [
+      "2013",
+      "Morsi",
+      "Protests"
+    ],
+    "New Suez Canal (قناة السويس الجديدة)": [
+      "2015",
+      "Sisi",
+      "Expansion"
+    ],
+    "Royal Mummies Parade (موكب المومياوات)": [
+      "Pharaohs",
+      "Museum",
+      "Transfer"
+    ],
+    "Ever Given stuck (جنوح إيفر جيفن)": [
+      "Ship",
+      "Container",
+      "2021"
+    ],
+    "Grand Egyptian Museum (المتحف المصري الكبير)": [
+      "Giza",
+      "Tutankhamun",
+      "Opening"
+    ],
+    "Koshary": [
+      "Rice",
+      "Pasta",
+      "Lentils"
+    ],
+    "Ful medames": [
+      "Beans",
+      "Breakfast",
+      "Fava"
+    ],
+    "Ta'ameya": [
+      "Falafel",
+      "Fava",
+      "Breakfast"
+    ],
+    "Molokhia": [
+      "Green",
+      "Soup",
+      "Slimy"
+    ],
+    "Fattah": [
+      "Rice",
+      "Bread",
+      "Eid"
+    ],
+    "Mahshi": [
+      "Stuffed",
+      "Rice",
+      "Vegetables"
+    ],
+    "Warak enab": [
+      "Grape leaves",
+      "Stuffed",
+      "Rice"
+    ],
+    "Kofta": [
+      "Meat",
+      "Grilled",
+      "Minced"
+    ],
+    "Hawawshi": [
+      "Meat",
+      "Bread",
+      "Baked"
+    ],
+    "Sayadeya": [
+      "Fish",
+      "Rice",
+      "Alexandria"
+    ],
+    "Fiteer meshaltet": [
+      "Pastry",
+      "Layers",
+      "Sweet"
+    ],
+    "Feseekh": [
+      "Fish",
+      "Salty",
+      "Sham El-Nessim"
+    ],
+    "Sobia": [
+      "Coconut",
+      "Drink",
+      "Ramadan"
+    ],
+    "Shakshouka": [
+      "Eggs",
+      "Tomato",
+      "Pan"
+    ],
+    "Bamya": [
+      "Okra",
+      "Stew",
+      "Meat"
+    ],
+    "Ruzz bel laban": [
+      "Rice",
+      "Milk",
+      "Dessert"
+    ],
+    "Om Ali": [
+      "Dessert",
+      "Milk",
+      "Bread"
+    ],
+    "Basbousa": [
+      "Semolina",
+      "Sweet",
+      "Syrup"
+    ],
+    "Kunafa": [
+      "Cheese",
+      "Sweet",
+      "Syrup"
+    ],
+    "Qatayef": [
+      "Ramadan",
+      "Sweet",
+      "Stuffed"
+    ],
+    "Baklava": [
+      "Phyllo",
+      "Nuts",
+      "Honey"
+    ],
+    "Aish el-saraya": [
+      "Bread",
+      "Cream",
+      "Sweet"
+    ],
+    "Rozz mo'amar": [
+      "Rice",
+      "Creamy",
+      "Butter"
+    ],
+    "Lahma ras asfour": [
+      "Beef",
+      "Tomato",
+      "Sauce"
+    ],
+    "Kebda eskandarani": [
+      "Liver",
+      "Alexandria",
+      "Spicy"
+    ],
+    "Shawerma sandwich": [
+      "Meat",
+      "Wrap",
+      "Tahini"
+    ],
+    "Hamam mahshi": [
+      "Pigeon",
+      "Stuffed",
+      "Rice"
+    ],
+    "Roz bel sha'reya": [
+      "Rice",
+      "Vermicelli",
+      "Side"
+    ],
+    "Macarona bechamel": [
+      "Pasta",
+      "Baked",
+      "Cheese"
+    ],
+    "Bessara": [
+      "Fava",
+      "Green",
+      "Dip"
+    ],
+    "Tahini": [
+      "Sesame",
+      "Paste",
+      "Hummus"
+    ],
+    "Baba ghanoush": [
+      "Eggplant",
+      "Dip",
+      "Smoky"
+    ],
+    "Gebna rumi": [
+      "Cheese",
+      "Hard",
+      "Salty"
+    ],
+    "Mish": [
+      "Cheese",
+      "Fermented",
+      "Strong"
+    ],
+    "Salata baladi": [
+      "Tomato",
+      "Cucumber",
+      "Fresh"
+    ],
+    "Gambari": [
+      "Shrimp",
+      "Seafood",
+      "Grilled"
+    ],
+    "Sahlab": [
+      "Hot drink",
+      "Milk",
+      "Winter"
+    ],
+    "Termis": [
+      "Lupin",
+      "Snack",
+      "Beans"
+    ],
+    "Street sweet potato": [
+      "Cart",
+      "Winter",
+      "Roasted"
+    ],
+    "Piano": [
+      "Keys",
+      "Black and white",
+      "Pedals"
+    ],
+    "Guitar": [
+      "Strings",
+      "Rock",
+      "Acoustic"
+    ],
+    "Violin": [
+      "Bow",
+      "Strings",
+      "Orchestra"
+    ],
+    "Cello": [
+      "Bow",
+      "Strings",
+      "Large"
+    ],
+    "Harp": [
+      "Strings",
+      "Angel",
+      "Heaven"
+    ],
+    "Drums": [
+      "Sticks",
+      "Beat",
+      "Rhythm"
+    ],
+    "Trumpet": [
+      "Brass",
+      "Jazz",
+      "Blow"
+    ],
+    "Saxophone": [
+      "Jazz",
+      "Brass",
+      "Blow"
+    ],
+    "Clarinet": [
+      "Woodwind",
+      "Reed",
+      "Black"
+    ],
+    "Flute": [
+      "Woodwind",
+      "Silver",
+      "Blow"
+    ],
+    "Harmonica": [
+      "Mouth",
+      "Blues",
+      "Cowboy"
+    ],
+    "Accordion": [
+      "Squeeze",
+      "Folk",
+      "Buttons"
+    ],
+    "Ukulele": [
+      "Hawaii",
+      "Small",
+      "Strings"
+    ],
+    "Bagpipes": [
+      "Scotland",
+      "Kilt",
+      "Blow"
+    ],
+    "Xylophone": [
+      "Mallets",
+      "Colors",
+      "Bars"
+    ],
+    "Tambourine": [
+      "Jingle",
+      "Shake",
+      "Round"
+    ],
+    "Maracas": [
+      "Shake",
+      "Latin",
+      "Rattle"
+    ],
+    "Bongos": [
+      "Hands",
+      "Drum",
+      "Latin"
+    ],
+    "Cymbals": [
+      "Crash",
+      "Drum",
+      "Brass"
+    ],
+    "Kazoo": [
+      "Hum",
+      "Buzz",
+      "Toy"
+    ],
+    "Qanun": [
+      "Arabic",
+      "Strings",
+      "Plucked"
+    ],
+    "Nay": [
+      "Arabic",
+      "Reed",
+      "Sufi"
+    ],
+    "Darbuka": [
+      "Arabic",
+      "Drum",
+      "Belly dance"
+    ],
+    "Hammer": [
+      "Nail",
+      "Hit",
+      "Wood"
+    ],
+    "Screwdriver": [
+      "Turn",
+      "Phillips",
+      "Flathead"
+    ],
+    "Pliers": [
+      "Grip",
+      "Wire",
+      "Pinch"
+    ],
+    "Wrench": [
+      "Nut",
+      "Bolt",
+      "Spanner"
+    ],
+    "Drill": [
+      "Hole",
+      "Power",
+      "Bit"
+    ],
+    "Handsaw": [
+      "Cut",
+      "Wood",
+      "Teeth"
+    ],
+    "Tape measure": [
+      "Length",
+      "Inches",
+      "Ruler"
+    ],
+    "Scissors": [
+      "Cut",
+      "Paper",
+      "Blades"
+    ],
+    "Ruler": [
+      "Measure",
+      "Inches",
+      "Straight"
+    ],
+    "Shovel": [
+      "Dig",
+      "Garden",
+      "Spade"
+    ],
+    "Ladder": [
+      "Climb",
+      "Steps",
+      "Rungs"
+    ],
+    "Axe": [
+      "Chop",
+      "Wood",
+      "Lumberjack"
+    ],
+    "File": [
+      "Folder",
+      "Computer",
+      "Metal"
+    ],
+    "Clamp": [
+      "Grip",
+      "Hold",
+      "Tight"
+    ],
+    "Crowbar": [
+      "Lever",
+      "Pry",
+      "Open"
+    ],
+    "Plunger": [
+      "Toilet",
+      "Rubber",
+      "Sink"
+    ],
+    "Soldering iron": [
+      "Electronics",
+      "Hot",
+      "Metal"
+    ],
+    "Multimeter": [
+      "Voltage",
+      "Electricity",
+      "Measure"
+    ],
+    "Thermometer": [
+      "Temperature",
+      "Fever",
+      "Degrees"
+    ],
+    "Spatula": [
+      "Kitchen",
+      "Flip",
+      "Cook"
+    ],
+    "Whisk": [
+      "Eggs",
+      "Beat",
+      "Kitchen"
+    ],
+    "Peeler": [
+      "Potato",
+      "Skin",
+      "Kitchen"
+    ],
+    "Can opener": [
+      "Tin",
+      "Kitchen",
+      "Lid"
+    ],
+    "Watering can": [
+      "Plants",
+      "Garden",
+      "Flowers"
+    ],
+    "Mercury": [
+      "Planet",
+      "Closest",
+      "Smallest"
+    ],
+    "Venus": [
+      "Planet",
+      "Goddess",
+      "Love"
+    ],
+    "Earth": [
+      "Planet",
+      "Home",
+      "World"
+    ],
+    "Mars": [
+      "Planet",
+      "Red",
+      "Rover"
+    ],
+    "Jupiter": [
+      "Planet",
+      "Biggest",
+      "Giant"
+    ],
+    "Saturn": [
+      "Planet",
+      "Rings",
+      "Giant"
+    ],
+    "Uranus": [
+      "Planet",
+      "Seventh",
+      "Tilted"
+    ],
+    "Neptune": [
+      "Planet",
+      "Blue",
+      "Trident"
+    ],
+    "Pluto": [
+      "Dwarf",
+      "Disney",
+      "Planet"
+    ],
+    "Asteroid belt": [
+      "Rocks",
+      "Between",
+      "Dinosaurs"
+    ],
+    "Meteor": [
+      "Rock",
+      "Burn",
+      "Sky"
+    ],
+    "Halley's Comet": [
+      "Tail",
+      "Returns",
+      "Orbit"
+    ],
+    "Great Red Spot": [
+      "Jupiter",
+      "Storm",
+      "Giant"
+    ],
+    "Milky Way": [
+      "Galaxy",
+      "Home",
+      "Stars"
+    ],
+    "Andromeda": [
+      "Galaxy",
+      "Neighbor",
+      "Princess"
+    ],
+    "Galaxy": [
+      "Stars",
+      "Milky Way",
+      "Spiral"
+    ],
+    "North Star": [
+      "Polaris",
+      "Guide",
+      "Navigate"
+    ],
+    "Sirius": [
+      "Brightest",
+      "Dog Star",
+      "Canis"
+    ],
+    "Nebula": [
+      "Cloud",
+      "Gas",
+      "Dust"
+    ],
+    "Supernova": [
+      "Explosion",
+      "Star",
+      "Dying"
+    ],
+    "White dwarf": [
+      "Star",
+      "Dead",
+      "Small"
+    ],
+    "Red giant": [
+      "Star",
+      "Dying",
+      "Huge"
+    ],
+    "Black hole": [
+      "Gravity",
+      "Light",
+      "Escape"
+    ],
+    "Dark matter": [
+      "Invisible",
+      "Galaxies",
+      "Mass"
+    ],
+    "Dark energy": [
+      "Expansion",
+      "Universe",
+      "Invisible"
+    ],
+    "Wormhole": [
+      "Travel",
+      "Tunnel",
+      "Shortcut"
+    ],
+    "Event horizon": [
+      "Black hole",
+      "Gravity",
+      "Boundary"
+    ],
+    "Solar eclipse": [
+      "Moon",
+      "Shadow",
+      "Total"
+    ],
+    "Lunar eclipse": [
+      "Earth",
+      "Shadow",
+      "Red"
+    ],
+    "Aurora": [
+      "Northern Lights",
+      "Colors",
+      "Sky"
+    ],
+    "Solar flare": [
+      "Burst",
+      "Radiation",
+      "Storm"
+    ],
+    "Solar wind": [
+      "Particles",
+      "Charged",
+      "Stream"
+    ],
+    "Equinox": [
+      "Day",
+      "Night",
+      "Equal"
+    ],
+    "Light-year": [
+      "Distance",
+      "Speed",
+      "Measure"
+    ],
+    "Big Bang": [
+      "Beginning",
+      "Explosion",
+      "Origin"
+    ],
+    "Redshift": [
+      "Doppler",
+      "Wavelength",
+      "Expansion"
+    ],
+    "Apollo 11": [
+      "Moon",
+      "Armstrong",
+      "NASA"
+    ],
+    "Hubble Telescope": [
+      "Orbit",
+      "Photos",
+      "NASA"
+    ],
+    "James Webb Telescope": [
+      "Infrared",
+      "Gold",
+      "Mirror"
+    ],
+    "Space Station": [
+      "ISS",
+      "Orbit",
+      "Astronauts"
+    ],
+    "NASA": [
+      "America",
+      "Space",
+      "Agency"
+    ],
+    "Space Shuttle": [
+      "Launch",
+      "Reusable",
+      "Challenger"
+    ],
+    "Rocket": [
+      "Launch",
+      "Fuel",
+      "Fire"
+    ],
+    "Satellite": [
+      "Orbit",
+      "Signal",
+      "Dish"
+    ],
+    "Astronaut": [
+      "Space",
+      "Suit",
+      "NASA"
+    ],
+    "Spacesuit": [
+      "Astronaut",
+      "Helmet",
+      "Oxygen"
+    ],
+    "Spacewalk": [
+      "Outside",
+      "Astronaut",
+      "Float"
+    ],
+    "Neil Armstrong": [
+      "Moon",
+      "First",
+      "Apollo"
+    ],
+    "Moon landing": [
+      "Armstrong",
+      "Apollo",
+      "1969"
+    ],
+    "Space race": [
+      "Russia",
+      "America",
+      "Cold War"
+    ],
+    "Universe": [
+      "Everything",
+      "Cosmos",
+      "Big Bang"
+    ],
+    "Solar system": [
+      "Planets",
+      "Sun",
+      "Orbit"
+    ],
+    "Cosmic dust": [
+      "Particles",
+      "Grains",
+      "Stars"
+    ],
+    "Shooting star": [
+      "Wish",
+      "Meteor",
+      "Night"
+    ],
+    "Crescent moon": [
+      "Curved",
+      "Thin",
+      "Ramadan"
+    ],
+    "Full moon": [
+      "Round",
+      "Night",
+      "Werewolf"
+    ],
+    "New moon": [
+      "Dark",
+      "Invisible",
+      "Phase"
+    ],
+    "Lunar phases": [
+      "Cycle",
+      "Full",
+      "Waning"
     ]
   }
 }
