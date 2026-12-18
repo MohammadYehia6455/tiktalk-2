@@ -1,4 +1,4 @@
-Piano => Keys | Black and white | Pedals
+Piano => Keys | Pedals | Grand
 Guitar => Strings | Rock | Acoustic
 Violin => Bow | Strings | Orchestra
 Cello => Bow | Strings | Large

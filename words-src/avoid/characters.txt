@@ -35,6 +35,6 @@ Buzz Lightyear => Toy Story | Space Ranger | Infinity
 Scooby-Doo => Dog | Mystery | Shaggy
 Garfield => Lasagna | Cat | Orange
 Popeye => Spinach | Sailor | Olive
-Captain Jack Sparrow => Pirate | Johnny Depp | Rum
+Captain Jack Sparrow => Johnny Depp | Rum | Compass
 Hello Kitty => Sanrio | Bow | Cat
 Little Red Riding Hood => Wolf | Grandma | Basket

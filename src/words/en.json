@@ -1711,138 +1711,138 @@
     ],
     "Leonardo DiCaprio": [
       "Titanic",
-      "Actor",
-      "Jack"
+      "Jack",
+      "Kate Winslet"
     ],
     "Tom Hanks": [
-      "Actor",
       "Forrest Gump",
-      "Woody"
+      "Woody",
+      "Cast Away"
     ],
     "Tom Cruise": [
-      "Actor",
       "Mission Impossible",
-      "Top Gun"
+      "Top Gun",
+      "Ethan Hunt"
     ],
     "Morgan Freeman": [
-      "Actor",
-      "Voice",
-      "Shawshank"
+      "Shawshank",
+      "God",
+      "Narrator"
     ],
     "Jim Carrey": [
-      "Actor",
-      "Comedian",
-      "Mask"
+      "Mask",
+      "Ace Ventura",
+      "Grinch"
     ],
     "Dwayne Johnson": [
       "Rock",
-      "Wrestler",
-      "WWE"
+      "WWE",
+      "Jumanji"
     ],
     "Brad Pitt": [
-      "Actor",
       "Angelina",
-      "Fight Club"
+      "Fight Club",
+      "Troy"
     ],
     "Arnold Schwarzenegger": [
       "Terminator",
       "Governor",
-      "Bodybuilder"
+      "Austria"
     ],
     "Jennifer Aniston": [
       "Friends",
       "Rachel",
-      "Actress"
+      "Brad Pitt"
     ],
     "Angelina Jolie": [
       "Brad Pitt",
-      "Actress",
-      "Tomb Raider"
+      "Tomb Raider",
+      "Maleficent"
     ],
     "Emma Watson": [
       "Harry Potter",
       "Hermione",
-      "Actress"
+      "Hogwarts"
     ],
     "Oprah Winfrey": [
       "Talk Show",
-      "TV",
-      "Host"
+      "Host",
+      "Book Club"
     ],
     "Will Smith": [
       "Slap",
       "Fresh Prince",
-      "Rapper"
+      "Men in Black"
     ],
     "Johnny Depp": [
       "Pirates",
       "Jack Sparrow",
-      "Actor"
+      "Caribbean"
     ],
     "Keanu Reeves": [
       "Matrix",
       "John Wick",
-      "Neo"
+      "Speed"
     ],
     "Scarlett Johansson": [
       "Black Widow",
-      "Actress",
-      "Avengers"
+      "Avengers",
+      "Marvel"
     ],
     "Julia Roberts": [
       "Pretty Woman",
-      "Actress",
+      "Erin Brockovich",
       "Smile"
     ],
     "Nicole Kidman": [
-      "Actress",
-      "Australian",
-      "Moulin Rouge"
+      "Moulin Rouge",
+      "Tom Cruise",
+      "Big Little Lies"
     ],
     "Jackie Chan": [
-      "Kung Fu",
       "Rush Hour",
-      "Martial Arts"
+      "Kung Fu",
+      "Stunts"
     ],
     "Charlie Chaplin": [
+      "Tramp",
       "Silent",
-      "Mustache",
-      "Tramp"
+      "The Kid"
     ],
     "Marilyn Monroe": [
       "Blonde",
-      "Actress",
-      "Dress"
+      "Dress",
+      "Kennedy"
     ],
     "Kim Kardashian": [
       "Reality",
       "Kanye",
-      "Instagram"
+      "Keeping Up"
     ],
     "Elon Musk": [
       "Tesla",
       "SpaceX",
-      "Twitter"
+      "Cybertruck"
     ],
     "Bill Gates": [
       "Microsoft",
       "Windows",
-      "Billionaire"
+      "Xbox"
     ],
     "Steve Jobs": [
       "Apple",
       "iPhone",
-      "Founder"
+      "Mac"
     ],
     "Gordon Ramsay": [
-      "Chef",
-      "Cook",
-      "Angry"
+      "Hell's Kitchen",
+      "MasterChef",
+      "Swearing"
     ],
     "Robin Williams": [
       "Doubtfire",
       "Genie",
-      "Comedian"
+      "Jumanji"
     ],
     "Denzel Washington": [
       "Training Day",
@@ -1851,448 +1851,448 @@
     ],
     "Hugh Jackman": [
       "Wolverine",
-      "Australian",
-      "Actor"
+      "X-Men",
+      "Logan"
     ],
     "Zendaya": [
       "Euphoria",
       "Spider-Man",
-      "Singer"
+      "MJ"
     ],
     "Ryan Reynolds": [
       "Deadpool",
-      "Actor",
-      "Canadian"
+      "Blake Lively",
+      "Marvel"
     ],
     "Mark Zuckerberg": [
       "Facebook",
       "Meta",
-      "Founder"
+      "Instagram"
     ],
     "Albert Einstein": [
       "Relativity",
-      "Physicist",
-      "Genius"
+      "E=mc2",
+      "Nobel"
     ],
     "Isaac Newton": [
       "Gravity",
       "Apple",
-      "Physics"
+      "Motion"
     ],
     "Galileo Galilei": [
       "Telescope",
-      "Italian",
-      "Astronomer"
+      "Pisa",
+      "Inquisition"
     ],
     "Erwin Schrödinger": [
       "Cat",
       "Quantum",
-      "Physicist"
+      "Box"
     ],
     "Stephen Hawking": [
       "Wheelchair",
-      "Physicist",
-      "Black holes"
+      "Black holes",
+      "Brief History"
     ],
     "James Clerk Maxwell": [
       "Electromagnetism",
       "Equations",
-      "Scottish"
+      "Light"
     ],
     "Michael Faraday": [
-      "Electricity",
+      "Induction",
       "Magnet",
-      "Induction"
+      "Generator"
     ],
     "Nikola Tesla": [
-      "Electricity",
       "Edison",
-      "Coil"
+      "Coil",
+      "Elon"
     ],
     "Marie Curie": [
       "Radioactivity",
       "Radium",
-      "Nobel"
+      "Polonium"
     ],
     "Edwin Hubble": [
       "Telescope",
       "Galaxies",
-      "Space"
+      "Expansion"
     ],
     "Carl Sagan": [
       "Cosmos",
-      "Astronomer",
-      "Pale Blue Dot"
+      "Pale Blue Dot",
+      "Contact"
     ],
     "Alessandro Volta": [
       "Battery",
       "Volt",
-      "Italian"
+      "Cell"
     ],
     "André-Marie Ampère": [
       "Amp",
-      "French",
-      "Current"
+      "Current",
+      "Unit"
     ],
     "Georg Ohm": [
       "Resistance",
       "Law",
-      "German"
+      "Omega"
     ],
     "James Joule": [
       "Energy",
       "Heat",
-      "Unit"
+      "Thermodynamics"
     ],
     "Lord Kelvin": [
       "Temperature",
       "Absolute zero",
-      "Scottish"
+      "Scale"
     ],
     "Heinrich Hertz": [
       "Frequency",
       "Radio",
-      "Waves"
+      "Unit"
     ],
     "Robert Boyle": [
       "Gas",
-      "Chemist",
-      "Law"
+      "Pressure",
+      "Volume"
     ],
     "Alfred Nobel": [
       "Prize",
       "Dynamite",
-      "Swedish"
+      "Peace"
     ],
     "Fritz Haber": [
       "Ammonia",
-      "Chemist",
-      "German"
+      "Fertilizer",
+      "Nitrogen"
     ],
     "Charles Darwin": [
       "Evolution",
       "Finches",
-      "Species"
+      "Beagle"
     ],
     "Alexander Fleming": [
       "Penicillin",
       "Antibiotic",
-      "Mold"
+      "Petri"
     ],
     "Edward Jenner": [
       "Vaccine",
       "Smallpox",
-      "Cow"
+      "Cowpox"
     ],
     "Robert Koch": [
-      "Bacteria",
       "Tuberculosis",
-      "Germs"
+      "Anthrax",
+      "Postulates"
     ],
     "William Harvey": [
+      "Circulation",
       "Blood",
-      "Heart",
-      "Circulation"
+      "Pump"
     ],
     "Archimedes": [
       "Eureka",
       "Bath",
-      "Greek"
+      "Syracuse"
     ],
     "Pythagoras": [
       "Triangle",
       "Theorem",
-      "Greek"
+      "Right angle"
     ],
     "Thomas Edison": [
       "Bulb",
-      "Inventor",
-      "Phonograph"
+      "Phonograph",
+      "Tesla"
     ],
     "Alexander Graham Bell": [
       "Telephone",
       "Phone",
-      "Call"
+      "Watson"
     ],
     "The Wright Brothers": [
       "Airplane",
-      "Flight",
-      "Kitty Hawk"
+      "Kitty Hawk",
+      "Orville"
     ],
     "James Watt": [
       "Steam",
       "Engine",
-      "Scottish"
+      "Industrial"
     ],
     "Leonardo da Vinci": [
       "Mona Lisa",
-      "Painter",
-      "Italian"
+      "Last Supper",
+      "Vitruvian Man"
     ],
     "Ibn Rushd (ابن رشد)": [
       "Averroes",
-      "Philosopher",
-      "Andalusia"
+      "Cordoba",
+      "Aristotle"
     ],
     "Al-Razi (الرازي)": [
-      "Doctor",
-      "Medicine",
-      "Persian"
+      "Rhazes",
+      "Smallpox",
+      "Measles"
     ],
     "Al-Zahrawi (الزهراوي)": [
-      "Surgeon",
-      "Surgery",
-      "Andalusia"
+      "Albucasis",
+      "Instruments",
+      "Cordoba"
     ],
     "Jabir ibn Hayyan (جابر بن حيان)": [
-      "Chemistry",
+      "Geber",
       "Alchemy",
-      "Father"
+      "Acids"
     ],
     "Ibn al-Nafis (ابن النفيس)": [
       "Lungs",
-      "Blood",
-      "Doctor"
+      "Pulmonary",
+      "Circulation"
     ],
     "Al-Biruni (البيروني)": [
       "India",
-      "Astronomer",
-      "Scholar"
+      "Radius",
+      "Ghazni"
     ],
     "Al-Kindi (الكندي)": [
-      "Philosopher",
       "Cryptography",
-      "Baghdad"
+      "Codes",
+      "Frequency"
     ],
     "Al-Farabi (الفارابي)": [
-      "Philosopher",
+      "Second Teacher",
       "Logic",
-      "Music"
+      "Aristotle"
     ],
     "Al-Idrisi (الإدريسي)": [
       "Map",
-      "Geographer",
-      "Sicily"
+      "Sicily",
+      "Roger"
     ],
     "Ibn Khaldun (ابن خلدون)": [
       "Muqaddimah",
-      "History",
-      "Sociology"
+      "Sociology",
+      "Asabiyyah"
     ],
     "Al-Jazari (الجزري)": [
       "Robot",
-      "Engineer",
-      "Machines"
+      "Automata",
+      "Crankshaft"
     ],
     "Al-Battani (البتاني)": [
-      "Astronomer",
-      "Stars",
-      "Year"
+      "Albatenius",
+      "Year",
+      "Trigonometry"
     ],
     "Al-Tusi (الطوسي)": [
-      "Astronomer",
       "Maragha",
-      "Persian"
+      "Observatory",
+      "Mongols"
     ],
     "Ibn Firnas (ابن فرناس)": [
       "Flight",
       "Wings",
-      "Andalusia"
+      "Glider"
     ],
     "Maryam al-Astrulabi (مريم الأسطرلابي)": [
       "Astrolabe",
-      "Engineer",
-      "Aleppo"
+      "Aleppo",
+      "Instruments"
     ],
     "Ahmed Zewail (أحمد زويل)": [
       "Nobel",
-      "Chemist",
-      "Egyptian"
+      "Femtochemistry",
+      "Caltech"
     ],
     "Magdi Yacoub (مجدي يعقوب)": [
       "Heart",
-      "Surgeon",
-      "Transplant"
+      "Transplant",
+      "Harefield"
     ],
     "Farouk El-Baz (فاروق الباز)": [
       "NASA",
-      "Moon",
-      "Geologist"
+      "Apollo",
+      "Lunar"
     ],
     "Ali Mosharafa (علي مشرفة)": [
       "Relativity",
-      "Physicist",
-      "Einstein"
+      "Einstein",
+      "Atom"
     ],
     "Sameera Moussa (سميرة موسى)": [
       "Atomic",
       "Nuclear",
-      "Physicist"
+      "Assassinated"
     ],
     "Lady Gaga": [
-      "Pop",
-      "Singer",
-      "Bad Romance"
+      "Bad Romance",
+      "Poker Face",
+      "Meat Dress"
     ],
     "Justin Bieber": [
       "Baby",
-      "Canadian",
-      "Pop"
+      "Belieber",
+      "Hailey"
     ],
     "Rihanna": [
       "Barbados",
       "Umbrella",
-      "Singer"
+      "Fenty"
     ],
     "Adele": [
       "Hello",
-      "British",
-      "Singer"
+      "Rolling in the Deep",
+      "Skyfall"
     ],
     "Ed Sheeran": [
-      "Guitar",
       "Shape of You",
-      "Ginger"
+      "Perfect",
+      "Photograph"
     ],
     "Michael Jackson": [
       "Thriller",
       "Moonwalk",
-      "King of Pop"
+      "Billie Jean"
     ],
     "Elton John": [
-      "Piano",
-      "Glasses",
-      "Rocket Man"
+      "Rocket Man",
+      "Candle in the Wind",
+      "Your Song"
     ],
     "Freddie Mercury": [
       "Queen",
       "Bohemian Rhapsody",
-      "Mustache"
+      "Champions"
     ],
     "The Beatles": [
       "Liverpool",
       "John Lennon",
-      "Band"
+      "Abbey Road"
     ],
     "Madonna": [
       "Material Girl",
       "Queen of Pop",
-      "Singer"
+      "Like a Virgin"
     ],
     "Taylor Swift": [
       "Eras",
-      "Country",
-      "Singer"
+      "Swifties",
+      "Shake It Off"
     ],
     "Elvis Presley": [
       "King",
-      "Rock",
-      "Hips"
+      "Graceland",
+      "Hound Dog"
     ],
     "Beyonce": [
       "Queen Bey",
       "Jay-Z",
-      "Destiny's Child"
+      "Single Ladies"
     ],
     "Bruno Mars": [
-      "Hawaii",
       "Uptown Funk",
-      "Singer"
+      "Grenade",
+      "Hawaii"
     ],
     "Shakira": [
-      "Colombia",
+      "Waka Waka",
       "Hips",
-      "Waka Waka"
+      "Pique"
     ],
     "Eminem": [
-      "Rapper",
       "Slim Shady",
-      "Detroit"
+      "Marshall",
+      "8 Mile"
     ],
     "Drake": [
-      "Rapper",
-      "Canadian",
-      "Toronto"
+      "Hotline Bling",
+      "OVO",
+      "God's Plan"
     ],
     "Billie Eilish": [
-      "Green",
-      "Whisper",
-      "Bad Guy"
+      "Bad Guy",
+      "Finneas",
+      "Ocean Eyes"
     ],
     "Coldplay": [
       "Chris Martin",
       "Yellow",
-      "Band"
+      "Fix You"
     ],
     "Queen": [
       "Freddie",
       "Bohemian Rhapsody",
-      "Band"
+      "Brian May"
     ],
     "ABBA": [
       "Sweden",
       "Dancing Queen",
-      "Band"
+      "Waterloo"
     ],
     "BTS": [
-      "Korean",
       "K-pop",
-      "Boy band"
+      "Army",
+      "Dynamite"
     ],
     "Bob Marley": [
       "Jamaica",
       "Reggae",
-      "Rastafari"
+      "One Love"
     ],
     "Whitney Houston": [
       "Bodyguard",
-      "Voice",
-      "Singer"
+      "Bobby Brown",
+      "Diva"
     ],
     "Celine Dion": [
       "Titanic",
-      "Canadian",
-      "Heart"
+      "My Heart Will Go On",
+      "Vegas"
     ],
     "Britney Spears": [
       "Baby One More Time",
-      "Pop",
-      "Princess"
+      "Princess",
+      "Oops"
     ],
     "Katy Perry": [
       "Firework",
-      "Pop",
-      "Singer"
+      "Roar",
+      "Dark Horse"
     ],
     "Ariana Grande": [
       "Ponytail",
-      "Pop",
-      "Singer"
+      "Thank U Next",
+      "Wicked"
     ],
     "Mozart": [
-      "Composer",
-      "Austria",
-      "Symphony"
+      "Amadeus",
+      "Salzburg",
+      "Prodigy"
     ],
     "Beethoven": [
       "Deaf",
-      "Composer",
-      "Symphony"
+      "Ninth",
+      "Moonlight"
     ],
     "The Rolling Stones": [
       "Mick Jagger",
-      "Rock",
-      "Band"
+      "Satisfaction",
+      "Keith Richards"
     ],
     "Frank Sinatra": [
-      "Crooner",
       "My Way",
-      "Italian-American"
+      "Rat Pack",
+      "Ol' Blue Eyes"
     ],
     "Dua Lipa": [
       "Levitating",
-      "Pop",
-      "Albanian"
+      "New Rules",
+      "Future Nostalgia"
     ],
     "Forrest Gump": [
       "Tom Hanks",
@@ -3860,9 +3860,9 @@
       "Olive"
     ],
     "Captain Jack Sparrow": [
-      "Pirate",
       "Johnny Depp",
-      "Rum"
+      "Rum",
+      "Compass"
     ],
     "Hello Kitty": [
       "Sanrio",
@@ -5780,199 +5780,199 @@
       "Bike"
     ],
     "Cristiano Ronaldo": [
-      "Football",
       "Portugal",
-      "Siuu"
+      "Siuu",
+      "CR7"
     ],
     "Serena Williams": [
-      "Tennis",
       "Venus",
-      "Grand Slam"
-    ],
-    "Michael Jordan": [
-      "Basketball",
-      "Bulls",
-      "Air"
-    ],
-    "Tiger Woods": [
-      "Golf",
-      "Masters",
-      "Club"
-    ],
-    "Roger Federer": [
-      "Tennis",
-      "Swiss",
+      "Grand Slam",
       "Wimbledon"
     ],
+    "Michael Jordan": [
+      "Bulls",
+      "Air",
+      "Space Jam"
+    ],
+    "Tiger Woods": [
+      "Masters",
+      "Green jacket",
+      "Caddie"
+    ],
+    "Roger Federer": [
+      "Swiss",
+      "Wimbledon",
+      "Nadal"
+    ],
     "Muhammad Ali": [
-      "Boxing",
       "Greatest",
-      "Butterfly"
+      "Butterfly",
+      "Cassius Clay"
     ],
     "David Beckham": [
-      "Football",
       "England",
-      "Victoria"
+      "Victoria",
+      "Posh"
     ],
     "Lionel Messi": [
-      "Football",
       "Argentina",
-      "Barcelona"
+      "Barcelona",
+      "Ronaldo"
     ],
     "LeBron James": [
-      "Basketball",
       "Lakers",
-      "King"
+      "King",
+      "Cavaliers"
     ],
     "Usain Bolt": [
-      "Sprinter",
       "Jamaica",
-      "Lightning"
+      "Lightning",
+      "9.58"
     ],
     "Mohamed Salah": [
       "Liverpool",
-      "Egyptian",
-      "Football"
+      "Pharaoh",
+      "Mo"
     ],
     "Neymar": [
       "Brazil",
-      "Football",
-      "PSG"
+      "PSG",
+      "Barcelona"
     ],
     "Kylian Mbappe": [
       "France",
-      "Football",
-      "PSG"
+      "PSG",
+      "Real Madrid"
     ],
     "Zinedine Zidane": [
       "France",
       "Headbutt",
-      "Football"
+      "Real Madrid"
     ],
     "Pele": [
       "Brazil",
-      "Football",
-      "King"
+      "King",
+      "Santos"
     ],
     "Diego Maradona": [
       "Argentina",
       "Hand of God",
-      "Football"
+      "Napoli"
     ],
     "Ronaldinho": [
       "Brazil",
-      "Football",
-      "Barcelona"
+      "Barcelona",
+      "Smile"
     ],
     "Rafael Nadal": [
-      "Tennis",
       "Clay",
-      "Spain"
+      "Spain",
+      "Roland Garros"
     ],
     "Novak Djokovic": [
-      "Tennis",
       "Serbia",
-      "Grand Slam"
+      "Grand Slam",
+      "Australian Open"
     ],
     "Michael Phelps": [
-      "Swimming",
       "Olympics",
-      "Gold"
+      "Gold",
+      "23"
     ],
     "Lewis Hamilton": [
-      "Formula 1",
       "Mercedes",
-      "British"
+      "Ferrari",
+      "44"
     ],
     "Michael Schumacher": [
-      "Formula 1",
       "Ferrari",
-      "German"
+      "German",
+      "Seven titles"
     ],
     "Mike Tyson": [
-      "Boxing",
       "Ear",
-      "Heavyweight"
+      "Iron Mike",
+      "Holyfield"
     ],
     "Kobe Bryant": [
-      "Basketball",
       "Lakers",
-      "Black Mamba"
+      "Black Mamba",
+      "81 points"
     ],
     "Shaquille O'Neal": [
-      "Basketball",
       "Lakers",
-      "Big"
+      "Shaq",
+      "Diesel"
     ],
     "Stephen Curry": [
-      "Basketball",
       "Warriors",
-      "Three-pointer"
+      "Three-pointer",
+      "Splash Brothers"
     ],
     "Tom Brady": [
-      "NFL",
       "Patriots",
-      "Quarterback"
+      "Quarterback",
+      "Gisele"
     ],
     "Simone Biles": [
-      "Gymnastics",
       "Olympics",
-      "Flip"
+      "Flip",
+      "Vault"
     ],
     "Conor McGregor": [
       "UFC",
-      "Irish",
-      "Fighter"
+      "Notorious",
+      "Mayweather"
     ],
     "Wayne Rooney": [
       "Manchester United",
       "England",
-      "Football"
+      "Everton"
     ],
     "Zlatan Ibrahimovic": [
       "Sweden",
-      "Football",
-      "Striker"
+      "Striker",
+      "PSG"
     ],
     "Karim Benzema": [
       "Real Madrid",
       "France",
-      "Football"
+      "Ballon d'Or"
     ],
     "Erling Haaland": [
       "Norway",
       "Manchester City",
-      "Football"
+      "Dortmund"
     ],
     "Virat Kohli": [
-      "Cricket",
       "India",
-      "Batsman"
+      "RCB",
+      "Anushka"
     ],
     "Sachin Tendulkar": [
-      "Cricket",
       "India",
-      "Master Blaster"
+      "Master Blaster",
+      "Century"
     ],
     "Khabib Nurmagomedov": [
       "UFC",
-      "Russian",
-      "Eagle"
+      "Eagle",
+      "Undefeated"
     ],
     "Valentino Rossi": [
-      "MotoGP",
       "Italy",
-      "46"
+      "46",
+      "Doctor"
     ],
     "Ayrton Senna": [
-      "Formula 1",
       "Brazil",
-      "McLaren"
+      "McLaren",
+      "Prost"
     ],
     "Wayne Gretzky": [
-      "Hockey",
       "Canada",
-      "Great One"
+      "Great One",
+      "Oilers"
     ],
     "Lego": [
       "Bricks",
@@ -6485,429 +6485,429 @@
       "Sleepover"
     ],
     "Umm Kulthum": [
-      "Egyptian",
+      "Thursday",
       "Diva",
-      "Thursday"
+      "Star of the East"
     ],
     "Abdel Halim Hafez": [
-      "Egyptian",
+      "Nightingale",
       "Romantic",
-      "Nightingale"
+      "Films"
     ],
     "Fairuz": [
-      "Lebanese",
       "Rahbani",
-      "Morning"
+      "Morning",
+      "Legend"
     ],
     "Mohamed Abdel Wahab": [
-      "Egyptian",
       "Composer",
-      "Oud"
+      "Generations",
+      "Anthem"
     ],
     "Farid al-Atrash": [
-      "Syrian",
       "Oud",
-      "Prince"
+      "Prince",
+      "Asmahan"
     ],
     "Asmahan": [
-      "Syrian",
       "Princess",
-      "Crash"
+      "Crash",
+      "Farid"
     ],
     "Warda": [
-      "Algerian",
       "Rose",
-      "Diva"
+      "Diva",
+      "Algeria"
     ],
     "Sabah": [
-      "Lebanese",
-      "Actress",
-      "Diva"
+      "Chahroura",
+      "Diva",
+      "Weddings"
     ],
     "Nagat El Saghira": [
-      "Egyptian",
-      "Singer",
-      "Little"
+      "Little",
+      "Diva",
+      "Songs"
     ],
     "Amr Diab": [
-      "Egyptian",
       "Nour el Ain",
-      "Pop"
+      "Habibi",
+      "Mediterranean"
     ],
     "Mohamed Mounir": [
-      "Egyptian",
       "Nubian",
-      "King"
+      "King",
+      "Aswan"
     ],
     "Hakim": [
-      "Egyptian",
-      "Pop",
-      "Shaabi"
+      "Shaabi",
+      "Hits",
+      "Nineties"
     ],
     "Tamer Hosny": [
-      "Egyptian",
-      "Pop",
-      "Actor"
+      "Actor",
+      "Heartthrob",
+      "Films"
     ],
     "Sherine Abdel Wahab": [
-      "Egyptian",
+      "Arab Idol",
       "Pop",
-      "Female"
+      "Judge"
     ],
     "Angham": [
-      "Egyptian",
-      "Female",
-      "Voice"
-    ],
-    "Elissa": [
-      "Lebanese",
-      "Female",
-      "Pop"
-    ],
-    "Nancy Ajram": [
-      "Lebanese",
-      "Pop",
-      "Kids"
-    ],
-    "Haifa Wehbe": [
-      "Lebanese",
-      "Actress",
-      "Pop"
-    ],
-    "Najwa Karam": [
-      "Lebanese",
-      "Female",
-      "Mawwal"
-    ],
-    "Wael Kfoury": [
-      "Lebanese",
-      "Male",
-      "Romantic"
-    ],
-    "Kadim Al Sahir": [
-      "Iraqi",
-      "Czar",
-      "Romantic"
-    ],
-    "Majida El Roumi": [
-      "Lebanese",
-      "Female",
-      "Opera"
-    ],
-    "Assala Nasri": [
-      "Syrian",
-      "Female",
-      "Voice"
-    ],
-    "Hussain Al Jasmi": [
-      "Emirati",
-      "Male",
-      "Khaleeji"
-    ],
-    "Mohammed Assaf": [
-      "Palestinian",
-      "Arab Idol",
-      "Winner"
-    ],
-    "Ahlam": [
-      "Emirati",
-      "Female",
-      "Khaleeji"
-    ],
-    "Rashed Al Majed": [
-      "Saudi",
-      "Male",
-      "Khaleeji"
-    ],
-    "Mohamed Abdu": [
-      "Saudi",
-      "Khaleeji",
-      "Male"
-    ],
-    "Latifa": [
-      "Tunisian",
-      "Female",
-      "Pop"
-    ],
-    "Saber Rebai": [
-      "Tunisian",
-      "Male",
-      "Pop"
-    ],
-    "Cheb Khaled": [
-      "Algerian",
-      "Rai",
-      "Aicha"
-    ],
-    "Ragheb Alama": [
-      "Lebanese",
-      "Male",
-      "Pop"
-    ],
-    "Melhem Zein": [
-      "Lebanese",
-      "Male",
-      "Ballads"
-    ],
-    "Diana Haddad": [
-      "Lebanese",
-      "Female",
-      "Pop"
-    ],
-    "Ruby": [
-      "Lebanese",
-      "Female",
-      "Clips"
-    ],
-    "Hamada Helal": [
-      "Egyptian",
-      "Male",
-      "Pop"
-    ],
-    "Ahmed Saad": [
-      "Egyptian",
-      "Male",
-      "Pop"
-    ],
-    "Mostafa Kamel": [
-      "Egyptian",
-      "Male",
-      "Pop"
-    ],
-    "Ali El Haggar": [
-      "Egyptian",
-      "Male",
-      "Pop"
-    ],
-    "Adel Imam": [
-      "Comedian",
-      "Actor",
-      "Zaeem"
-    ],
-    "Ahmed Zaki": [
-      "Actor",
-      "Black Tiger",
-      "Nasser"
-    ],
-    "Soad Hosny": [
-      "Actress",
-      "Cinderella",
+      "Powerful",
+      "Voice",
       "Diva"
     ],
+    "Elissa": [
+      "Pop",
+      "Princess",
+      "Romantic"
+    ],
+    "Nancy Ajram": [
+      "Pop",
+      "Kids",
+      "Ya Salam"
+    ],
+    "Haifa Wehbe": [
+      "Pop",
+      "Boos El Wawa",
+      "Beauty"
+    ],
+    "Najwa Karam": [
+      "Mawwal",
+      "Folk",
+      "Voice"
+    ],
+    "Wael Kfoury": [
+      "Romantic",
+      "Ballads",
+      "Love"
+    ],
+    "Kadim Al Sahir": [
+      "Czar",
+      "Romantic",
+      "Poetry"
+    ],
+    "Majida El Roumi": [
+      "Opera",
+      "Classical",
+      "Voice"
+    ],
+    "Assala Nasri": [
+      "Voice",
+      "Diva",
+      "Powerful"
+    ],
+    "Hussain Al Jasmi": [
+      "Khaleeji",
+      "Gulf",
+      "Voice"
+    ],
+    "Mohammed Assaf": [
+      "Arab Idol",
+      "Winner",
+      "Gaza"
+    ],
+    "Ahlam": [
+      "Khaleeji",
+      "Diva",
+      "Gulf"
+    ],
+    "Rashed Al Majed": [
+      "Khaleeji",
+      "Gulf",
+      "Romantic"
+    ],
+    "Mohamed Abdu": [
+      "Khaleeji",
+      "Gulf",
+      "Fannan"
+    ],
+    "Latifa": [
+      "Pop",
+      "Tunis",
+      "Female"
+    ],
+    "Saber Rebai": [
+      "Pop",
+      "Tunis",
+      "Hits"
+    ],
+    "Cheb Khaled": [
+      "Rai",
+      "Aicha",
+      "Didi"
+    ],
+    "Ragheb Alama": [
+      "Pop",
+      "Star Academy",
+      "Hits"
+    ],
+    "Melhem Zein": [
+      "Ballads",
+      "Romantic",
+      "Hits"
+    ],
+    "Diana Haddad": [
+      "Pop",
+      "Hits",
+      "Beautiful"
+    ],
+    "Ruby": [
+      "Pop",
+      "Clips",
+      "Video"
+    ],
+    "Hamada Helal": [
+      "Pop",
+      "Hits",
+      "Actor"
+    ],
+    "Ahmed Saad": [
+      "Pop",
+      "Hits",
+      "Actor"
+    ],
+    "Mostafa Kamel": [
+      "Pop",
+      "Hits",
+      "Nineties"
+    ],
+    "Ali El Haggar": [
+      "Pop",
+      "Hits",
+      "Veteran"
+    ],
+    "Adel Imam": [
+      "Zaeem",
+      "Yacoubian",
+      "Terrorism"
+    ],
+    "Ahmed Zaki": [
+      "Black Tiger",
+      "Nasser",
+      "Sadat"
+    ],
+    "Soad Hosny": [
+      "Cinderella",
+      "Diva",
+      "London"
+    ],
     "Faten Hamama": [
-      "Actress",
       "Omar Sharif",
-      "Golden Age"
+      "Golden Age",
+      "Lady of Screen"
     ],
     "Omar Sharif": [
-      "Actor",
       "Zhivago",
-      "Hollywood"
+      "Hollywood",
+      "Faten"
     ],
     "Yehia El Fakharany": [
-      "Actor",
       "Ramadan",
-      "Dramas"
+      "Dramas",
+      "Veteran"
     ],
     "Ahmed Helmy": [
-      "Comedian",
-      "Actor",
-      "Egyptian"
+      "Mona Zaki",
+      "Zaky Chan",
+      "Comedy"
     ],
     "Mohamed Henedy": [
-      "Comedian",
-      "Actor",
-      "Egyptian"
+      "Saidi",
+      "Ismailia",
+      "Comedy"
     ],
     "Karim Abdel Aziz": [
-      "Actor",
-      "Egyptian",
+      "Heartthrob",
+      "Films",
       "Star"
     ],
     "Ahmed El Sakka": [
-      "Actor",
-      "Egyptian",
+      "Heartthrob",
+      "Films",
       "Star"
     ],
     "Mohamed Ramadan": [
-      "Actor",
+      "Number One",
       "Singer",
-      "Egyptian"
+      "Controversial"
     ],
     "Mostafa Shaban": [
-      "Actor",
-      "Egyptian",
-      "Series"
+      "Series",
+      "Drama",
+      "Ramadan"
     ],
     "Yousra": [
-      "Actress",
-      "Egyptian",
-      "Diva"
+      "Diva",
+      "Veteran",
+      "Films"
     ],
     "Elham Shahin": [
-      "Actress",
-      "Egyptian",
-      "Veteran"
+      "Veteran",
+      "Series",
+      "Mother"
     ],
     "Laila Elwi": [
-      "Actress",
-      "Egyptian",
-      "Series"
+      "Series",
+      "Drama",
+      "Ramadan"
     ],
     "Mona Zaki": [
-      "Actress",
-      "Egyptian",
-      "Ahmed Helmy"
+      "Ahmed Helmy",
+      "Wife",
+      "Films"
     ],
     "Menna Shalabi": [
-      "Actress",
-      "Egyptian",
-      "Series"
+      "Series",
+      "Drama",
+      "Ramadan"
     ],
     "Hend Sabry": [
-      "Actress",
       "Tunisian",
-      "Egyptian"
+      "Egyptian",
+      "Cinema"
     ],
     "Donia Samir Ghanem": [
-      "Actress",
-      "Singer",
-      "Comedian"
+      "Samir Ghanem",
+      "Father",
+      "Singer"
     ],
     "Ghada Adel": [
-      "Actress",
-      "Egyptian",
-      "Comedy"
+      "Comedy",
+      "Sitcom",
+      "Series"
     ],
     "Ahmed Ezz": [
-      "Actor",
-      "Egyptian",
+      "Heartthrob",
+      "Films",
       "Star"
     ],
     "Amr Waked": [
-      "Actor",
-      "Egyptian",
-      "Hollywood"
+      "Hollywood",
+      "Syriana",
+      "Lucy"
     ],
     "Ahmed Mekky": [
-      "Actor",
       "Singer",
-      "Comedian"
+      "Comedy",
+      "Director"
     ],
     "Hany Ramzy": [
-      "Actor",
-      "Comedian",
-      "Egyptian"
+      "Comedy",
+      "Films",
+      "Funny"
     ],
     "Mohamed Saad": [
-      "Actor",
       "Ellemby",
-      "Comedian"
+      "Comedy",
+      "Films"
     ],
     "Ali Rabee": [
-      "Actor",
-      "Comedian",
-      "Egyptian"
+      "Comedy",
+      "Plays",
+      "Funny"
     ],
     "Mahmoud Abdel Aziz": [
-      "Actor",
-      "Egyptian",
-      "Veteran"
+      "Veteran",
+      "Films",
+      "Series"
     ],
     "Nour El-Sherif": [
-      "Actor",
-      "Egyptian",
-      "Veteran"
+      "Veteran",
+      "Films",
+      "Series"
     ],
     "Hussein Fahmy": [
-      "Actor",
-      "Egyptian",
-      "Veteran"
+      "Veteran",
+      "Films",
+      "Handsome"
     ],
     "Samir Ghanem": [
-      "Comedian",
-      "Actor",
-      "Egyptian"
+      "Fawazir",
+      "Trio",
+      "Daughter"
     ],
     "Mohamed Sobhi": [
-      "Actor",
-      "Comedian",
-      "Egyptian"
+      "Veteran",
+      "Plays",
+      "Comedy"
     ],
     "Laila Mourad": [
-      "Singer",
-      "Actress",
-      "Egyptian"
+      "Golden Age",
+      "Films",
+      "Anwar Wagdi"
     ],
     "Taher Abu Layla": [
-      "Actor",
-      "Egyptian",
-      "Comedian"
+      "Villain",
+      "Veteran",
+      "Films"
     ],
     "Bassem Youssef": [
-      "Satire",
-      "Surgeon",
-      "Show"
+      "Al-Bernameg",
+      "Jon Stewart",
+      "Surgeon"
     ],
     "Amr Adib": [
-      "TV",
-      "Host",
-      "Egyptian"
+      "Al-Hekaya",
+      "Show",
+      "Talk"
     ],
     "Ibrahim Eissa": [
-      "Journalist",
-      "Writer",
-      "Egyptian"
+      "Dostor",
+      "Newspaper",
+      "Editor"
     ],
     "Mohamed Aboutrika": [
-      "Football",
       "Ahly",
-      "Egyptian"
+      "Gaza",
+      "Prince of Hearts"
     ],
     "Ahmed Hassan": [
-      "Football",
-      "Egyptian",
-      "Captain"
+      "Captain",
+      "Caps",
+      "Record"
     ],
     "Hossam Hassan": [
-      "Football",
-      "Egyptian",
-      "Striker"
-    ],
-    "Ibrahim Hassan": [
-      "Football",
-      "Egyptian",
+      "Twin",
+      "Striker",
       "Brother"
     ],
+    "Ibrahim Hassan": [
+      "Twin",
+      "Brother",
+      "Hossam"
+    ],
     "Mido": [
-      "Football",
-      "Egyptian",
-      "Tottenham"
+      "Tottenham",
+      "Ajax",
+      "Roma"
     ],
     "Ahmed Hegazi": [
-      "Football",
-      "Egyptian",
-      "Defender"
+      "West Brom",
+      "Tall",
+      "Ahly"
     ],
     "Hamo Bika": [
-      "Singer",
       "Shaabi",
-      "Egyptian"
+      "Mahraganat",
+      "Streets"
     ],
     "Rania Youssef": [
-      "Actress",
-      "Egyptian",
-      "Dress"
+      "Dress",
+      "Controversy",
+      "Festival"
     ],
     "Sherine Reda": [
-      "Actress",
-      "Egyptian",
-      "Series"
+      "Series",
+      "Ramadan",
+      "Drama"
     ],
     "Ramez Galal": [
       "Prank",
-      "Host",
-      "Egyptian"
+      "Show",
+      "Ramadan"
     ],
     "Microbus": [
       "Van",
@@ -6932,12 +6932,12 @@
     "Ahwa": [
       "Coffee",
       "Cafe",
-      "Backgammon"
+      "Qahwa"
     ],
     "Shisha": [
       "Hookah",
-      "Smoke",
-      "Coal"
+      "Coal",
+      "Waterpipe"
     ],
     "Tea with mint": [
       "Hot",
@@ -6945,24 +6945,24 @@
       "Cup"
     ],
     "Sugarcane juice": [
-      "Drink",
       "Sweet",
-      "Stalks"
+      "Stalks",
+      "Asab"
     ],
     "Tamarind drink": [
+      "Tamr Hindi",
       "Sour",
-      "Ramadan",
       "Brown"
     ],
     "Karkadeh": [
       "Hibiscus",
       "Red",
-      "Drink"
+      "Flowers"
     ],
     "Balady bread": [
       "Aish",
       "Flat",
-      "Baked"
+      "Pita"
     ],
     "Felucca on the Nile": [
       "Sail",
@@ -6971,28 +6971,28 @@
     ],
     "Khan el-Khalili": [
       "Bazaar",
-      "Market",
-      "Souvenirs"
+      "Souvenirs",
+      "Fishawi"
     ],
     "Al-Hussein": [
       "Mosque",
       "Square",
-      "Cairo"
+      "Grandson"
     ],
     "Al-Azhar": [
       "Mosque",
       "University",
-      "Cairo"
+      "Grand Imam"
     ],
     "Tahrir Square": [
       "Revolution",
-      "Cairo",
-      "Downtown"
+      "Downtown",
+      "Protests"
     ],
     "Downtown": [
       "Cairo",
       "Center",
-      "Streets"
+      "Talaat Harb"
     ],
     "The Corniche": [
       "Nile",
@@ -7002,17 +7002,17 @@
     "Cairo Tower": [
       "Tall",
       "Zamalek",
-      "Nile"
+      "Lotus"
     ],
     "Zamalek": [
       "Island",
-      "Cairo",
-      "Club"
+      "Club",
+      "Ahly"
     ],
     "Ramadan lanterns": [
       "Fanous",
       "Light",
-      "Decoration"
+      "Candle"
     ],
     "Mesaharaty": [
       "Drum",
@@ -7022,87 +7022,87 @@
     "Maidat Rahman": [
       "Table",
       "Free",
-      "Iftar"
+      "Charity"
     ],
     "Mawlid": [
       "Prophet",
       "Birthday",
-      "Sweets"
+      "Dolls"
     ],
     "Sham El-Nessim": [
       "Spring",
       "Monday",
-      "Picnic"
+      "Easter"
     ],
     "Eid cookies": [
       "Kahk",
       "Powdered",
-      "Baked"
+      "Ghorayeba"
     ],
     "Sibou": [
       "Newborn",
       "Baby",
-      "Celebration"
+      "Seven"
     ],
     "Zaffa": [
       "Wedding",
       "Procession",
-      "Music"
+      "Drums"
     ],
     "Mahraganat music": [
       "Electro",
       "Shaabi",
-      "Streets"
+      "Oka"
     ],
     "Inshallah": [
       "God",
       "Willing",
-      "Maybe"
+      "Future"
     ],
     "Ma'alesh": [
       "Sorry",
       "Never mind",
-      "Excuse"
+      "Pardon"
     ],
     "Galabeya": [
       "Robe",
       "Dress",
-      "Traditional"
+      "Saidi"
     ],
     "Tarboosh": [
       "Hat",
-      "Red",
-      "Fez"
+      "Fez",
+      "Tassel"
     ],
     "Shebshebs": [
       "Slippers",
       "Flip-flops",
-      "Shoes"
+      "Plastic"
     ],
     "Balcony laundry lines": [
       "Clothes",
       "Hanging",
-      "Building"
+      "Rope"
     ],
     "Doorman": [
-      "Building",
       "Bawab",
-      "Door"
+      "Door",
+      "Tips"
     ],
     "Mosque loudspeakers": [
       "Prayer",
       "Call",
-      "Sound"
+      "Azan"
     ],
     "Church bells in Shubra": [
       "Christian",
-      "Cairo",
-      "Ring"
+      "Ring",
+      "Sunday"
     ],
     "Thanaweya Amma": [
       "Exam",
       "High school",
-      "Students"
+      "Marks"
     ],
     "Private tutoring centers": [
       "Lessons",
@@ -7112,12 +7112,12 @@
     "Ahly vs. Zamalek": [
       "Derby",
       "Football",
-      "Match"
+      "Rivals"
     ],
     "Tawla": [
       "Backgammon",
-      "Game",
-      "Dice"
+      "Dice",
+      "Board"
     ],
     "Sebou'": [
       "Seventh day",
@@ -7126,8 +7126,8 @@
     ],
     "Evil eye amulets": [
       "Blue",
-      "Protection",
-      "Hand"
+      "Hand",
+      "Hamsa"
     ],
     "Unifying Egypt (توحيد القطرين)": [
       "Menes",
@@ -7535,79 +7535,79 @@
       "Kurdish"
     ],
     "Ibn Battuta": [
-      "Traveler",
       "Morocco",
-      "Journeys"
+      "Journeys",
+      "Rihla"
     ],
     "Ibn Sina": [
       "Avicenna",
-      "Medicine",
-      "Canon"
+      "Canon",
+      "Philosopher"
     ],
     "Ibn al-Haytham": [
       "Optics",
-      "Light",
-      "Camera"
+      "Camera",
+      "Obscura"
     ],
     "Al-Khwarizmi": [
       "Algebra",
       "Algorithm",
-      "Mathematician"
+      "Baghdad"
     ],
     "Calligraphy": [
-      "Writing",
       "Arabic",
-      "Pen"
+      "Pen",
+      "Ink"
     ],
     "Arabesque": [
       "Pattern",
       "Geometric",
-      "Decoration"
+      "Tiles"
     ],
     "Oud": [
       "Strings",
-      "Instrument",
-      "Lute"
+      "Lute",
+      "Pear"
     ],
     "Naguib Mahfouz": [
       "Nobel",
-      "Novelist",
-      "Cairo Trilogy"
+      "Cairo Trilogy",
+      "Gebelawi"
     ],
     "Arabian Nights": [
       "Scheherazade",
-      "Tales",
-      "Thousand"
+      "Thousand",
+      "Aladdin"
     ],
     "Scheherazade": [
-      "Stories",
       "Sultan",
-      "Nights"
+      "Thousand",
+      "Beheaded"
     ],
     "Sinbad": [
-      "Sailor",
       "Voyages",
-      "Sea"
+      "Sea",
+      "Roc"
     ],
     "Dabke": [
-      "Dance",
       "Line",
+      "Stomp",
       "Levant"
     ],
     "Keffiyeh": [
       "Scarf",
-      "Headdress",
-      "Checkered"
+      "Checkered",
+      "Arafat"
     ],
     "Thobe": [
       "Robe",
       "Gulf",
-      "White"
+      "Kandura"
     ],
     "Henna": [
       "Tattoo",
       "Hands",
-      "Brown"
+      "Mehndi"
     ],
     "Arabic coffee": [
       "Cardamom",
@@ -7615,9 +7615,9 @@
       "Dallah"
     ],
     "Dates": [
-      "Fruit",
       "Palm",
-      "Ramadan"
+      "Ramadan",
+      "Medjool"
     ],
     "Basus War (حرب البسوس)": [
       "Tribes",
@@ -7632,12 +7632,12 @@
     "House of Wisdom (بيت الحكمة)": [
       "Baghdad",
       "Library",
-      "Abbasid"
+      "Caliph"
     ],
     "Translation Movement (حركة الترجمة)": [
       "Greek",
       "Books",
-      "Baghdad"
+      "Syriac"
     ],
     "Battle of Zallaqa (الزلاقة)": [
       "Almoravids",
@@ -7646,8 +7646,8 @@
     ],
     "Fall of Granada (سقوط غرناطة)": [
       "Spain",
-      "Andalusia",
-      "1492"
+      "1492",
+      "Boabdil"
     ],
     "Great Arab Revolt (الثورة العربية الكبرى)": [
       "Hussein",
@@ -7791,7 +7791,7 @@
     ],
     "Zamzam (زمزم)": [
       "Well",
-      "Water",
+      "Hajar",
       "Mecca"
     ],
     "Safa and Marwa (الصفا والمروة)": [
@@ -7807,12 +7807,12 @@
     "Ihram (الإحرام)": [
       "White",
       "Pilgrim",
-      "Clothes"
+      "Seamless"
     ],
     "Al-Aqsa (المسجد الأقصى)": [
       "Jerusalem",
-      "Mosque",
-      "Palestine"
+      "Palestine",
+      "Haram"
     ],
     "Dome of the Rock (قبة الصخرة)": [
       "Jerusalem",
@@ -7820,9 +7820,9 @@
       "Shrine"
     ],
     "Ramadan (رمضان)": [
-      "Fasting",
       "Month",
-      "Iftar"
+      "Iftar",
+      "Suhoor"
     ],
     "Iftar (الإفطار)": [
       "Sunset",
@@ -7832,72 +7832,72 @@
     "Suhoor (السحور)": [
       "Pre-dawn",
       "Meal",
-      "Fasting"
+      "Mesaharaty"
     ],
     "Eid (العيد)": [
       "Celebration",
       "Gifts",
-      "Fasting"
+      "Eidiya"
     ],
     "Laylat al-Qadr (ليلة القدر)": [
       "Night",
-      "Ramadan",
-      "Last ten"
+      "Last ten",
+      "Thousand months"
     ],
     "Tarawih (التراويح)": [
       "Ramadan",
       "Night",
-      "Prayer"
+      "Isha"
     ],
     "Zakat (الزكاة)": [
-      "Charity",
       "Poor",
-      "Pillar"
+      "Pillar",
+      "2.5%"
     ],
     "Sadaqah (الصدقة)": [
-      "Charity",
       "Giving",
-      "Voluntary"
+      "Voluntary",
+      "Zakat"
     ],
     "Salah (الصلاة)": [
-      "Prayer",
       "Five",
-      "Pillar"
+      "Pillar",
+      "Namaz"
     ],
     "Wudu (الوضوء)": [
-      "Washing",
       "Ablution",
-      "Water"
+      "Sink",
+      "Purity"
     ],
     "Qibla (القبلة)": [
       "Direction",
       "Mecca",
-      "Prayer"
+      "Compass"
     ],
     "Adhan (الأذان)": [
       "Call",
-      "Prayer",
-      "Muezzin"
+      "Muezzin",
+      "Bilal"
     ],
     "Muezzin (المؤذن)": [
       "Call",
-      "Prayer",
-      "Minaret"
+      "Minaret",
+      "Bilal"
     ],
     "Minaret (المئذنة)": [
       "Tower",
-      "Mosque",
-      "Call"
+      "Spire",
+      "Muezzin"
     ],
     "Mihrab (المحراب)": [
       "Niche",
-      "Mosque",
-      "Imam"
+      "Imam",
+      "Arch"
     ],
     "Mosque (المسجد)": [
-      "Prayer",
       "Muslims",
-      "Minaret"
+      "Minaret",
+      "Dome"
     ],
     "Prayer rug (سجادة الصلاة)": [
       "Kneel",
@@ -7911,13 +7911,13 @@
     ],
     "Imam (الإمام)": [
       "Leader",
-      "Prayer",
-      "Mosque"
+      "Mosque",
+      "Khutbah"
     ],
     "Quran (القرآن)": [
-      "Book",
       "Holy",
-      "Surah"
+      "Surah",
+      "Verses"
     ],
     "Tajweed (التجويد)": [
       "Recitation",
@@ -7926,8 +7926,8 @@
     ],
     "Hadith (الحديث)": [
       "Sayings",
-      "Prophet",
-      "Narration"
+      "Narration",
+      "Bukhari"
     ],
     "Sunnah (السنة)": [
       "Prophet",
@@ -7936,18 +7936,18 @@
     ],
     "Fatwa (الفتوى)": [
       "Ruling",
-      "Scholar",
-      "Opinion"
+      "Opinion",
+      "Mufti"
     ],
     "Halal (الحلال)": [
       "Permissible",
-      "Food",
-      "Meat"
+      "Meat",
+      "Certified"
     ],
     "Jannah (الجنة)": [
       "Paradise",
-      "Afterlife",
-      "Heaven"
+      "Heaven",
+      "Gardens"
     ],
     "Angel Jibril (جبريل)": [
       "Gabriel",
@@ -7967,7 +7967,7 @@
     "Badr (بدر)": [
       "Battle",
       "313",
-      "Wells"
+      "Furqan"
     ],
     "Prophet Ibrahim (إبراهيم)": [
       "Fire",
@@ -7996,8 +7996,8 @@
     ],
     "Tawheed (التوحيد)": [
       "Oneness",
-      "Allah",
-      "Monotheism"
+      "Monotheism",
+      "Shirk"
     ],
     "Shirk (الشرك)": [
       "Partners",
@@ -8006,13 +8006,13 @@
     ],
     "Iman (الإيمان)": [
       "Faith",
-      "Belief",
-      "Heart"
+      "Heart",
+      "Pillars"
     ],
     "Qadar (القدر)": [
       "Destiny",
-      "Fate",
-      "Decree"
+      "Decree",
+      "Preordained"
     ],
     "Nifaq (النفاق)": [
       "Hypocrisy",
@@ -8042,22 +8042,22 @@
     "Tawba (التوبة)": [
       "Repentance",
       "Forgiveness",
-      "Sin"
+      "Return"
     ],
     "Asma al-Husna (الأسماء الحسنى)": [
       "Names",
       "Ninety-nine",
-      "Allah"
+      "Attributes"
     ],
     "Sabr (الصبر)": [
       "Patience",
-      "Endure",
-      "Trials"
+      "Trials",
+      "Hardship"
     ],
     "Ikhlas (الإخلاص)": [
       "Sincerity",
-      "Pure",
-      "Intention"
+      "Surah",
+      "Pure"
     ],
     "Dhikr (الذكر)": [
       "Remembrance",
@@ -8097,7 +8097,7 @@
     "Jahannam (جهنم)": [
       "Hell",
       "Fire",
-      "Punishment"
+      "Sinners"
     ],
     "Shafa'ah (الشفاعة)": [
       "Intercession",
@@ -8117,7 +8117,7 @@
     "Fiqh (الفقه)": [
       "Jurisprudence",
       "Law",
-      "Scholars"
+      "Schools"
     ],
     "Riba (الربا)": [
       "Interest",
@@ -8152,7 +8152,7 @@
     "Istikhara (الاستخارة)": [
       "Guidance",
       "Decision",
-      "Prayer"
+      "Dream"
     ],
     "Madhhab (المذهب)": [
       "School",
@@ -8176,13 +8176,13 @@
     ],
     "Tahajjud (التهجد)": [
       "Night",
-      "Prayer",
-      "Voluntary"
+      "Voluntary",
+      "Midnight"
     ],
     "Witr (الوتر)": [
       "Odd",
-      "Prayer",
-      "Night"
+      "Night",
+      "Isha"
     ],
     "Tayammum (التيمم)": [
       "Dust",
@@ -8191,18 +8191,18 @@
     ],
     "Janazah (الجنازة)": [
       "Funeral",
-      "Prayer",
-      "Death"
+      "Death",
+      "Burial"
     ],
     "Fidya (الفدية)": [
       "Compensation",
-      "Fasting",
-      "Feed"
+      "Feed",
+      "Missed"
     ],
     "Zakat al-Fitr (زكاة الفطر)": [
       "Charity",
       "Eid",
-      "Fasting"
+      "Per person"
     ],
     "I'tikaf (الاعتكاف)": [
       "Seclusion",
@@ -8216,8 +8216,8 @@
     ],
     "Khutbah (الخطبة)": [
       "Sermon",
-      "Friday",
-      "Imam"
+      "Imam",
+      "Pulpit"
     ],
     "Qunut (القنوت)": [
       "Supplication",
@@ -8247,7 +8247,7 @@
     "Tafsir (التفسير)": [
       "Explanation",
       "Quran",
-      "Interpretation"
+      "Commentary"
     ],
     "Makki and Madani (مكي ومدني)": [
       "Mecca",
@@ -8500,19 +8500,19 @@
       "Ottomans"
     ],
     "Khadija bint Khuwaylid (خديجة بنت خويلد)": [
-      "Wife",
-      "Prophet",
-      "Merchant"
+      "Merchant",
+      "Mother of Believers",
+      "First"
     ],
     "Aisha bint Abi Bakr (عائشة بنت أبي بكر)": [
       "Wife",
-      "Prophet",
-      "Scholar"
+      "Scholar",
+      "Hadith"
     ],
     "Fatima al-Zahra (فاطمة الزهراء)": [
       "Daughter",
-      "Prophet",
-      "Ali"
+      "Ali",
+      "Hasan"
     ],
     "Abu Bakr al-Siddiq (أبو بكر الصديق)": [
       "Caliph",
@@ -8557,7 +8557,7 @@
     "Salman al-Farsi (سلمان الفارسي)": [
       "Persian",
       "Trench",
-      "Companion"
+      "Freed"
     ],
     "Sumayya bint Khayyat (سمية بنت خياط)": [
       "First",
@@ -8582,12 +8582,12 @@
     "Abdul Rahman ibn Awf (عبد الرحمن بن عوف)": [
       "Wealthy",
       "Merchant",
-      "Companion"
+      "Paradise"
     ],
     "Zaid ibn Thabit (زيد بن ثابت)": [
       "Scribe",
       "Quran",
-      "Companion"
+      "Compiled"
     ],
     "Amr ibn al-As (عمرو بن العاص)": [
       "Egypt",
@@ -8597,7 +8597,7 @@
     "Mu'adh ibn Jabal (معاذ بن جبل)": [
       "Yemen",
       "Judge",
-      "Companion"
+      "Knowledge"
     ],
     "Abu Ubayda ibn al-Jarrah (أبو عبيدة بن الجراح)": [
       "Trustworthy",
@@ -8616,8 +8616,8 @@
     ],
     "Umm Salama (أم سلمة)": [
       "Wife",
-      "Prophet",
-      "Hudaybiyyah"
+      "Hudaybiyyah",
+      "Wise"
     ],
     "Nusayba bint Ka'b (نسيبة بنت كعب)": [
       "Uhud",
@@ -8647,7 +8647,7 @@
     "Ahmad ibn Hanbal (أحمد بن حنبل)": [
       "Hanbali",
       "School",
-      "Imam"
+      "Musnad"
     ],
     "Al-Bukhari (البخاري)": [
       "Sahih",
@@ -8700,9 +8700,9 @@
       "Woman"
     ],
     "Fatima al-Fihri (فاطمة الفهرية)": [
-      "University",
       "Morocco",
-      "Founder"
+      "Founder",
+      "Fez"
     ],
     "Umar ibn Abd al-Aziz (عمر بن عبد العزيز)": [
       "Caliph",
@@ -8741,8 +8741,8 @@
     ],
     "Piano": [
       "Keys",
-      "Black and white",
-      "Pedals"
+      "Pedals",
+      "Grand"
     ],
     "Guitar": [
       "Strings",
@@ -8975,44 +8975,44 @@
       "Flowers"
     ],
     "Mercury": [
-      "Planet",
       "Closest",
-      "Smallest"
+      "Smallest",
+      "Messenger"
     ],
     "Venus": [
-      "Planet",
       "Goddess",
-      "Love"
+      "Love",
+      "Evening Star"
     ],
     "Earth": [
-      "Planet",
       "Home",
-      "World"
+      "World",
+      "Globe"
     ],
     "Mars": [
-      "Planet",
       "Red",
-      "Rover"
+      "Rover",
+      "Martian"
     ],
     "Jupiter": [
-      "Planet",
       "Biggest",
-      "Giant"
+      "Giant",
+      "Zeus"
     ],
     "Saturn": [
-      "Planet",
       "Rings",
-      "Giant"
+      "Giant",
+      "Cassini"
     ],
     "Uranus": [
-      "Planet",
       "Seventh",
-      "Tilted"
+      "Tilted",
+      "Sideways"
     ],
     "Neptune": [
-      "Planet",
       "Blue",
-      "Trident"
+      "Trident",
+      "Eighth"
     ],
     "Pluto": [
       "Dwarf",
