@@ -1,0 +1,597 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    {
+      "id": "countries",
+      "name": "Countries",
+      "emoji": "🌍",
+      "words": [
+        "Egypt",
+        "Japan",
+        "Brazil",
+        "Italy",
+        "France",
+        "India",
+        "China",
+        "Australia",
+        "Germany",
+        "Saudi Arabia",
+        "Turkey",
+        "Switzerland",
+        "Jamaica",
+        "Morocco"
+      ]
+    },
+    {
+      "id": "cities",
+      "name": "Cities",
+      "emoji": "🏙️",
+      "words": [
+        "Paris",
+        "New York",
+        "Venice",
+        "London",
+        "Tokyo",
+        "Rome",
+        "Dubai",
+        "Cairo",
+        "Las Vegas",
+        "Sydney",
+        "Barcelona",
+        "Moscow",
+        "Istanbul",
+        "Hollywood"
+      ]
+    },
+    {
+      "id": "landmarks",
+      "name": "Landmarks & Nature",
+      "emoji": "🗼",
+      "words": [
+        "Eiffel Tower",
+        "Statue of Liberty",
+        "Pyramids of Giza",
+        "Taj Mahal",
+        "Colosseum",
+        "Big Ben",
+        "Great Wall of China",
+        "Mount Everest",
+        "Sphinx",
+        "Machu Picchu",
+        "Burj Khalifa",
+        "Niagara Falls",
+        "Petra",
+        "Christ the Redeemer"
+      ]
+    },
+    {
+      "id": "food-drink",
+      "name": "Food & Drink",
+      "emoji": "🍕",
+      "words": [
+        "Pineapple",
+        "Watermelon",
+        "Avocado",
+        "Pizza",
+        "Sushi",
+        "Popcorn",
+        "Pancakes",
+        "Cappuccino",
+        "Hamburger",
+        "Hot Dog",
+        "Spaghetti",
+        "Tacos",
+        "Falafel",
+        "Chocolate Cake",
+        "Ice Cream"
+      ]
+    },
+    {
+      "id": "celebrities",
+      "name": "Celebrities",
+      "emoji": "⭐",
+      "words": [
+        "Tom Cruise",
+        "Tom Hanks",
+        "Leonardo DiCaprio",
+        "Morgan Freeman",
+        "Jim Carrey",
+        "Dwayne Johnson",
+        "Brad Pitt",
+        "Arnold Schwarzenegger",
+        "Johnny Depp",
+        "Keanu Reeves",
+        "Will Smith",
+        "Jackie Chan",
+        "Charlie Chaplin",
+        "Elon Musk",
+        "Gordon Ramsay",
+        "Jennifer Aniston",
+        "Robin Williams",
+        "Denzel Washington"
+      ]
+    }
+  ],
+  "avoid": {
+    "Egypt": [
+      "Africa",
+      "Cairo",
+      "Arab",
+      "Country"
+    ],
+    "Japan": [
+      "Asia",
+      "Tokyo",
+      "Island",
+      "Sushi"
+    ],
+    "Brazil": [
+      "South America",
+      "Rio",
+      "Football",
+      "Carnival",
+      "Portuguese"
+    ],
+    "Italy": [
+      "Europe",
+      "Pizza",
+      "Rome",
+      "Pasta",
+      "Boot"
+    ],
+    "France": [
+      "Europe",
+      "Paris",
+      "Eiffel",
+      "French",
+      "Wine"
+    ],
+    "India": [
+      "Asia",
+      "Delhi",
+      "Bollywood",
+      "Curry",
+      "Taj Mahal"
+    ],
+    "China": [
+      "Asia",
+      "Beijing",
+      "Wall",
+      "Panda",
+      "Chinese"
+    ],
+    "Australia": [
+      "Kangaroo",
+      "Sydney",
+      "Continent",
+      "Koala"
+    ],
+    "Germany": [
+      "Europe",
+      "Berlin",
+      "Beer",
+      "Cars",
+      "German"
+    ],
+    "Saudi Arabia": [
+      "Mecca",
+      "Riyadh",
+      "Oil",
+      "Kingdom",
+      "Arab"
+    ],
+    "Turkey": [
+      "Istanbul",
+      "Europe",
+      "Bird",
+      "Thanksgiving",
+      "Kebab"
+    ],
+    "Switzerland": [
+      "Chocolate",
+      "Alps",
+      "Watches",
+      "Banks",
+      "Cheese"
+    ],
+    "Jamaica": [
+      "Bob Marley",
+      "Reggae",
+      "Caribbean",
+      "Bolt"
+    ],
+    "Morocco": [
+      "Africa",
+      "Casablanca",
+      "Marrakech",
+      "Rabat"
+    ],
+    "Paris": [
+      "France",
+      "Eiffel",
+      "Louvre",
+      "Capital",
+      "Romance"
+    ],
+    "New York": [
+      "USA",
+      "Big Apple",
+      "Manhattan",
+      "Liberty"
+    ],
+    "Venice": [
+      "Italy",
+      "Canal",
+      "Gondola",
+      "Water"
+    ],
+    "London": [
+      "England",
+      "Big Ben",
+      "Capital",
+      "UK"
+    ],
+    "Tokyo": [
+      "Japan",
+      "Capital",
+      "Asia",
+      "Anime"
+    ],
+    "Rome": [
+      "Italy",
+      "Colosseum",
+      "Capital",
+      "Vatican"
+    ],
+    "Dubai": [
+      "UAE",
+      "Burj Khalifa",
+      "Emirates",
+      "Skyscraper",
+      "Desert"
+    ],
+    "Cairo": [
+      "Egypt",
+      "Capital",
+      "Nile",
+      "Africa"
+    ],
+    "Las Vegas": [
+      "Casino",
+      "Gambling",
+      "Nevada",
+      "Strip"
+    ],
+    "Sydney": [
+      "Australia",
+      "Opera House",
+      "Bridge",
+      "Kangaroo"
+    ],
+    "Barcelona": [
+      "Spain",
+      "Messi",
+      "Football",
+      "Gaudi"
+    ],
+    "Moscow": [
+      "Russia",
+      "Kremlin",
+      "Red Square",
+      "Capital"
+    ],
+    "Istanbul": [
+      "Turkey",
+      "Bosphorus",
+      "Constantinople",
+      "Capital"
+    ],
+    "Hollywood": [
+      "Movies",
+      "Actors",
+      "Los Angeles",
+      "Sign"
+    ],
+    "Eiffel Tower": [
+      "Paris",
+      "France",
+      "Iron",
+      "Europe"
+    ],
+    "Statue of Liberty": [
+      "New York",
+      "America",
+      "Torch",
+      "Green",
+      "Lady"
+    ],
+    "Pyramids of Giza": [
+      "Egypt",
+      "Pharaoh",
+      "Tomb",
+      "Triangle",
+      "Cairo"
+    ],
+    "Taj Mahal": [
+      "India",
+      "Agra",
+      "Love",
+      "Marble",
+      "Wife"
+    ],
+    "Colosseum": [
+      "Rome",
+      "Italy",
+      "Gladiator",
+      "Arena"
+    ],
+    "Big Ben": [
+      "London",
+      "Clock",
+      "England",
+      "Bell"
+    ],
+    "Great Wall of China": [
+      "China",
+      "Asia",
+      "Space",
+      "Dynasty",
+      "Beijing"
+    ],
+    "Mount Everest": [
+      "Highest",
+      "Nepal",
+      "Himalayas",
+      "Peak",
+      "Climb"
+    ],
+    "Sphinx": [
+      "Egypt",
+      "Lion",
+      "Riddle",
+      "Giza"
+    ],
+    "Machu Picchu": [
+      "Peru",
+      "Inca",
+      "Andes",
+      "Ruins"
+    ],
+    "Burj Khalifa": [
+      "Dubai",
+      "Tallest",
+      "Skyscraper",
+      "UAE"
+    ],
+    "Niagara Falls": [
+      "Canada",
+      "USA",
+      "Water",
+      "Waterfall",
+      "Honeymoon"
+    ],
+    "Petra": [
+      "Jordan",
+      "Rose",
+      "Carved",
+      "Rock"
+    ],
+    "Christ the Redeemer": [
+      "Brazil",
+      "Rio",
+      "Jesus",
+      "Statue",
+      "Arms"
+    ],
+    "Pineapple": [
+      "Fruit",
+      "Yellow",
+      "Tropical",
+      "Spiky",
+      "Hawaii"
+    ],
+    "Watermelon": [
+      "Fruit",
+      "Red",
+      "Seeds",
+      "Summer",
+      "Green"
+    ],
+    "Avocado": [
+      "Green",
+      "Guacamole",
+      "Fruit",
+      "Toast"
+    ],
+    "Pizza": [
+      "Italy",
+      "Cheese",
+      "Slice",
+      "Dough"
+    ],
+    "Sushi": [
+      "Japan",
+      "Rice",
+      "Raw",
+      "Fish",
+      "Chopsticks"
+    ],
+    "Popcorn": [
+      "Cinema",
+      "Movies",
+      "Corn",
+      "Butter"
+    ],
+    "Pancakes": [
+      "Syrup",
+      "Breakfast",
+      "Flip",
+      "Batter"
+    ],
+    "Cappuccino": [
+      "Coffee",
+      "Milk",
+      "Foam",
+      "Espresso"
+    ],
+    "Hamburger": [
+      "Burger",
+      "Beef",
+      "Bun",
+      "McDonald's",
+      "Fast food"
+    ],
+    "Hot Dog": [
+      "Sausage",
+      "Bun",
+      "Mustard",
+      "Dog"
+    ],
+    "Spaghetti": [
+      "Pasta",
+      "Italy",
+      "Noodles",
+      "Sauce"
+    ],
+    "Tacos": [
+      "Mexico",
+      "Tortilla",
+      "Shell",
+      "Tuesday"
+    ],
+    "Falafel": [
+      "Chickpeas",
+      "Fried",
+      "Ball",
+      "Sandwich",
+      "Hummus"
+    ],
+    "Chocolate Cake": [
+      "Dessert",
+      "Birthday",
+      "Sweet",
+      "Brown"
+    ],
+    "Ice Cream": [
+      "Cold",
+      "Cone",
+      "Scoop",
+      "Vanilla",
+      "Melt"
+    ],
+    "Tom Cruise": [
+      "Actor",
+      "Mission Impossible",
+      "Top Gun",
+      "Maverick"
+    ],
+    "Tom Hanks": [
+      "Actor",
+      "Forrest Gump",
+      "Woody",
+      "Cast Away"
+    ],
+    "Leonardo DiCaprio": [
+      "Titanic",
+      "Actor",
+      "Inception",
+      "Oscar"
+    ],
+    "Morgan Freeman": [
+      "Actor",
+      "Voice",
+      "Shawshank",
+      "Narrator",
+      "God"
+    ],
+    "Jim Carrey": [
+      "Actor",
+      "Comedian",
+      "Mask",
+      "Ace Ventura"
+    ],
+    "Dwayne Johnson": [
+      "Rock",
+      "Wrestler",
+      "WWE",
+      "Bald"
+    ],
+    "Brad Pitt": [
+      "Actor",
+      "Angelina",
+      "Fight Club",
+      "Handsome"
+    ],
+    "Arnold Schwarzenegger": [
+      "Terminator",
+      "Governor",
+      "Bodybuilder",
+      "Austria",
+      "Muscles"
+    ],
+    "Johnny Depp": [
+      "Pirates",
+      "Jack Sparrow",
+      "Actor",
+      "Captain"
+    ],
+    "Keanu Reeves": [
+      "Matrix",
+      "John Wick",
+      "Neo",
+      "Actor"
+    ],
+    "Will Smith": [
+      "Slap",
+      "Oscar",
+      "Fresh Prince",
+      "Men in Black",
+      "Rapper"
+    ],
+    "Jackie Chan": [
+      "Kung Fu",
+      "Martial Arts",
+      "Rush Hour",
+      "Hong Kong",
+      "Actor"
+    ],
+    "Charlie Chaplin": [
+      "Silent",
+      "Mustache",
+      "Comedian",
+      "Black and white"
+    ],
+    "Elon Musk": [
+      "Tesla",
+      "SpaceX",
+      "Twitter",
+      "Billionaire"
+    ],
+    "Gordon Ramsay": [
+      "Chef",
+      "Cook",
+      "Kitchen",
+      "Angry",
+      "Swear"
+    ],
+    "Jennifer Aniston": [
+      "Friends",
+      "Rachel",
+      "Actress",
+      "Brad Pitt"
+    ],
+    "Robin Williams": [
+      "Mrs. Doubtfire",
+      "Genie",
+      "Comedian",
+      "Jumanji"
+    ],
+    "Denzel Washington": [
+      "Training Day",
+      "Oscar",
+      "Malcolm X",
+      "Flight"
+    ]
+  }
+}
